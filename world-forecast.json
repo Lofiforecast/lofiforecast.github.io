@@ -1,11 +1,11 @@
 {
   "source": "MET Norway Locationforecast 2.0 (compact), api.met.no; CC BY 4.0 / NLOD; credit \"Weather data: MET Norway\"",
   "endpoint": "https://api.met.no/weatherapi/locationforecast/2.0/compact",
-  "fetched_utc": "2026-11-23T04:43:00Z",
-  "week_label": "23–29 Nov",
-  "youtube": "https://youtu.be/7hpI_WaRy08",
-  "video": "https://lofiforecast.github.io/lofi-forecast-media/videos/world-weather/2026-11-23/world-weather-week-2026-11-23.mp4",
-  "poster": "https://lofiforecast.github.io/lofi-forecast-media/videos/world-weather/2026-11-23/thumb.jpg",
+  "fetched_utc": "2026-11-28T00:12:03Z",
+  "week_label": "30 Nov–6 Dec",
+  "youtube": "https://youtu.be/U4k0TXRpYtU",
+  "video": "https://lofiforecast.github.io/lofi-forecast-media/videos/world-weather/2026-11-30/world-weather-week-2026-11-30.mp4",
+  "poster": "https://lofiforecast.github.io/lofi-forecast-media/videos/world-weather/2026-11-30/thumb.jpg",
   "ww_ids": [
     "hongkong",
     "taipei",
@@ -41,98 +41,74 @@
       "lon": 114.1742,
       "tz": "Asia/Hong_Kong",
       "ww": true,
-      "temp_c": 24,
-      "condition": "Cloudy",
-      "symbol": "cloudy",
+      "temp_c": 23,
+      "condition": "Fair",
+      "symbol": "fair_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 24,
-          "low_c": 22,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 0.4
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 22,
-          "low_c": 17,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 7.9
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 18,
-          "low_c": 14,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 1.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 22,
-          "low_c": 16,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 24,
+          "date": "2026-11-30",
+          "high_c": 23,
           "low_c": 18,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 0.8
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 25,
-          "low_c": 19,
           "condition": "Fair",
           "symbol": "fair_day",
           "precip_mm": 0.0
         },
         {
-          "date": "2026-11-29",
-          "high_c": 22,
-          "low_c": 16,
+          "date": "2026-12-01",
+          "high_c": 23,
+          "low_c": 21,
           "condition": "Clear",
           "symbol": "clearsky_day",
           "precip_mm": 0.0
         },
         {
-          "date": "2026-11-30",
-          "high_c": 21,
-          "low_c": 18,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 0.6
-        },
-        {
-          "date": "2026-12-01",
-          "high_c": 23,
-          "low_c": 20,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "high_c": 25,
-          "low_c": 20,
+          "low_c": 21,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 27,
+          "low_c": 22,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 26,
+          "low_c": 22,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 2.4
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 26,
+          "low_c": 23,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 1.9
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 27,
+          "low_c": 24,
           "condition": "Cloudy",
           "symbol": "cloudy",
-          "precip_mm": 0.0
+          "precip_mm": 0.1
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 24,
-        "low_c": 22,
-        "condition": "Light rain",
-        "symbol": "lightrain",
-        "precip_mm": 0.4
+        "date": "2026-11-30",
+        "high_c": 23,
+        "low_c": 18,
+        "condition": "Fair",
+        "symbol": "fair_day",
+        "precip_mm": 0.0
       }
     },
     {
@@ -143,78 +119,22 @@
       "lon": 121.5654,
       "tz": "Asia/Taipei",
       "ww": true,
-      "temp_c": 26,
-      "condition": "Fair",
-      "symbol": "fair_day",
+      "temp_c": 25,
+      "condition": "Clear",
+      "symbol": "clearsky_day",
       "days": [
-        {
-          "date": "2026-11-23",
-          "high_c": 26,
-          "low_c": 18,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 19,
-          "low_c": 16,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 4.1
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 19,
-          "low_c": 16,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 0.3
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 22,
-          "low_c": 17,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 0.8
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 24,
-          "low_c": 17,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 1.2
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 24,
-          "low_c": 17,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.5
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 21,
-          "low_c": 16,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
         {
           "date": "2026-11-30",
           "high_c": 25,
-          "low_c": 18,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
+          "low_c": 16,
+          "condition": "Clear",
+          "symbol": "clearsky_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-01",
-          "high_c": 29,
-          "low_c": 18,
+          "high_c": 26,
+          "low_c": 17,
           "condition": "Clear",
           "symbol": "clearsky_day",
           "precip_mm": 0.0
@@ -222,18 +142,50 @@
         {
           "date": "2026-12-02",
           "high_c": 29,
+          "low_c": 19,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 31,
+          "low_c": 19,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 31,
+          "low_c": 22,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 30,
           "low_c": 20,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 31,
+          "low_c": 21,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
           "precip_mm": 0.0
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 26,
-        "low_c": 18,
-        "condition": "Fair",
-        "symbol": "fair_day",
+        "date": "2026-11-30",
+        "high_c": 25,
+        "low_c": 16,
+        "condition": "Clear",
+        "symbol": "clearsky_day",
         "precip_mm": 0.0
       }
     },
@@ -245,98 +197,74 @@
       "lon": 126.978,
       "tz": "Asia/Seoul",
       "ww": true,
-      "temp_c": 9,
-      "condition": "Heavy rain",
-      "symbol": "heavyrain",
+      "temp_c": 15,
+      "condition": "Fair",
+      "symbol": "fair_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 10,
-          "low_c": 3,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 5.4
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 2,
-          "low_c": -4,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 7,
-          "low_c": -4,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 14,
-          "low_c": 3,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 13,
-          "low_c": 6,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 0.6
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 9,
+          "date": "2026-11-30",
+          "high_c": 15,
           "low_c": 2,
           "condition": "Fair",
           "symbol": "fair_day",
           "precip_mm": 0.2
         },
         {
-          "date": "2026-11-29",
-          "high_c": 6,
-          "low_c": -2,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "high_c": 14,
-          "low_c": 5,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-12-01",
-          "high_c": 16,
-          "low_c": 8,
+          "high_c": 10,
+          "low_c": 4,
           "condition": "Fair",
           "symbol": "fair_day",
-          "precip_mm": 0.0
+          "precip_mm": 0.1
         },
         {
           "date": "2026-12-02",
           "high_c": 13,
+          "low_c": 0,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 1.5
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 12,
+          "low_c": 8,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 4.7
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 12,
           "low_c": 5,
           "condition": "Cloudy",
           "symbol": "cloudy",
-          "precip_mm": 0.0
+          "precip_mm": 0.1
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 13,
+          "low_c": 10,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 4.7
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 10,
+          "low_c": 8,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 4.8
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 10,
-        "low_c": 3,
-        "condition": "Light showers",
-        "symbol": "lightrainshowers_day",
-        "precip_mm": 5.4
+        "date": "2026-11-30",
+        "high_c": 15,
+        "low_c": 2,
+        "condition": "Fair",
+        "symbol": "fair_day",
+        "precip_mm": 0.2
       }
     },
     {
@@ -352,92 +280,68 @@
       "symbol": "clearsky_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 13,
-          "low_c": 7,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 18,
-          "low_c": 6,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 5.5
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 12,
-          "low_c": 6,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 13,
-          "low_c": 4,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 17,
-          "low_c": 8,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.7
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 18,
-          "low_c": 12,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 19.5
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 13,
-          "low_c": 8,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.5
-        },
-        {
           "date": "2026-11-30",
           "high_c": 13,
-          "low_c": 6,
+          "low_c": 3,
           "condition": "Clear",
           "symbol": "clearsky_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-01",
-          "high_c": 16,
-          "low_c": 6,
+          "high_c": 17,
+          "low_c": 5,
           "condition": "Clear",
           "symbol": "clearsky_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-02",
-          "high_c": 17,
-          "low_c": 7,
+          "high_c": 16,
+          "low_c": 9,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 1.6
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 16,
+          "low_c": 12,
           "condition": "Fair",
           "symbol": "fair_day",
+          "precip_mm": 1.7
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 18,
+          "low_c": 9,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 16,
+          "low_c": 10,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
           "precip_mm": 0.1
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 16,
+          "low_c": 11,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.8
         }
       ],
       "today": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "high_c": 13,
-        "low_c": 7,
-        "condition": "Partly cloudy",
-        "symbol": "partlycloudy_day",
+        "low_c": 3,
+        "condition": "Clear",
+        "symbol": "clearsky_day",
         "precip_mm": 0.0
       }
     },
@@ -449,98 +353,74 @@
       "lon": 151.2093,
       "tz": "Australia/Sydney",
       "ww": true,
-      "temp_c": 28,
+      "temp_c": 20,
       "condition": "Light showers",
       "symbol": "lightrainshowers_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 30,
-          "low_c": 24,
-          "condition": "–",
-          "symbol": null,
-          "precip_mm": 1.2
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 23,
-          "low_c": 18,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 2.9
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 21,
-          "low_c": 18,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.2
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 23,
-          "low_c": 19,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 24,
-          "low_c": 19,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.1
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 25,
-          "low_c": 21,
-          "condition": "Rain",
-          "symbol": "rain",
-          "precip_mm": 18.7
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 22,
-          "low_c": 20,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 3.3
-        },
-        {
           "date": "2026-11-30",
           "high_c": 20,
           "low_c": 18,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.3
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 1.0
         },
         {
           "date": "2026-12-01",
           "high_c": 21,
-          "low_c": 18,
-          "condition": "Fair",
-          "symbol": "fair_day",
+          "low_c": 17,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-02",
-          "high_c": 24,
-          "low_c": 18,
+          "high_c": 26,
+          "low_c": 17,
           "condition": "Clear",
           "symbol": "clearsky_day",
+          "precip_mm": 0.1
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 29,
+          "low_c": 21,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
           "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 33,
+          "low_c": 22,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 3.7
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 24,
+          "low_c": 21,
+          "condition": "Clear",
+          "symbol": "clearsky_day",
+          "precip_mm": 0.1
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 25,
+          "low_c": 21,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.4
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 30,
-        "low_c": 24,
-        "condition": "–",
-        "symbol": null,
-        "precip_mm": 1.2
+        "date": "2026-11-30",
+        "high_c": 20,
+        "low_c": 18,
+        "condition": "Light showers",
+        "symbol": "lightrainshowers_day",
+        "precip_mm": 1.0
       }
     },
     {
@@ -551,106 +431,74 @@
       "lon": -118.2437,
       "tz": "America/Los_Angeles",
       "ww": true,
-      "temp_c": 12,
-      "condition": "Fair",
-      "symbol": "fair_night",
+      "temp_c": 18,
+      "condition": "Light showers",
+      "symbol": "lightrainshowers_day",
       "days": [
         {
-          "date": "2026-11-22",
-          "high_c": 12,
-          "low_c": 10,
-          "condition": "–",
-          "symbol": null,
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-23",
+          "date": "2026-11-30",
           "high_c": 18,
-          "low_c": 9,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
+          "low_c": 15,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 5.2
         },
         {
-          "date": "2026-11-24",
-          "high_c": 21,
-          "low_c": 11,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
+          "date": "2026-12-01",
+          "high_c": 15,
+          "low_c": 12,
+          "condition": "Heavy rain",
+          "symbol": "heavyrain",
+          "precip_mm": 71.4
         },
         {
-          "date": "2026-11-25",
-          "high_c": 19,
-          "low_c": 10,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
+          "date": "2026-12-02",
+          "high_c": 18,
+          "low_c": 12,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 1.2
         },
         {
-          "date": "2026-11-26",
-          "high_c": 21,
-          "low_c": 8,
+          "date": "2026-12-03",
+          "high_c": 18,
+          "low_c": 12,
           "condition": "Fair",
           "symbol": "fair_day",
           "precip_mm": 0.0
         },
         {
-          "date": "2026-11-27",
-          "high_c": 24,
-          "low_c": 16,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 22,
-          "low_c": 16,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 1.4
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 17,
-          "low_c": 15,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 6.7
-        },
-        {
-          "date": "2026-11-30",
-          "high_c": 17,
+          "date": "2026-12-04",
+          "high_c": 16,
           "low_c": 14,
+          "condition": "Rain",
+          "symbol": "rain",
+          "precip_mm": 20.5
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 15,
+          "low_c": 12,
           "condition": "Light rain",
           "symbol": "lightrain",
-          "precip_mm": 7.8
-        },
-        {
-          "date": "2026-12-01",
-          "high_c": 13,
-          "low_c": 9,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
           "precip_mm": 16.4
         },
         {
-          "date": "2026-12-02",
-          "high_c": 8,
-          "low_c": 8,
-          "condition": "–",
-          "symbol": null,
-          "precip_mm": null
+          "date": "2026-12-06",
+          "high_c": 15,
+          "low_c": 10,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 14.2
         }
       ],
       "today": {
-        "date": "2026-11-22",
-        "high_c": 12,
-        "low_c": 10,
-        "condition": "–",
-        "symbol": null,
-        "precip_mm": 0.0
+        "date": "2026-11-30",
+        "high_c": 18,
+        "low_c": 15,
+        "condition": "Light showers",
+        "symbol": "lightrainshowers_day",
+        "precip_mm": 5.2
       }
     },
     {
@@ -661,78 +509,14 @@
       "lon": -87.6298,
       "tz": "America/Chicago",
       "ww": true,
-      "temp_c": 5,
-      "condition": "Clear",
-      "symbol": "clearsky_night",
+      "temp_c": 2,
+      "condition": "Partly cloudy",
+      "symbol": "partlycloudy_day",
       "days": [
         {
-          "date": "2026-11-22",
-          "high_c": 5,
-          "low_c": 4,
-          "condition": "–",
-          "symbol": null,
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "high_c": 5,
-          "low_c": 1,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 4,
-          "low_c": -1,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 6,
-          "low_c": 2,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 6,
-          "low_c": 5,
-          "condition": "Rain",
-          "symbol": "rain",
-          "precip_mm": 9.9
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 6,
-          "low_c": 4,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 11.7
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 6,
-          "low_c": 2,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 1.8
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 9,
-          "low_c": 5,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-11-30",
-          "high_c": 4,
-          "low_c": 2,
+          "high_c": 2,
+          "low_c": 0,
           "condition": "Partly cloudy",
           "symbol": "partlycloudy_day",
           "precip_mm": 0.0
@@ -741,25 +525,57 @@
           "date": "2026-12-01",
           "high_c": 4,
           "low_c": -1,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "high_c": 8,
+          "low_c": 2,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 10,
+          "low_c": 7,
           "condition": "Cloudy",
           "symbol": "cloudy",
           "precip_mm": 0.0
         },
         {
-          "date": "2026-12-02",
-          "high_c": 3,
+          "date": "2026-12-04",
+          "high_c": 10,
+          "low_c": 7,
+          "condition": "Rain",
+          "symbol": "rain",
+          "precip_mm": 34.3
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 6,
           "low_c": 3,
-          "condition": "–",
-          "symbol": null,
+          "condition": "Fair",
+          "symbol": "fair_day",
           "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 8,
+          "low_c": 2,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.5
         }
       ],
       "today": {
-        "date": "2026-11-22",
-        "high_c": 5,
-        "low_c": 4,
-        "condition": "–",
-        "symbol": null,
+        "date": "2026-11-30",
+        "high_c": 2,
+        "low_c": 0,
+        "condition": "Partly cloudy",
+        "symbol": "partlycloudy_day",
         "precip_mm": 0.0
       }
     },
@@ -771,106 +587,74 @@
       "lon": -74.006,
       "tz": "America/New_York",
       "ww": true,
-      "temp_c": 13,
-      "condition": "Partly cloudy",
-      "symbol": "partlycloudy_night",
+      "temp_c": 15,
+      "condition": "Light showers",
+      "symbol": "lightrainshowers_day",
       "days": [
         {
-          "date": "2026-11-22",
-          "high_c": 13,
-          "low_c": 13,
-          "condition": "–",
-          "symbol": null,
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "high_c": 19,
-          "low_c": 9,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 9,
-          "low_c": 2,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 6,
-          "low_c": 0,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 9,
-          "low_c": 5,
-          "condition": "Heavy rain",
-          "symbol": "heavyrain",
-          "precip_mm": 33.9
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 15,
-          "low_c": 10,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 7.4
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 10,
-          "low_c": 7,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 11,
-          "low_c": 5,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-11-30",
-          "high_c": 11,
-          "low_c": 4,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 6.8
+          "high_c": 15,
+          "low_c": 8,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 27.8
         },
         {
           "date": "2026-12-01",
           "high_c": 8,
-          "low_c": 4,
+          "low_c": 3,
           "condition": "Fair",
           "symbol": "fair_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-02",
-          "high_c": 1,
-          "low_c": 0,
-          "condition": "–",
-          "symbol": null,
+          "high_c": 8,
+          "low_c": 1,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 11,
+          "low_c": 3,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 11,
+          "low_c": 5,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 8.5
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 15,
+          "low_c": 7,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 4.6
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 7,
+          "low_c": 3,
+          "condition": "Fair",
+          "symbol": "fair_day",
           "precip_mm": 0.0
         }
       ],
       "today": {
-        "date": "2026-11-22",
-        "high_c": 13,
-        "low_c": 13,
-        "condition": "–",
-        "symbol": null,
-        "precip_mm": 0.0
+        "date": "2026-11-30",
+        "high_c": 15,
+        "low_c": 8,
+        "condition": "Light showers",
+        "symbol": "lightrainshowers_day",
+        "precip_mm": 27.8
       }
     },
     {
@@ -883,83 +667,19 @@
       "ww": true,
       "temp_c": 16,
       "condition": "Fair",
-      "symbol": "fair_night",
+      "symbol": "fair_day",
       "days": [
         {
-          "date": "2026-11-22",
+          "date": "2026-11-30",
           "high_c": 16,
-          "low_c": 15,
-          "condition": "–",
-          "symbol": null,
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-23",
-          "high_c": 19,
-          "low_c": 13,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 3.6
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 20,
-          "low_c": 11,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 1.5
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 17,
-          "low_c": 12,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 0.4
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 17,
-          "low_c": 10,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 1.1
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 13,
-          "low_c": 10,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 7.0
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 17,
-          "low_c": 10,
+          "low_c": 7,
           "condition": "Fair",
           "symbol": "fair_day",
-          "precip_mm": 0.2
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 17,
-          "low_c": 6,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "high_c": 18,
-          "low_c": 6,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-01",
-          "high_c": 19,
+          "high_c": 18,
           "low_c": 7,
           "condition": "Clear",
           "symbol": "clearsky_day",
@@ -967,19 +687,51 @@
         },
         {
           "date": "2026-12-02",
-          "high_c": 11,
+          "high_c": 18,
           "low_c": 7,
-          "condition": "–",
-          "symbol": null,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 18,
+          "low_c": 6,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 19,
+          "low_c": 7,
+          "condition": "Clear",
+          "symbol": "clearsky_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 19,
+          "low_c": 9,
+          "condition": "Clear",
+          "symbol": "clearsky_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 19,
+          "low_c": 10,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
           "precip_mm": 0.0
         }
       ],
       "today": {
-        "date": "2026-11-22",
+        "date": "2026-11-30",
         "high_c": 16,
-        "low_c": 15,
-        "condition": "–",
-        "symbol": null,
+        "low_c": 7,
+        "condition": "Fair",
+        "symbol": "fair_day",
         "precip_mm": 0.0
       }
     },
@@ -992,97 +744,73 @@
       "tz": "America/Sao_Paulo",
       "ww": true,
       "temp_c": 23,
-      "condition": "Partly cloudy",
-      "symbol": "partlycloudy_night",
+      "condition": "Cloudy",
+      "symbol": "cloudy",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 29,
-          "low_c": 22,
-          "condition": "Rain",
-          "symbol": "rain",
-          "precip_mm": 6.2
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 31,
-          "low_c": 21,
-          "condition": "Rain",
-          "symbol": "rain",
-          "precip_mm": 10.2
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 30,
-          "low_c": 22,
-          "condition": "Rain",
-          "symbol": "rain",
-          "precip_mm": 1.8
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 22,
-          "low_c": 17,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 3.2
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 20,
-          "low_c": 16,
+          "date": "2026-11-30",
+          "high_c": 23,
+          "low_c": 19,
           "condition": "Cloudy",
           "symbol": "cloudy",
-          "precip_mm": 0.3
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 19,
-          "low_c": 16,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 0.9
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 20,
-          "low_c": 17,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 1.0
-        },
-        {
-          "date": "2026-11-30",
-          "high_c": 22,
-          "low_c": 18,
-          "condition": "Rain",
-          "symbol": "rain",
-          "precip_mm": 29.5
+          "precip_mm": 0.7
         },
         {
           "date": "2026-12-01",
           "high_c": 25,
           "low_c": 19,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 3.0
+          "condition": "Showers",
+          "symbol": "rainshowers_day",
+          "precip_mm": 10.3
         },
         {
           "date": "2026-12-02",
-          "high_c": 24,
+          "high_c": 25,
           "low_c": 20,
-          "condition": "–",
-          "symbol": null,
-          "precip_mm": 0.0
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 5.9
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 23,
+          "low_c": 18,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 9.7
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 18,
+          "low_c": 16,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.8
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 19,
+          "low_c": 16,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 0.8
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 22,
+          "low_c": 16,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 3.6
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 29,
-        "low_c": 22,
-        "condition": "Rain",
-        "symbol": "rain",
-        "precip_mm": 6.2
+        "date": "2026-11-30",
+        "high_c": 23,
+        "low_c": 19,
+        "condition": "Cloudy",
+        "symbol": "cloudy",
+        "precip_mm": 0.7
       }
     },
     {
@@ -1093,97 +821,73 @@
       "lon": -0.1276,
       "tz": "Europe/London",
       "ww": true,
-      "temp_c": 4,
+      "temp_c": 12,
       "condition": "Cloudy",
       "symbol": "cloudy",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 6,
-          "low_c": 1,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 7,
-          "low_c": 2,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 6,
-          "low_c": 2,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 5,
-          "low_c": 3,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 4,
-          "low_c": -1,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 4,
-          "low_c": -1,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 6,
-          "low_c": 3,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-11-30",
-          "high_c": 2,
-          "low_c": 0,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
+          "high_c": 12,
+          "low_c": 6,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-01",
-          "high_c": 2,
-          "low_c": -2,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
+          "high_c": 12,
+          "low_c": 10,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 2.2
         },
         {
           "date": "2026-12-02",
-          "high_c": 3,
-          "low_c": -1,
+          "high_c": 13,
+          "low_c": 6,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 22.6
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 7,
+          "low_c": 4,
           "condition": "Fair",
           "symbol": "fair_day",
           "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 5,
+          "low_c": 1,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 8,
+          "low_c": 4,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.5
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 8,
+          "low_c": 8,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 11.4
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 6,
-        "low_c": 1,
-        "condition": "Partly cloudy",
-        "symbol": "partlycloudy_day",
+        "date": "2026-11-30",
+        "high_c": 12,
+        "low_c": 6,
+        "condition": "Cloudy",
+        "symbol": "cloudy",
         "precip_mm": 0.0
       }
     },
@@ -1195,97 +899,73 @@
       "lon": 2.3522,
       "tz": "Europe/Paris",
       "ww": true,
-      "temp_c": 5,
+      "temp_c": 6,
       "condition": "Cloudy",
       "symbol": "cloudy",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 6,
-          "low_c": 1,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 6,
-          "low_c": 0,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 7,
-          "low_c": 4,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 0.4
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 3,
-          "low_c": 0,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 2,
-          "low_c": -3,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 2,
-          "low_c": -2,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 2,
-          "low_c": -2,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-11-30",
-          "high_c": 1,
-          "low_c": -3,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
+          "high_c": 6,
+          "low_c": 2,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-01",
-          "high_c": 0,
-          "low_c": -5,
+          "high_c": 5,
+          "low_c": 2,
           "condition": "Partly cloudy",
           "symbol": "partlycloudy_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-02",
+          "high_c": 9,
+          "low_c": 5,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 3.0
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 7,
+          "low_c": 2,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 6,
+          "low_c": 2,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
           "high_c": 4,
-          "low_c": -2,
+          "low_c": -1,
           "condition": "Clear",
           "symbol": "clearsky_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 2,
+          "low_c": -2,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
           "precip_mm": 0.0
         }
       ],
       "today": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "high_c": 6,
-        "low_c": 1,
-        "condition": "Fair",
-        "symbol": "fair_day",
+        "low_c": 2,
+        "condition": "Cloudy",
+        "symbol": "cloudy",
         "precip_mm": 0.0
       }
     },
@@ -1297,98 +977,74 @@
       "lon": 13.405,
       "tz": "Europe/Berlin",
       "ww": true,
-      "temp_c": 0,
-      "condition": "Cloudy",
-      "symbol": "cloudy",
+      "temp_c": 2,
+      "condition": "Partly cloudy",
+      "symbol": "partlycloudy_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 3,
-          "low_c": 0,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.3
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 2,
-          "low_c": -1,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 1,
-          "low_c": -1,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 1,
-          "low_c": -2,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 1,
-          "low_c": -3,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 0,
-          "low_c": -3,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 0,
-          "low_c": -4,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-11-30",
-          "high_c": -2,
-          "low_c": -6,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
+          "high_c": 2,
+          "low_c": -2,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-01",
-          "high_c": -2,
-          "low_c": -7,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
+          "high_c": 3,
+          "low_c": -1,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-02",
-          "high_c": 0,
-          "low_c": -6,
-          "condition": "Fair",
-          "symbol": "fair_day",
+          "high_c": 3,
+          "low_c": -2,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.9
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 6,
+          "low_c": 2,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 4.9
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 5,
+          "low_c": 0,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
           "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 6,
+          "low_c": 4,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.5
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 3,
+          "low_c": 1,
+          "condition": "Light sleet",
+          "symbol": "lightsleet",
+          "precip_mm": 1.4
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 3,
-        "low_c": 0,
-        "condition": "Cloudy",
-        "symbol": "cloudy",
-        "precip_mm": 0.3
+        "date": "2026-11-30",
+        "high_c": 2,
+        "low_c": -2,
+        "condition": "Partly cloudy",
+        "symbol": "partlycloudy_day",
+        "precip_mm": 0.0
       }
     },
     {
@@ -1401,96 +1057,72 @@
       "ww": true,
       "temp_c": 10,
       "condition": "Partly cloudy",
-      "symbol": "partlycloudy_night",
+      "symbol": "partlycloudy_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 16,
-          "low_c": 8,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 1.9
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 16,
-          "low_c": 6,
+          "date": "2026-11-30",
+          "high_c": 10,
+          "low_c": 4,
           "condition": "Partly cloudy",
           "symbol": "partlycloudy_day",
-          "precip_mm": 0.1
+          "precip_mm": 0.3
         },
         {
-          "date": "2026-11-25",
-          "high_c": 18,
-          "low_c": 12,
-          "condition": "Heavy rain",
-          "symbol": "heavyrain",
-          "precip_mm": 13.5
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 14,
-          "low_c": 11,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 5.3
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 14,
-          "low_c": 9,
-          "condition": "Showers",
-          "symbol": "rainshowers_day",
-          "precip_mm": 11.1
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 14,
+          "date": "2026-12-01",
+          "high_c": 12,
           "low_c": 6,
           "condition": "Fair",
           "symbol": "fair_day",
           "precip_mm": 0.0
         },
         {
-          "date": "2026-11-29",
-          "high_c": 12,
-          "low_c": 7,
+          "date": "2026-12-02",
+          "high_c": 11,
+          "low_c": 3,
+          "condition": "Clear",
+          "symbol": "clearsky_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 11,
+          "low_c": 2,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 10,
+          "low_c": 1,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 11,
+          "low_c": 3,
           "condition": "Partly cloudy",
           "symbol": "partlycloudy_day",
           "precip_mm": 0.0
         },
         {
-          "date": "2026-11-30",
-          "high_c": 7,
-          "low_c": 5,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 5.6
-        },
-        {
-          "date": "2026-12-01",
+          "date": "2026-12-06",
           "high_c": 10,
-          "low_c": 6,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 3.2
-        },
-        {
-          "date": "2026-12-02",
-          "high_c": 11,
-          "low_c": 4,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
+          "low_c": 2,
+          "condition": "Clear",
+          "symbol": "clearsky_day",
           "precip_mm": 0.0
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 16,
-        "low_c": 8,
-        "condition": "Light showers",
-        "symbol": "lightrainshowers_day",
-        "precip_mm": 1.9
+        "date": "2026-11-30",
+        "high_c": 10,
+        "low_c": 4,
+        "condition": "Partly cloudy",
+        "symbol": "partlycloudy_day",
+        "precip_mm": 0.3
       }
     },
     {
@@ -1501,98 +1133,74 @@
       "lon": 28.9784,
       "tz": "Europe/Istanbul",
       "ww": true,
-      "temp_c": 15,
-      "condition": "Clear",
-      "symbol": "clearsky_night",
+      "temp_c": 8,
+      "condition": "Light rain",
+      "symbol": "lightrain",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 19,
-          "low_c": 13,
-          "condition": "Showers",
-          "symbol": "rainshowers_day",
-          "precip_mm": 7.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 11,
-          "low_c": 5,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 2.7
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 9,
-          "low_c": 3,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 13,
-          "low_c": 6,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 17,
-          "low_c": 13,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 4.7
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 16,
-          "low_c": 12,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.3
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 12,
-          "low_c": 9,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 2.4
-        },
-        {
           "date": "2026-11-30",
-          "high_c": 9,
-          "low_c": 8,
+          "high_c": 8,
+          "low_c": 6,
           "condition": "Light rain",
           "symbol": "lightrain",
-          "precip_mm": 2.0
+          "precip_mm": 2.6
         },
         {
           "date": "2026-12-01",
-          "high_c": 9,
-          "low_c": 8,
+          "high_c": 6,
+          "low_c": 5,
           "condition": "Light rain",
           "symbol": "lightrain",
-          "precip_mm": 1.6
+          "precip_mm": 4.4
         },
         {
           "date": "2026-12-02",
           "high_c": 7,
           "low_c": 6,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 2.9
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 8,
+          "low_c": 6,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.6
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 7,
+          "low_c": 3,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 8,
+          "low_c": 2,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 7,
+          "low_c": 4,
           "condition": "Light rain",
           "symbol": "lightrain",
-          "precip_mm": 1.4
+          "precip_mm": 1.1
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 19,
-        "low_c": 13,
-        "condition": "Showers",
-        "symbol": "rainshowers_day",
-        "precip_mm": 7.0
+        "date": "2026-11-30",
+        "high_c": 8,
+        "low_c": 6,
+        "condition": "Light rain",
+        "symbol": "lightrain",
+        "precip_mm": 2.6
       }
     },
     {
@@ -1603,98 +1211,74 @@
       "lon": 37.6173,
       "tz": "Europe/Moscow",
       "ww": true,
-      "temp_c": 0,
-      "condition": "Cloudy",
-      "symbol": "cloudy",
+      "temp_c": -6,
+      "condition": "Partly cloudy",
+      "symbol": "partlycloudy_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 1,
-          "low_c": -1,
-          "condition": "Light snow",
-          "symbol": "lightsnow",
-          "precip_mm": 0.5
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 0,
-          "low_c": -2,
-          "condition": "Snow",
-          "symbol": "snow",
-          "precip_mm": 6.1
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": -1,
-          "low_c": -4,
-          "condition": "Light snow",
-          "symbol": "lightsnow",
-          "precip_mm": 8.1
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": -1,
-          "low_c": -3,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 1.4
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": -2,
-          "low_c": -3,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.7
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": -2,
-          "low_c": -5,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.9
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": -4,
-          "low_c": -5,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.2
-        },
-        {
           "date": "2026-11-30",
-          "high_c": -3,
-          "low_c": -7,
+          "high_c": -6,
+          "low_c": -9,
           "condition": "Partly cloudy",
           "symbol": "partlycloudy_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-01",
-          "high_c": 0,
-          "low_c": -5,
-          "condition": "Light snow",
-          "symbol": "lightsnow",
-          "precip_mm": 1.0
+          "high_c": -8,
+          "low_c": -9,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
         },
         {
           "date": "2026-12-02",
-          "high_c": -2,
+          "high_c": -5,
+          "low_c": -11,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": -8,
+          "low_c": -11,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": -9,
+          "low_c": -11,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": -3,
+          "low_c": -11,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": -1,
           "low_c": -3,
           "condition": "Cloudy",
           "symbol": "cloudy",
-          "precip_mm": 0.3
+          "precip_mm": 0.2
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 1,
-        "low_c": -1,
-        "condition": "Light snow",
-        "symbol": "lightsnow",
-        "precip_mm": 0.5
+        "date": "2026-11-30",
+        "high_c": -6,
+        "low_c": -9,
+        "condition": "Partly cloudy",
+        "symbol": "partlycloudy_day",
+        "precip_mm": 0.0
       }
     },
     {
@@ -1705,98 +1289,74 @@
       "lon": 31.2357,
       "tz": "Africa/Cairo",
       "ww": true,
-      "temp_c": 15,
+      "temp_c": 22,
       "condition": "Clear",
       "symbol": "clearsky_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 25,
-          "low_c": 15,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 25,
-          "low_c": 15,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 25,
-          "low_c": 17,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 24,
-          "low_c": 15,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 25,
-          "low_c": 16,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 25,
-          "low_c": 16,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.1
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 25,
-          "low_c": 16,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-11-30",
-          "high_c": 26,
-          "low_c": 16,
+          "high_c": 22,
+          "low_c": 13,
           "condition": "Clear",
           "symbol": "clearsky_day",
-          "precip_mm": 0.0
+          "precip_mm": 0.4
         },
         {
           "date": "2026-12-01",
-          "high_c": 23,
+          "high_c": 22,
           "low_c": 14,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 1.1
+        },
+        {
+          "date": "2026-12-02",
+          "high_c": 20,
+          "low_c": 14,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.3
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 19,
+          "low_c": 12,
+          "condition": "Clear",
+          "symbol": "clearsky_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 19,
+          "low_c": 12,
           "condition": "Fair",
           "symbol": "fair_day",
           "precip_mm": 0.0
         },
         {
-          "date": "2026-12-02",
-          "high_c": 22,
-          "low_c": 15,
+          "date": "2026-12-05",
+          "high_c": 19,
+          "low_c": 12,
           "condition": "Fair",
           "symbol": "fair_day",
           "precip_mm": 0.1
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 20,
+          "low_c": 12,
+          "condition": "Clear",
+          "symbol": "clearsky_day",
+          "precip_mm": 0.0
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 25,
-        "low_c": 15,
-        "condition": "Partly cloudy",
-        "symbol": "partlycloudy_day",
-        "precip_mm": 0.0
+        "date": "2026-11-30",
+        "high_c": 22,
+        "low_c": 13,
+        "condition": "Clear",
+        "symbol": "clearsky_day",
+        "precip_mm": 0.4
       }
     },
     {
@@ -1807,98 +1367,74 @@
       "lon": 28.0473,
       "tz": "Africa/Johannesburg",
       "ww": true,
-      "temp_c": 20,
-      "condition": "Cloudy",
-      "symbol": "cloudy",
+      "temp_c": 25,
+      "condition": "Clear",
+      "symbol": "clearsky_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 28,
-          "low_c": 20,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 3.8
+          "date": "2026-11-30",
+          "high_c": 25,
+          "low_c": 12,
+          "condition": "Clear",
+          "symbol": "clearsky_day",
+          "precip_mm": 0.0
         },
         {
-          "date": "2026-11-24",
-          "high_c": 24,
-          "low_c": 16,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 7.7
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 22,
-          "low_c": 16,
-          "condition": "Showers",
-          "symbol": "rainshowers_day",
-          "precip_mm": 7.3
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 23,
-          "low_c": 16,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 1.8
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 23,
-          "low_c": 15,
+          "date": "2026-12-01",
+          "high_c": 26,
+          "low_c": 18,
           "condition": "Partly cloudy",
           "symbol": "partlycloudy_day",
-          "precip_mm": 0.2
+          "precip_mm": 0.0
         },
         {
-          "date": "2026-11-28",
-          "high_c": 25,
-          "low_c": 16,
+          "date": "2026-12-02",
+          "high_c": 30,
+          "low_c": 19,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.3
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 26,
+          "low_c": 21,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 6.6
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 24,
+          "low_c": 17,
           "condition": "Light showers",
           "symbol": "lightrainshowers_day",
           "precip_mm": 6.5
         },
         {
-          "date": "2026-11-29",
-          "high_c": 25,
-          "low_c": 17,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.7
+          "date": "2026-12-05",
+          "high_c": 18,
+          "low_c": 13,
+          "condition": "Heavy rain",
+          "symbol": "heavyrain",
+          "precip_mm": 34.7
         },
         {
-          "date": "2026-11-30",
-          "high_c": 26,
-          "low_c": 16,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.2
-        },
-        {
-          "date": "2026-12-01",
-          "high_c": 26,
-          "low_c": 16,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.4
-        },
-        {
-          "date": "2026-12-02",
-          "high_c": 29,
-          "low_c": 18,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.3
+          "date": "2026-12-06",
+          "high_c": 16,
+          "low_c": 12,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.8
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 28,
-        "low_c": 20,
-        "condition": "Light rain",
-        "symbol": "lightrain",
-        "precip_mm": 3.8
+        "date": "2026-11-30",
+        "high_c": 25,
+        "low_c": 12,
+        "condition": "Clear",
+        "symbol": "clearsky_day",
+        "precip_mm": 0.0
       }
     },
     {
@@ -1909,77 +1445,21 @@
       "lon": 55.2708,
       "tz": "Asia/Dubai",
       "ww": true,
-      "temp_c": 24,
-      "condition": "Clear",
-      "symbol": "clearsky_day",
+      "temp_c": 30,
+      "condition": "Partly cloudy",
+      "symbol": "partlycloudy_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 32,
-          "low_c": 24,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
+          "date": "2026-11-30",
           "high_c": 30,
           "low_c": 22,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
           "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 29,
-          "low_c": 21,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 28,
-          "low_c": 24,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 26,
-          "low_c": 21,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 27,
-          "low_c": 21,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 27,
-          "low_c": 21,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.1
-        },
-        {
-          "date": "2026-11-30",
-          "high_c": 27,
-          "low_c": 22,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.1
         },
         {
           "date": "2026-12-01",
-          "high_c": 27,
+          "high_c": 28,
           "low_c": 22,
           "condition": "Clear",
           "symbol": "clearsky_day",
@@ -1987,19 +1467,51 @@
         },
         {
           "date": "2026-12-02",
-          "high_c": 27,
+          "high_c": 28,
+          "low_c": 22,
+          "condition": "Clear",
+          "symbol": "clearsky_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 28,
+          "low_c": 21,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 29,
           "low_c": 21,
           "condition": "Clear",
           "symbol": "clearsky_day",
           "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 28,
+          "low_c": 23,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.1
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 28,
+          "low_c": 26,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 32,
-        "low_c": 24,
-        "condition": "Fair",
-        "symbol": "fair_day",
+        "date": "2026-11-30",
+        "high_c": 30,
+        "low_c": 22,
+        "condition": "Partly cloudy",
+        "symbol": "partlycloudy_day",
         "precip_mm": 0.0
       }
     },
@@ -2011,69 +1523,13 @@
       "lon": 77.209,
       "tz": "Asia/Kolkata",
       "ww": true,
-      "temp_c": 18,
+      "temp_c": 23,
       "condition": "Clear",
       "symbol": "clearsky_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 24,
-          "low_c": 16,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 24,
-          "low_c": 14,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 24,
-          "low_c": 13,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 22,
-          "low_c": 13,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 22,
-          "low_c": 12,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 21,
-          "low_c": 13,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 21,
-          "low_c": 12,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-11-30",
-          "high_c": 21,
+          "high_c": 23,
           "low_c": 13,
           "condition": "Clear",
           "symbol": "clearsky_day",
@@ -2089,17 +1545,49 @@
         },
         {
           "date": "2026-12-02",
+          "high_c": 21,
+          "low_c": 13,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 20,
+          "low_c": 13,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
           "high_c": 20,
           "low_c": 12,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 21,
+          "low_c": 14,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 21,
+          "low_c": 13,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
           "precip_mm": 0.0
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 24,
-        "low_c": 16,
+        "date": "2026-11-30",
+        "high_c": 23,
+        "low_c": 13,
         "condition": "Clear",
         "symbol": "clearsky_day",
         "precip_mm": 0.0
@@ -2114,97 +1602,73 @@
       "tz": "Asia/Bangkok",
       "ww": true,
       "temp_c": 32,
-      "condition": "Clear",
-      "symbol": "clearsky_day",
+      "condition": "Light rain",
+      "symbol": "lightrain",
       "days": [
-        {
-          "date": "2026-11-23",
-          "high_c": 34,
-          "low_c": 29,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 35,
-          "low_c": 26,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 34,
-          "low_c": 26,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.3
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 33,
-          "low_c": 26,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 34,
-          "low_c": 25,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.3
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 35,
-          "low_c": 26,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 34,
-          "low_c": 26,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.3
-        },
         {
           "date": "2026-11-30",
           "high_c": 32,
-          "low_c": 26,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 0.7
+          "low_c": 25,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 3.1
         },
         {
           "date": "2026-12-01",
-          "high_c": 34,
-          "low_c": 26,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 1.4
+          "high_c": 33,
+          "low_c": 24,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.4
         },
         {
           "date": "2026-12-02",
           "high_c": 34,
           "low_c": 26,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 1.3
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.2
+        },
+        {
+          "date": "2026-12-03",
+          "high_c": 35,
+          "low_c": 26,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 33,
+          "low_c": 26,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 0.7
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 32,
+          "low_c": 26,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 2.1
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 33,
+          "low_c": 26,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 1.9
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 34,
-        "low_c": 29,
-        "condition": "Partly cloudy",
-        "symbol": "partlycloudy_day",
-        "precip_mm": 0.0
+        "date": "2026-11-30",
+        "high_c": 32,
+        "low_c": 25,
+        "condition": "Light rain",
+        "symbol": "lightrain",
+        "precip_mm": 3.1
       }
     },
     {
@@ -2216,97 +1680,73 @@
       "tz": "Asia/Singapore",
       "ww": true,
       "temp_c": 31,
-      "condition": "Heavy showers",
-      "symbol": "heavyrainshowers_day",
+      "condition": "Rain",
+      "symbol": "rain",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 32,
-          "low_c": 25,
-          "condition": "Rain",
-          "symbol": "rain",
-          "precip_mm": 10.7
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 30,
-          "low_c": 24,
-          "condition": "Heavy rain",
-          "symbol": "heavyrain",
-          "precip_mm": 15.6
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 32,
-          "low_c": 24,
-          "condition": "Rain",
-          "symbol": "rain",
-          "precip_mm": 11.7
-        },
-        {
-          "date": "2026-11-26",
+          "date": "2026-11-30",
           "high_c": 31,
-          "low_c": 24,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 30,
           "low_c": 23,
           "condition": "Rain",
           "symbol": "rain",
-          "precip_mm": 21.3
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 30,
-          "low_c": 24,
-          "condition": "Showers",
-          "symbol": "rainshowers_day",
-          "precip_mm": 20.0
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 30,
-          "low_c": 24,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 8.0
-        },
-        {
-          "date": "2026-11-30",
-          "high_c": 30,
-          "low_c": 24,
-          "condition": "Rain",
-          "symbol": "rain",
-          "precip_mm": 11.7
+          "precip_mm": 19.6
         },
         {
           "date": "2026-12-01",
+          "high_c": 30,
+          "low_c": 23,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 7.7
+        },
+        {
+          "date": "2026-12-02",
+          "high_c": 32,
+          "low_c": 24,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 6.6
+        },
+        {
+          "date": "2026-12-03",
           "high_c": 29,
           "low_c": 24,
           "condition": "Light rain",
           "symbol": "lightrain",
-          "precip_mm": 13.9
+          "precip_mm": 12.4
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-04",
           "high_c": 27,
+          "low_c": 24,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 6.9
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 28,
           "low_c": 24,
           "condition": "Rain",
           "symbol": "rain",
-          "precip_mm": 12.2
+          "precip_mm": 9.3
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 31,
+          "low_c": 24,
+          "condition": "Light showers",
+          "symbol": "lightrainshowers_day",
+          "precip_mm": 3.1
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 32,
-        "low_c": 25,
+        "date": "2026-11-30",
+        "high_c": 31,
+        "low_c": 23,
         "condition": "Rain",
         "symbol": "rain",
-        "precip_mm": 10.7
+        "precip_mm": 19.6
       }
     },
     {
@@ -2317,76 +1757,36 @@
       "lon": 116.4074,
       "tz": "Asia/Shanghai",
       "ww": true,
-      "temp_c": 6,
+      "temp_c": 16,
       "condition": "Clear",
       "symbol": "clearsky_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 7,
-          "low_c": 0,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 4,
-          "low_c": -1,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 7,
-          "low_c": -3,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 12,
-          "low_c": 0,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 11,
-          "low_c": 5,
-          "condition": "Light showers",
-          "symbol": "lightrainshowers_day",
-          "precip_mm": 1.1
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 8,
-          "low_c": 0,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 2.0
-        },
-        {
-          "date": "2026-11-29",
-          "high_c": 6,
-          "low_c": 0,
-          "condition": "Fair",
-          "symbol": "fair_day",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-11-30",
-          "high_c": 9,
-          "low_c": 0,
+          "high_c": 16,
+          "low_c": -2,
           "condition": "Clear",
           "symbol": "clearsky_day",
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-01",
+          "high_c": 8,
+          "low_c": 2,
+          "condition": "Fair",
+          "symbol": "fair_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "high_c": 8,
+          "low_c": 1,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
           "high_c": 9,
           "low_c": 3,
           "condition": "Partly cloudy",
@@ -2394,18 +1794,34 @@
           "precip_mm": 0.0
         },
         {
-          "date": "2026-12-02",
-          "high_c": 7,
-          "low_c": -1,
+          "date": "2026-12-04",
+          "high_c": 9,
+          "low_c": 4,
           "condition": "Partly cloudy",
           "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 6,
+          "low_c": 3,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 3,
+          "low_c": -1,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
           "precip_mm": 0.0
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 7,
-        "low_c": 0,
+        "date": "2026-11-30",
+        "high_c": 16,
+        "low_c": -2,
         "condition": "Clear",
         "symbol": "clearsky_day",
         "precip_mm": 0.0
@@ -2419,77 +1835,21 @@
       "lon": 121.4737,
       "tz": "Asia/Shanghai",
       "ww": true,
-      "temp_c": 16,
-      "condition": "Cloudy",
-      "symbol": "cloudy",
+      "temp_c": 20,
+      "condition": "Clear",
+      "symbol": "clearsky_day",
       "days": [
         {
-          "date": "2026-11-23",
-          "high_c": 16,
-          "low_c": 13,
-          "condition": "Light rain",
-          "symbol": "lightrain",
-          "precip_mm": 0.7
-        },
-        {
-          "date": "2026-11-24",
-          "high_c": 12,
-          "low_c": 5,
-          "condition": "Partly cloudy",
-          "symbol": "partlycloudy_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-25",
-          "high_c": 11,
-          "low_c": 2,
-          "condition": "Cloudy",
-          "symbol": "cloudy",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-26",
-          "high_c": 18,
-          "low_c": 8,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "high_c": 19,
-          "low_c": 10,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-28",
-          "high_c": 18,
+          "date": "2026-11-30",
+          "high_c": 20,
           "low_c": 9,
           "condition": "Clear",
           "symbol": "clearsky_day",
           "precip_mm": 0.0
         },
         {
-          "date": "2026-11-29",
-          "high_c": 15,
-          "low_c": 7,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "high_c": 20,
-          "low_c": 11,
-          "condition": "Clear",
-          "symbol": "clearsky_day",
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-12-01",
-          "high_c": 22,
+          "high_c": 23,
           "low_c": 13,
           "condition": "Clear",
           "symbol": "clearsky_day",
@@ -2497,20 +1857,52 @@
         },
         {
           "date": "2026-12-02",
+          "high_c": 20,
+          "low_c": 16,
+          "condition": "Cloudy",
+          "symbol": "cloudy",
+          "precip_mm": 0.2
+        },
+        {
+          "date": "2026-12-03",
           "high_c": 23,
-          "low_c": 15,
+          "low_c": 16,
           "condition": "Fair",
           "symbol": "fair_day",
-          "precip_mm": 0.0
+          "precip_mm": 0.3
+        },
+        {
+          "date": "2026-12-04",
+          "high_c": 22,
+          "low_c": 14,
+          "condition": "Light rain",
+          "symbol": "lightrain",
+          "precip_mm": 4.1
+        },
+        {
+          "date": "2026-12-05",
+          "high_c": 28,
+          "low_c": 20,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 0.3
+        },
+        {
+          "date": "2026-12-06",
+          "high_c": 22,
+          "low_c": 17,
+          "condition": "Partly cloudy",
+          "symbol": "partlycloudy_day",
+          "precip_mm": 1.7
         }
       ],
       "today": {
-        "date": "2026-11-23",
-        "high_c": 16,
-        "low_c": 13,
-        "condition": "Light rain",
-        "symbol": "lightrain",
-        "precip_mm": 0.7
+        "date": "2026-11-30",
+        "high_c": 20,
+        "low_c": 9,
+        "condition": "Clear",
+        "symbol": "clearsky_day",
+        "precip_mm": 0.0
       }
     },
     {
@@ -2836,5 +2228,5 @@
       }
     }
   ],
-  "week_start": "2026-11-23"
+  "week_start": "2026-11-30"
 }
