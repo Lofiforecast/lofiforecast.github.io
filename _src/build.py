@@ -54,7 +54,7 @@ BOT_NOTE_WEB = {
 LINKS = {
     'instagram': ('Instagram', 'https://www.instagram.com/lofiforecast', '@lofiforecast'),
     'x': ('X', 'https://x.com/LofiForecastHK', '@LofiForecastHK'),
-    'youtube': ('YouTube', 'https://www.youtube.com/@LofiForecastHK', 'Lofi Forecast HK'),
+    'youtube': ('YouTube', 'https://www.youtube.com/@LofiForecastHK-h7w', 'Lofi Forecast HK'),
     'spotify_artist': ('Spotify', 'https://open.spotify.com/artist/1LK2qxGbi3WpjXa2NMMUFH', 'Temple Street'),
 }
 # warning code -> css severity class (colours follow HKO's own signal colours where they exist)
