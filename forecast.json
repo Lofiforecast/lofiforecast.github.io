@@ -4,9 +4,9 @@
   "artist": "Temple Street",
   "city": "Hong Kong",
   "url": "https://lofiforecast.github.io/",
-  "generated_at": "2026-12-01T12:07:05+08:00",
+  "generated_at": "2026-12-01T21:08:17+08:00",
   "update_schedule": "hourly at about :07 HKT (HKO publishes the current reading at about :02 each hour)",
-  "stale_after": "2026-12-01T13:37:05+08:00",
+  "stale_after": "2026-12-01T22:38:17+08:00",
   "source": {
     "name": "Hong Kong Observatory",
     "attribution": "Data: Hong Kong Observatory",
@@ -20,33 +20,28 @@
       "ocf": "https://maps.weather.gov.hk/ocf/dat/HKO.xml"
     },
     "hko_update_times": {
-      "rhrread": "2026-12-01T12:02:00+08:00",
-      "fnd": "2026-12-01T11:30:00+08:00",
-      "flw": "2026-12-01T11:45:00+08:00",
-      "wind_10min": "2026-12-01T11:50:00+08:00"
+      "rhrread": "2026-12-01T21:02:00+08:00",
+      "fnd": "2026-12-01T16:30:00+08:00",
+      "flw": "2026-12-01T20:45:00+08:00",
+      "wind_10min": "2026-12-01T21:00:00+08:00"
     },
     "terms": "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf"
   },
-  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-01 | obs_time=12:02 HKT | temp_c=25 | high_c=24 | low_c=22 | rain_pct=10 | humidity_pct=67 | condition=Sunny periods | warnings=none | mood=Sunny Day | source=Hong Kong Observatory",
+  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-01 | obs_time=21:02 HKT | temp_c=23 | high_c=25 | low_c=22 | rain_pct=10 | humidity_pct=80 | condition=Mainly fine | warnings=none | mood=After Dark | source=Hong Kong Observatory",
   "current": {
-    "obs_time": "2026-12-01T12:02:00+08:00",
+    "obs_time": "2026-12-01T21:02:00+08:00",
     "station": "Hong Kong Observatory",
-    "temp_c": 25,
-    "humidity_pct": 67,
-    "hko_icon": 51,
-    "condition": "Sunny periods",
-    "uv_index": {
-      "value": 3,
-      "desc": "moderate",
-      "place": "King's Park",
-      "period": "During the past hour"
-    },
+    "temp_c": 23,
+    "humidity_pct": 80,
+    "hko_icon": 77,
+    "condition": "Mainly fine",
+    "uv_index": null,
     "wind": {
       "station": "King's Park",
-      "obs_time": "2026-12-01T11:50:00+08:00",
-      "direction": "Northeast",
-      "mean_kmh": 5,
-      "gust_kmh": 14,
+      "obs_time": "2026-12-01T21:00:00+08:00",
+      "direction": "East",
+      "mean_kmh": 11,
+      "gust_kmh": 15,
       "source": "HKO latest 10-minute mean wind (https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv)"
     },
     "hko_message": null,
@@ -54,17 +49,17 @@
   },
   "today": {
     "date": "2026-12-01",
-    "high_c": 24,
+    "high_c": 25,
     "low_c": 22,
     "high_low_source": "HKO OCF daily (HKO)",
     "chance_of_rain": "< 10%",
     "chance_of_rain_source": "HKO OCF daily chance of rain (HKO)",
     "psr": null,
     "wind_forecast": null,
-    "local_forecast": "Mainly fine. Moderate easterly winds.",
-    "forecast_period": "Weather forecast for this afternoon and tonight",
-    "outlook": "Mainly fine during the day in the next couple of days. Hot in some areas. Windier on Friday. One or two rain patches on Saturday. Becoming humid and warm in the following couple of days.",
-    "general_situation": "An anticyclone aloft is affecting the coast of Guangdong. The weather is mainly fine over the region.",
+    "local_forecast": "Becoming cloudy. The minimum temperature will be about 22 degrees tomorrow morning. Warm with sunny periods during the day. The maximum temperature will be around 26 degrees in the urban areas, and a couple of degrees higher in the New Territories. Moderate easterly winds.",
+    "forecast_period": "Weather forecast for tonight and tomorrow",
+    "outlook": "Mainly fine on Thursday, hot during the day. Windier on Friday. One or two rain patches on Saturday. Humid in the following couple of days, rather warm during the day.",
+    "general_situation": "Under the influence of the subtropical ridge, the weather is mainly fine over the coast of southern China.",
     "tropical_cyclone_info": null
   },
   "warnings": {
@@ -72,13 +67,14 @@
     "recently_cancelled": []
   },
   "mood": {
-    "name": "Sunny Day",
-    "vibe": "sunny_bright",
+    "name": "After Dark",
+    "vibe": "evening_night_fine",
     "why": [
-      "sunny/fine (icons [51], high 24)"
+      "sunny/fine (icons [77], high 25)",
+      "evening/night (21:00) -> night vibe"
     ],
-    "playlist_id": "1Ua1uV4TjGrHLcUdYoJz3L",
-    "playlist_url": "https://open.spotify.com/playlist/1Ua1uV4TjGrHLcUdYoJz3L"
+    "playlist_id": "4xqydzExGZlPDabPYBw5Q4",
+    "playlist_url": "https://open.spotify.com/playlist/4xqydzExGZlPDabPYBw5Q4"
   },
   "radio_playlist_url": "https://open.spotify.com/playlist/36d2IehKB5C1TYZgQOuIch",
   "playlists": {
@@ -103,7 +99,7 @@
       "icon": 51,
       "icon_label": "Sunny periods",
       "psr": "Low",
-      "weather": "Sunny periods.",
+      "weather": "Mainly cloudy. Warm with sunny periods during the day.",
       "wind": "East force 3."
     },
     {
@@ -200,12 +196,12 @@
     {
       "date": "2026-12-10",
       "weekday": "Thursday",
-      "min_c": 22,
-      "max_c": 25,
+      "min_c": 21,
+      "max_c": 24,
       "min_rh": 75,
       "max_rh": 95,
-      "icon": 54,
-      "icon_label": "Sunny intervals, showers",
+      "icon": 62,
+      "icon_label": "Light rain",
       "psr": "Medium Low",
       "weather": "Mainly cloudy with one or two rain patches. Bright periods during the day.",
       "wind": "East force 4, occasionally force 5 offshore."
