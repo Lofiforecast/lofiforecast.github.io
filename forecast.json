@@ -4,9 +4,9 @@
   "artist": "Temple Street",
   "city": "Hong Kong",
   "url": "https://lofiforecast.github.io/",
-  "generated_at": "2026-12-04T08:08:32+08:00",
+  "generated_at": "2026-12-04T13:07:06+08:00",
   "update_schedule": "hourly at about :07 HKT (HKO publishes the current reading at about :02 each hour)",
-  "stale_after": "2026-12-04T09:38:32+08:00",
+  "stale_after": "2026-12-04T14:37:06+08:00",
   "source": {
     "name": "Hong Kong Observatory",
     "attribution": "Data: Hong Kong Observatory",
@@ -20,33 +20,33 @@
       "ocf": "https://maps.weather.gov.hk/ocf/dat/HKO.xml"
     },
     "hko_update_times": {
-      "rhrread": "2026-12-04T08:02:00+08:00",
-      "fnd": "2026-12-04T07:50:00+08:00",
-      "flw": "2026-12-04T07:45:00+08:00",
-      "wind_10min": "2026-12-04T08:00:00+08:00"
+      "rhrread": "2026-12-04T13:02:00+08:00",
+      "fnd": "2026-12-04T11:30:00+08:00",
+      "flw": "2026-12-04T12:45:00+08:00",
+      "wind_10min": "2026-12-04T12:50:00+08:00"
     },
     "terms": "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf"
   },
-  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-04 | obs_time=08:02 HKT | temp_c=24 | high_c=25 | low_c=23 | rain_pct=40 | humidity_pct=79 | condition=Sunny intervals | warnings=none | mood=Rainy Window | source=Hong Kong Observatory",
+  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-04 | obs_time=13:02 HKT | temp_c=25 | high_c=25 | low_c=23 | rain_pct=40 | humidity_pct=73 | condition=Cloudy | warnings=none | mood=Rainy Window | source=Hong Kong Observatory",
   "current": {
-    "obs_time": "2026-12-04T08:02:00+08:00",
+    "obs_time": "2026-12-04T13:02:00+08:00",
     "station": "Hong Kong Observatory",
-    "temp_c": 24,
-    "humidity_pct": 79,
-    "hko_icon": 52,
-    "condition": "Sunny intervals",
+    "temp_c": 25,
+    "humidity_pct": 73,
+    "hko_icon": 60,
+    "condition": "Cloudy",
     "uv_index": {
-      "value": 0,
-      "desc": "low",
+      "value": 3,
+      "desc": "moderate",
       "place": "King's Park",
       "period": "During the past hour"
     },
     "wind": {
       "station": "King's Park",
-      "obs_time": "2026-12-04T08:00:00+08:00",
+      "obs_time": "2026-12-04T12:50:00+08:00",
       "direction": "East",
-      "mean_kmh": 14,
-      "gust_kmh": 27,
+      "mean_kmh": 19,
+      "gust_kmh": 30,
       "source": "HKO latest 10-minute mean wind (https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv)"
     },
     "hko_message": null,
@@ -56,14 +56,14 @@
     "date": "2026-12-04",
     "high_c": 25,
     "low_c": 23,
-    "high_low_source": "HKO 9-day forecast (fnd)",
+    "high_low_source": "HKO OCF daily (HKO)",
     "chance_of_rain": "40%",
     "chance_of_rain_source": "HKO OCF daily chance of rain (HKO)",
-    "psr": "Low",
-    "wind_forecast": "East force 4 to 5, occasionally force 6 offshore, up to force 7 on high ground.",
-    "local_forecast": "Mainly cloudy. One or two light rain patches in the morning and at night. Bright periods during the day with a maximum temperature of around 25 degrees in the urban areas, and a couple of degrees higher in the New Territories. Moderate to fresh easterly winds, occasionally strong offshore and on high ground.",
-    "forecast_period": "Weather forecast for today",
-    "outlook": "One or two rain patches at first tomorrow. Sunny intervals in the afternoon. Humid early next week, hot during the day. Becoming fresh northeasterly winds with temperatures falling progressively in the middle and latter parts of next week.",
+    "psr": null,
+    "wind_forecast": null,
+    "local_forecast": "Cloudy with one or two light rain patches. Moderate to fresh easterly winds, occasionally strong offshore and on high ground.",
+    "forecast_period": "Weather forecast for this afternoon and tonight",
+    "outlook": "One or two rain patches at first tomorrow. Sunny intervals in the afternoon. Humid early next week, hot during the day. Becoming fresh northeasterly winds with a few rain patches in the middle and latter parts of next week, and it will become cool progressively.",
     "general_situation": "A fresh to strong easterly airstream is affecting the coast of Guangdong. Meanwhile, a band of clouds is covering the region.",
     "tropical_cyclone_info": null
   },
@@ -75,7 +75,7 @@
     "name": "Rainy Window",
     "vibe": "light_rain",
     "why": [
-      "rain/showers (icons [52], chance of rain 40%)"
+      "rain/showers (icons [60], chance of rain 40%)"
     ],
     "playlist_id": "3t8rjvgrSouvE1B4KSPLJe",
     "playlist_url": "https://open.spotify.com/playlist/3t8rjvgrSouvE1B4KSPLJe"
@@ -94,19 +94,6 @@
   },
   "forecast_9day": [
     {
-      "date": "2026-12-04",
-      "weekday": "Friday",
-      "min_c": 23,
-      "max_c": 25,
-      "min_rh": 65,
-      "max_rh": 90,
-      "icon": 52,
-      "icon_label": "Sunny intervals",
-      "psr": "Low",
-      "weather": "Mainly cloudy. Bright periods during the day. One or two light rain patches in the morning and at night.",
-      "wind": "East force 4 to 5, occasionally force 6 offshore, up to force 7 on high ground."
-    },
-    {
       "date": "2026-12-05",
       "weekday": "Saturday",
       "min_c": 24,
@@ -117,7 +104,7 @@
       "icon_label": "Sunny intervals, showers",
       "psr": "Low",
       "weather": "Mainly cloudy. One or two rain patches at first. Sunny intervals in the afternoon. Coastal mist at night.",
-      "wind": "East force 4 to 5, becoming southeast force 3 later."
+      "wind": "East force 4 to 5, occasionally force 6 on high ground at first. Becoming southeast force 3 later."
     },
     {
       "date": "2026-12-06",
@@ -142,7 +129,7 @@
       "icon": 54,
       "icon_label": "Sunny intervals, showers",
       "psr": "Low",
-      "weather": "Sunny intervals and one or two showers. Visibility relatively low in some areas in the morning and at night. Hot during the day.",
+      "weather": "Sunny intervals and one or two showers. Visibility relatively low in some areas in the morning. Hot during the day.",
       "wind": "South to southeast force 3."
     },
     {
@@ -154,48 +141,48 @@
       "max_rh": 95,
       "icon": 54,
       "icon_label": "Sunny intervals, showers",
-      "psr": "Medium",
-      "weather": "Mainly cloudy with a few showers. Visibility relatively low in some areas in the morning. Hot with sunny intervals during the day.",
+      "psr": "Medium Low",
+      "weather": "Mainly cloudy with a few showers. Visibility relatively low in some areas in the morning and at night. Hot with sunny intervals during the day.",
       "wind": "South to southeast force 3."
     },
     {
       "date": "2026-12-09",
       "weekday": "Wednesday",
-      "min_c": 22,
+      "min_c": 21,
       "max_c": 26,
       "min_rh": 75,
       "max_rh": 95,
       "icon": 62,
       "icon_label": "Light rain",
       "psr": "Medium Low",
-      "weather": "Mainly cloudy with a few rain patches. Visibility relatively low in some areas at first.",
+      "weather": "Mainly cloudy with a few showers. Visibility relatively low in some areas at first. Temperatures will fall gradually later.",
       "wind": "Light winds force 2, becoming northeast force 4 later."
     },
     {
       "date": "2026-12-10",
       "weekday": "Thursday",
-      "min_c": 20,
-      "max_c": 23,
-      "min_rh": 70,
-      "max_rh": 90,
+      "min_c": 18,
+      "max_c": 22,
+      "min_rh": 75,
+      "max_rh": 95,
       "icon": 92,
       "icon_label": "Cool",
       "psr": "Medium",
-      "weather": "Cloudy with a few rain patches.",
+      "weather": "Cloudy with a few rain patches. Slightly cooler.",
       "wind": "North to northeast force 4 to 5."
     },
     {
       "date": "2026-12-11",
       "weekday": "Friday",
-      "min_c": 19,
-      "max_c": 22,
-      "min_rh": 70,
+      "min_c": 17,
+      "max_c": 21,
+      "min_rh": 75,
       "max_rh": 90,
       "icon": 62,
       "icon_label": "Light rain",
       "psr": "Medium Low",
-      "weather": "Mainly cloudy with a few rain patches.",
-      "wind": "Northeast force 5, occasionally force 6 offshore and on high ground."
+      "weather": "Mainly cloudy with a few rain patches. It will be cool.",
+      "wind": "North to northeast force 5, occasionally force 6 on high ground."
     },
     {
       "date": "2026-12-12",
@@ -207,8 +194,21 @@
       "icon": 52,
       "icon_label": "Sunny intervals",
       "psr": "Low",
-      "weather": "Mainly cloudy. Sunny intervals during the day.",
-      "wind": "North to northeast force 4 to 5."
+      "weather": "Mainly cloudy. Sunny intervals during the day. Slightly cooler in the morning.",
+      "wind": "Northeast force 4 to 5."
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "Sunday",
+      "min_c": 20,
+      "max_c": 24,
+      "min_rh": 65,
+      "max_rh": 85,
+      "icon": 60,
+      "icon_label": "Cloudy",
+      "psr": "Low",
+      "weather": "Mainly cloudy.",
+      "wind": "East to northeast force 4 to 5, occasionally force 6 offshore."
     }
   ],
   "links": {
