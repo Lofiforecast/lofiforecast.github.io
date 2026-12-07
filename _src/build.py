@@ -551,6 +551,17 @@ def page(o, line, obs, gen, in_force, cancelled, flw, fnd):
   </ol>
 </section>
 
+<section class="holiday-teaser wrap" aria-labelledby="ht-h" data-holiday-root>
+  <div class="ht-card">
+    <div>
+      <span class="holiday-badge">Christmas &amp; New Year</span>
+      <h2 id="ht-h">Holiday travel weather</h2>
+      <p>Typical December conditions for places Hong Kong flies to over the holidays — then open the near-term outlook on Plan a trip.</p>
+    </div>
+    <a class="ht-go" href="plan-trip.html#holiday-travel">Holiday destinations</a>
+  </div>
+</section>
+
 <section class="follow wrap" aria-labelledby="follow-h">
   <h2 id="follow-h">Follow the forecast</h2>
   <nav class="follow-links" aria-label="Lofi Forecast elsewhere">{socials}</nav>
@@ -595,6 +606,7 @@ def page(o, line, obs, gen, in_force, cancelled, flw, fnd):
   </div>
 </footer>
 <script src="js/main.js?v={gen:%Y%m%d%H%M}"></script>
+<script src="js/holiday-travel.js?v={gen:%Y%m%d%H%M}"></script>
 </body>
 </html>
 '''

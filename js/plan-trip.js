@@ -18,6 +18,14 @@
   var climateCache = {}; // "lat,lon" -> { months: { "1": {...}, ... } }
 
   monthEl.value = String(new Date().getMonth() + 1);
+  // holiday deep link: ?city=Tokyo&month=12
+  try {
+    var params = new URLSearchParams(location.search);
+    if (params.get('month')) {
+      var m = parseInt(params.get('month'), 10);
+      if (m >= 1 && m <= 12) monthEl.value = String(m);
+    }
+  } catch (e) {}
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
