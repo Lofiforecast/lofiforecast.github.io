@@ -4,9 +4,9 @@
   "artist": "Temple Street",
   "city": "Hong Kong",
   "url": "https://lofiforecast.github.io/",
-  "generated_at": "2026-12-07T23:07:10+08:00",
+  "generated_at": "2026-12-08T09:07:09+08:00",
   "update_schedule": "hourly at about :07 HKT (HKO publishes the current reading at about :02 each hour)",
-  "stale_after": "2026-12-08T00:37:10+08:00",
+  "stale_after": "2026-12-08T10:37:09+08:00",
   "source": {
     "name": "Hong Kong Observatory",
     "attribution": "Data: Hong Kong Observatory",
@@ -20,46 +20,51 @@
       "ocf": "https://maps.weather.gov.hk/ocf/dat/HKO.xml"
     },
     "hko_update_times": {
-      "rhrread": "2026-12-07T23:02:00+08:00",
-      "fnd": "2026-12-07T17:10:00+08:00",
-      "flw": "2026-12-07T22:45:00+08:00",
-      "wind_10min": "2026-12-07T22:50:00+08:00"
+      "rhrread": "2026-12-08T09:02:00+08:00",
+      "fnd": "2026-12-08T07:50:00+08:00",
+      "flw": "2026-12-08T08:45:00+08:00",
+      "wind_10min": "2026-12-08T08:50:00+08:00"
     },
     "terms": "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf"
   },
-  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-07 | obs_time=23:02 HKT | temp_c=26 | high_c=26 | low_c=25 | rain_pct=60 | humidity_pct=88 | condition=Light rain | warnings=none | mood=Rainy Window | source=Hong Kong Observatory",
+  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-08 | obs_time=09:02 HKT | temp_c=25 | high_c=27 | low_c=25 | rain_pct=60 | humidity_pct=93 | condition=Light rain | warnings=none | mood=Rainy Window | source=Hong Kong Observatory",
   "current": {
-    "obs_time": "2026-12-07T23:02:00+08:00",
+    "obs_time": "2026-12-08T09:02:00+08:00",
     "station": "Hong Kong Observatory",
-    "temp_c": 26,
-    "humidity_pct": 88,
+    "temp_c": 25,
+    "humidity_pct": 93,
     "hko_icon": 62,
     "condition": "Light rain",
-    "uv_index": null,
+    "uv_index": {
+      "value": 0.2,
+      "desc": "low",
+      "place": "King's Park",
+      "period": "During the past hour"
+    },
     "wind": {
       "station": "King's Park",
-      "obs_time": "2026-12-07T22:50:00+08:00",
+      "obs_time": "2026-12-08T08:50:00+08:00",
       "direction": "East",
-      "mean_kmh": 11,
-      "gust_kmh": 17,
+      "mean_kmh": 8,
+      "gust_kmh": 14,
       "source": "HKO latest 10-minute mean wind (https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv)"
     },
     "hko_message": null,
     "special_tips": null
   },
   "today": {
-    "date": "2026-12-07",
-    "high_c": 26,
+    "date": "2026-12-08",
+    "high_c": 27,
     "low_c": 25,
-    "high_low_source": "HKO OCF daily (HKO)",
+    "high_low_source": "HKO 9-day forecast (fnd)",
     "chance_of_rain": "60%",
     "chance_of_rain_source": "HKO OCF daily chance of rain (HKO)",
-    "psr": null,
-    "wind_forecast": null,
-    "local_forecast": "Mainly cloudy with a few showers. Visibility rather low in isolated areas. More showers in some areas at first tomorrow. Temperatures will range between 25 and 27 degrees. Moderate south to southeasterly winds.",
-    "forecast_period": "Weather forecast for tonight and tomorrow",
-    "outlook": "Becoming northeasterly winds with a few showers on Wednesday, and temperatures will fall appreciably later. Cloudy with rain in the following couple of days. The minimum temperature will be around 16 to 17 degrees in the urban areas. Rather cool in the New Territories.",
-    "general_situation": "A humid southerly airstream is bringing showers to the coast of Guangdong.",
+    "psr": "Medium",
+    "wind_forecast": "South to southeast force 2 to 3.",
+    "local_forecast": "Mainly cloudy with a few showers. Coastal mist in the morning and at night. More showers in some areas at first. The maximum temperature will be around 27 degrees during the day. Light to moderate south to southeasterly winds.",
+    "forecast_period": "Weather forecast for today",
+    "outlook": "Becoming northeasterly winds with a few showers tomorrow, and temperatures will fall appreciably later. Cloudy with rain in the following couple of days. The minimum temperature will be around 16 to 17 degrees in the urban areas. Rather cool in the New Territories.",
+    "general_situation": "A humid southerly airstream is bringing showers to the coast of Guangdong. Locally, showers this morning brought around 5 millimetres of rainfall to the eastern part of the New Territories. Besides, a cold front now over the northern part of southern China is moving southwards gradually. It is expected to move across the coast of Guangdong tomorrow.",
     "tropical_cyclone_info": null
   },
   "warnings": {
@@ -98,8 +103,8 @@
       "icon": 62,
       "icon_label": "Light rain",
       "psr": "Medium",
-      "weather": "Mainly cloudy with a few showers. More showers in some areas at first. Visibility rather low in isolated areas.",
-      "wind": "South to southeast force 3."
+      "weather": "Mainly cloudy with a few showers. More showers in some areas at first. Coastal mist in the morning and at night.",
+      "wind": "South to southeast force 2 to 3."
     },
     {
       "date": "2026-12-09",
