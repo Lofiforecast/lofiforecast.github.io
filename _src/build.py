@@ -11,7 +11,7 @@ vendored copies of /workspace/hk-weather/*.py so this script is self-contained (
 
 Exit codes: 0 ok, 2 HKO fetch failed / core reading missing (the previous site is left untouched).
 """
-import argparse, csv, datetime as dt, html, io, json, os, shutil, sys, urllib.request
+import argparse, csv, datetime as dt, html, io, json, os, re, shutil, sys, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, 'lib'))
@@ -349,11 +349,51 @@ def llms_txt(o):
 """
 
 
+def _num(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def what_to_wear(high_c, condition='', rain_chance=None, warnings=None, monthly=None):
+    """Rules-based 'What to wear' sentence from live HKO values (or a monthly climate dict).
+    Warmth from the high; rain and indoor air-con are separate clauses. Returns '' if no high is known."""
+    hi = _num(high_c)
+    if hi is None:
+        return ''
+    if monthly:
+        rain = (_num(monthly.get('typical_precip_mm')) or 0) >= 40 or bool(re.search(r'wet|showery', monthly.get('rain_note') or '', re.I))
+    else:
+        pct = _num(str(rain_chance or '').replace('%', '').strip())
+        warn = any(re.search(r'rainstorm|thunderstorm', ' '.join(str(w.get(k) or '') for k in ('code', 'key', 'title', 'name')), re.I)
+                   for w in (warnings or []) if isinstance(w, dict))
+        rain = bool(re.search(r'rain|shower|drizzle|thunder', condition or '', re.I)) or (pct is not None and pct >= 50) or warn
+    if hi >= 30:
+        warmth, clothes = 'hot', 'light clothes are fine outside'
+    elif hi >= 22:
+        warmth, clothes = 'mild', 'light clothes are fine outside'
+    elif hi >= 15:
+        warmth, clothes = 'cool', 'a light jacket or cardigan is a good idea'
+    else:
+        warmth, clothes = 'cold', 'a coat and layers are a good idea'
+    parts = []
+    if rain:
+        parts.append('Bring an umbrella.')
+    parts.append(f'It\u2019s {warmth}, so {clothes}.')
+    if hi >= 22:
+        parts.append('Keep a thin layer for the air-con indoors.')
+    return ' '.join(parts)
+
+
 def page(o, line, obs, gen, in_force, cancelled, flw, fnd):
     cur, today, mood = o['current'], o['today'], o['mood']['name']
     pid = PLAYLISTS[mood]
     upd = hhmm(obs)
     date_lbl = dt.datetime.fromisoformat(obs).strftime('%a %-d %b').upper()
+    wear = what_to_wear(today.get('high_c'), cur.get('condition'), today.get('chance_of_rain'), in_force)
+    wear_html = (f'    <div class="tv-wear"><p class="tv-wear-eyebrow">What to wear</p>'
+                 f'<p class="tv-wear-text">{e(wear)}</p></div>\n') if wear else ''
     uv = cur['uv_index']
     uv_html = (f'<b>{e(str(uv["value"]))}</b><small>{e(uv.get("desc") or "")}</small>' if uv
                else '<b>&ndash;</b><small>not in latest reading</small>')
@@ -494,7 +534,7 @@ def page(o, line, obs, gen, in_force, cancelled, flw, fnd):
     </div>
     <div class="tv-ticker"><span class="tk-label">FORECAST</span><div class="tk-track"><p>{ticker}</p></div></div>
     <p class="tv-src" id="js-src">Data: Hong Kong Observatory &middot; temperature &amp; humidity at the HKO station, {upd} HKT &middot; wind: {e(WIND_STATION)} 10-min mean{(", " + hhmm(wind["obs_time"]) + " HKT") if wind and wind.get("obs_time") else ""} &middot; high/low &amp; rain chance: HKO forecasts</p>
-  </article>
+{wear_html}  </article>
 
   <aside class="side">
     <div class="side-card warn-card">

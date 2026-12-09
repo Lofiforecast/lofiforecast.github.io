@@ -11,7 +11,7 @@
 <meta property="og:description" content="Search any city — near-term outlook plus typical monthly climate for travel. What to expect and what to pack.">
 <meta property="og:url" content="https://lofiforecast.github.io/plan-trip.html">
 <link rel="icon" href="assets/sun-logo.png">
-<link rel="stylesheet" href="css/style.css?v=20261207holiday">
+<link rel="stylesheet" href="css/style.css?v=20261209wear">
 </head>
 <body>
 <header class="site-header wrap">
@@ -42,7 +42,7 @@
   <div class="plan-panel">
     <form class="plan-search" id="plan-form" autocomplete="off">
       <div class="plan-search-field">
-        <input type="search" id="city-q" name="q" placeholder="Any city — Taipei, Reykjavik, Cusco…" aria-label="City search" list="city-list" aria-autocomplete="list" aria-controls="geo-drop">
+        <input type="search" id="city-q" name="q" placeholder="What’s the weather like in…?" aria-label="City search" list="city-list" aria-autocomplete="list" aria-controls="geo-drop">
         <datalist id="city-list"></datalist>
         <ul class="geo-drop" id="geo-drop" role="listbox" hidden></ul>
       </div>
@@ -66,7 +66,8 @@
       <div class="climate-card" id="climate-card">
         <span class="badge">Typical for this month — not a forecast</span>
         <p id="climate-text" style="margin:8px 0 0;font-size:16px;color:#3b352d;line-height:1.55"></p>
-        <p class="eyebrow" style="margin-top:14px">What to pack</p>
+        <p class="eyebrow" style="margin-top:14px">What to wear when you get there</p>
+        <p class="wear-line" id="wear-line"></p>
         <ul class="pack-list" id="pack-list"></ul>
       </div>
       <p class="note-box" id="plan-src"></p>
@@ -113,7 +114,7 @@
     <p class="credit">Outlook: Open-Meteo / MET Norway &middot; Climate: Open-Meteo archive (ERA5) &middot; Places: Open-Meteo Geocoding &middot; <a href="world-forecast.json">world-forecast.json</a> · <a href="climate-normals.json">climate-normals.json</a></p>
   </div>
 </footer>
-<script src="js/plan-trip.js?v=20261207holiday"></script>
-<script src="js/holiday-travel.js?v=20261207holiday"></script>
+<script src="js/plan-trip.js?v=20261209wear"></script>
+<script src="js/holiday-travel.js?v=20261209wear"></script>
 </body>
 </html>

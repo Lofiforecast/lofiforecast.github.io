@@ -10,6 +10,7 @@
   var outlook = document.getElementById('outlook');
   var climateText = document.getElementById('climate-text');
   var packList = document.getElementById('pack-list');
+  var wearLine = document.getElementById('wear-line');
   var resTitle = document.getElementById('res-title');
   var resNow = document.getElementById('res-now');
   var planSrc = document.getElementById('plan-src');
@@ -76,6 +77,48 @@
     if (c >= 85 && c <= 86) return 'Snow showers';
     if (c >= 95 && c <= 99) return 'Thunderstorm';
     return 'Mixed';
+  }
+
+  // Rules-based "what to wear" sentence (no model). Warmth from the high temperature;
+  // rain and the indoor air-con layer are separate clauses.
+  function wearSentence(highC, rainLikely) {
+    if (highC == null || highC === '' || isNaN(Number(highC))) return '';
+    var hi = Number(highC);
+    var warmth, clothes;
+    if (hi >= 30) { warmth = 'hot'; clothes = 'light clothes are fine outside'; }
+    else if (hi >= 22) { warmth = 'mild'; clothes = 'light clothes are fine outside'; }
+    else if (hi >= 15) { warmth = 'cool'; clothes = 'a light jacket or cardigan is a good idea'; }
+    else { warmth = 'cold'; clothes = 'a coat and layers are a good idea'; }
+    var parts = [];
+    if (rainLikely) parts.push('Bring an umbrella.');
+    parts.push('It\u2019s ' + warmth + ', so ' + clothes + '.');
+    if (hi >= 22) parts.push('Keep a thin layer for the air-con indoors.');
+    return parts.join(' ');
+  }
+
+  function climateRainLikely(m) {
+    return (m.typical_precip_mm != null && Number(m.typical_precip_mm) >= 40) || /wet|showery/i.test(m.rain_note || '');
+  }
+
+  function renderWear(m) {
+    if (!wearLine) return;
+    // Always the selected month's typical climate, so the sentence matches the climate text beside it.
+    var text = '';
+    if (m) {
+      text = wearSentence(m.typical_high_c, climateRainLikely(m));
+    }
+    wearLine.textContent = text;
+    wearLine.hidden = !text;
+  }
+
+  // "What’s the weather like in Tokyo?" -> "Tokyo". Leaves plain city names alone.
+  function stripWeatherPrefix(query) {
+    var s = String(query || '').trim();
+    var stripped = s
+      .replace(/^\s*(?:what(?:['\u2019\u2018\u02bc`])?s|what\s+is)\s+(?:the\s+)?weather(?:\s+(?:like|going\s+to\s+be(?:\s+like)?))?\s+(?:in|at|for)\s+/i, '')
+      .replace(/[\s?？!！.,]+$/, '')
+      .trim();
+    return stripped || s.replace(/[\s?？!！.,]+$/, '').trim();
   }
 
   function findCity(query) {
@@ -148,6 +191,7 @@
       climateText.textContent = 'Couldn’t load climate for this place — use the near-term strip above.';
       packList.innerHTML = '';
     }
+    renderWear(m);
   }
 
   function showSeeded(city) {
@@ -321,6 +365,7 @@
     outlook.innerHTML = '';
     climateText.textContent = '';
     packList.innerHTML = '';
+    if (wearLine) { wearLine.textContent = ''; wearLine.hidden = true; }
 
     Promise.all([
       fetchOpenMeteoOutlook(place.lat, place.lon),
@@ -345,6 +390,7 @@
   }
 
   function resolveQuery(query) {
+    query = stripWeatherPrefix(query);
     var seeded = findCity(query);
     if (seeded) {
       hideGeoDrop();
