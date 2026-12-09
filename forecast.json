@@ -4,9 +4,9 @@
   "artist": "Temple Street",
   "city": "Hong Kong",
   "url": "https://lofiforecast.github.io/",
-  "generated_at": "2026-12-09T11:52:12+08:00",
+  "generated_at": "2026-12-09T12:07:08+08:00",
   "update_schedule": "hourly at about :07 HKT (HKO publishes the current reading at about :02 each hour)",
-  "stale_after": "2026-12-09T13:22:12+08:00",
+  "stale_after": "2026-12-09T13:37:08+08:00",
   "source": {
     "name": "Hong Kong Observatory",
     "attribution": "Data: Hong Kong Observatory",
@@ -20,37 +20,37 @@
       "ocf": "https://maps.weather.gov.hk/ocf/dat/HKO.xml"
     },
     "hko_update_times": {
-      "rhrread": "2026-12-09T11:46:00+08:00",
+      "rhrread": "2026-12-09T12:02:00+08:00",
       "fnd": "2026-12-09T11:30:00+08:00",
-      "flw": "2026-12-09T10:45:00+08:00",
-      "wind_10min": "2026-12-09T11:40:00+08:00"
+      "flw": "2026-12-09T11:45:00+08:00",
+      "wind_10min": "2026-12-09T11:50:00+08:00"
     },
     "terms": "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf"
   },
-  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-09 | obs_time=11:46 HKT | temp_c=24 | high_c=26 | low_c=20 | rain_pct=80 | humidity_pct=96 | condition=Rain | warnings=Thunderstorm | mood=Rainy Window | source=Hong Kong Observatory",
+  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-09 | obs_time=12:02 HKT | temp_c=24 | high_c=26 | low_c=20 | rain_pct=80 | humidity_pct=95 | condition=Rain | warnings=Thunderstorm | mood=Rainy Window | source=Hong Kong Observatory",
   "current": {
-    "obs_time": "2026-12-09T11:46:00+08:00",
+    "obs_time": "2026-12-09T12:02:00+08:00",
     "station": "Hong Kong Observatory",
     "temp_c": 24,
-    "humidity_pct": 96,
+    "humidity_pct": 95,
     "hko_icon": 63,
     "condition": "Rain",
     "uv_index": {
-      "value": 0.2,
+      "value": 0.4,
       "desc": "low",
       "place": "King's Park",
       "period": "During the past hour"
     },
     "wind": {
       "station": "King's Park",
-      "obs_time": "2026-12-09T11:40:00+08:00",
+      "obs_time": "2026-12-09T11:50:00+08:00",
       "direction": "East",
-      "mean_kmh": 9,
+      "mean_kmh": 8,
       "gust_kmh": 14,
       "source": "HKO latest 10-minute mean wind (https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv)"
     },
     "hko_message": [
-      "The Thunderstorm Warning has been issued. It will remain effective until 12:30 p.m. today. A few squally thunderstorms are expected to occur over Hong Kong."
+      "The Thunderstorm Warning has been issued. It will remain effective until 2:30 p.m. today. A few squally thunderstorms are expected to occur over Hong Kong."
     ],
     "special_tips": null
   },
@@ -63,10 +63,10 @@
     "chance_of_rain_source": "HKO OCF daily chance of rain (HKO)",
     "psr": null,
     "wind_forecast": null,
-    "local_forecast": "Cloudy with occasional showers and a few squally thunderstorms. Showers will be heavy at times. Becoming appreciably cooler later. The minimum temperature at night will be about 20 degrees in the urban areas, and a couple of degrees lower in the New Territories. Visibility relatively low. Moderate southeasterly winds, becoming moderate to fresh northeasterlies.",
-    "forecast_period": "Weather forecast for today",
-    "outlook": "Remaining cloudy with rain tomorrow and on Friday. The minimum temperatures will be around 16 degrees in the urban areas, and rather cool in the New Territories. It will be windy on Saturday and at first on Sunday.",
-    "general_situation": "Areas of intense thundery showers are affecting the vicinity of the Pearl River Estuary. Meanwhile, thunderstorms were recorded at the Hong Kong Observatory's Headquarters, the first time recorded in December since 1947 with full records available. Besides, the cold front now over inland Guangdong will move across the coastal areas today.",
+    "local_forecast": "Cloudy with occasional showers and a few squally thunderstorms. Showers will be heavier at times in the afternoon. Becoming appreciably cooler later. Visibility relatively low. Moderate to fresh northeasterly winds.",
+    "forecast_period": "Weather forecast for this afternoon and tonight",
+    "outlook": "Remaining cloudy with rain in the next couple of days. The minimum temperatures will be around 16 degrees in the urban areas, and rather cool in the New Territories. Rain will be heavier in some areas at first on Friday. It will be windy on Saturday and at first on Sunday. Temperatures will remain relatively low in the morning and at night early next week.",
+    "general_situation": "A cold front is moving across the coastal areas of Guangdong. Locally, heavy showers this morning brought more than 30 millimetres of rainfall to many places, and rainfall even exceeded 100 millimetres over parts of Lantau Island.",
     "tropical_cyclone_info": null
   },
   "warnings": {
@@ -78,9 +78,9 @@
         "name": "Thunderstorm Warning",
         "type": null,
         "issued": "2026-12-09T04:00:00+08:00",
-        "updated": "2026-12-09T10:00:00+08:00",
+        "updated": "2026-12-09T12:00:00+08:00",
         "action": "EXTEND",
-        "detail": "Thunderstorm Warning issued at 4:00 a.m. on 9 Dec 2026 has been extended until 12:30 p.m. today. A few squally thunderstorms are expected to occur over Hong Kong. Members of the public are advised to take the following precautions when thunderstorms occur: 1. Seek safe shelter if you are outdoors. 2. Leave the water. Do not swim outdoors or engage in other outdoor water sports. 3. Do not stand on high ground. Keep away from highly conductive objects, trees or masts.",
+        "detail": "Thunderstorm Warning issued at 4:00 a.m. on 9 Dec 2026 has been extended until 2:30 p.m. today. A few squally thunderstorms are expected to occur over Hong Kong. Members of the public are advised to take the following precautions when thunderstorms occur: 1. Seek safe shelter if you are outdoors. 2. Leave the water. Do not swim outdoors or engage in other outdoor water sports. 3. Do not stand on high ground. Keep away from highly conductive objects, trees or masts.",
         "severity": "amber"
       }
     ],
