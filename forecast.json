@@ -4,9 +4,9 @@
   "artist": "Temple Street",
   "city": "Hong Kong",
   "url": "https://lofiforecast.github.io/",
-  "generated_at": "2026-12-19T13:05:04+08:00",
+  "generated_at": "2026-12-19T13:23:23+08:00",
   "update_schedule": "hourly at about :07 HKT (HKO publishes the current reading at about :02 each hour)",
-  "stale_after": "2026-12-19T14:35:04+08:00",
+  "stale_after": "2026-12-19T14:53:23+08:00",
   "source": {
     "name": "Hong Kong Observatory",
     "attribution": "Data: Hong Kong Observatory",
@@ -23,7 +23,7 @@
       "rhrread": "2026-12-19T13:02:00+08:00",
       "fnd": "2026-12-19T11:30:00+08:00",
       "flw": "2026-12-19T12:45:00+08:00",
-      "wind_10min": "2026-12-19T12:50:00+08:00"
+      "wind_10min": "2026-12-19T13:10:00+08:00"
     },
     "terms": "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf"
   },
@@ -43,10 +43,10 @@
     },
     "wind": {
       "station": "King's Park",
-      "obs_time": "2026-12-19T12:50:00+08:00",
+      "obs_time": "2026-12-19T13:10:00+08:00",
       "direction": "North",
-      "mean_kmh": 8,
-      "gust_kmh": 15,
+      "mean_kmh": 6,
+      "gust_kmh": 12,
       "source": "HKO latest 10-minute mean wind (https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv)"
     },
     "hko_message": [
