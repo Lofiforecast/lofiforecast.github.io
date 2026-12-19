@@ -4,9 +4,9 @@
   "artist": "Temple Street",
   "city": "Hong Kong",
   "url": "https://lofiforecast.github.io/",
-  "generated_at": "2026-12-18T22:07:08+08:00",
+  "generated_at": "2026-12-19T13:05:04+08:00",
   "update_schedule": "hourly at about :07 HKT (HKO publishes the current reading at about :02 each hour)",
-  "stale_after": "2026-12-18T23:37:08+08:00",
+  "stale_after": "2026-12-19T14:35:04+08:00",
   "source": {
     "name": "Hong Kong Observatory",
     "attribution": "Data: Hong Kong Observatory",
@@ -20,50 +20,70 @@
       "ocf": "https://maps.weather.gov.hk/ocf/dat/HKO.xml"
     },
     "hko_update_times": {
-      "rhrread": "2026-12-18T22:02:00+08:00",
-      "fnd": "2026-12-18T16:30:00+08:00",
-      "flw": "2026-12-18T21:45:00+08:00",
-      "wind_10min": "2026-12-18T21:50:00+08:00"
+      "rhrread": "2026-12-19T13:02:00+08:00",
+      "fnd": "2026-12-19T11:30:00+08:00",
+      "flw": "2026-12-19T12:45:00+08:00",
+      "wind_10min": "2026-12-19T12:50:00+08:00"
     },
     "terms": "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf"
   },
-  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-18 | obs_time=22:02 HKT | temp_c=21 | high_c=22 | low_c=20 | rain_pct=80 | humidity_pct=85 | condition=Light rain | warnings=none | mood=Rainy Window | source=Hong Kong Observatory",
+  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-19 | obs_time=13:02 HKT | temp_c=18 | high_c=21 | low_c=13 | rain_pct=80 | humidity_pct=84 | condition=Light rain | warnings=Cold | mood=Rainy Window | source=Hong Kong Observatory",
   "current": {
-    "obs_time": "2026-12-18T22:02:00+08:00",
+    "obs_time": "2026-12-19T13:02:00+08:00",
     "station": "Hong Kong Observatory",
-    "temp_c": 21,
-    "humidity_pct": 85,
+    "temp_c": 18,
+    "humidity_pct": 84,
     "hko_icon": 62,
     "condition": "Light rain",
-    "uv_index": null,
+    "uv_index": {
+      "value": 1,
+      "desc": "low",
+      "place": "King's Park",
+      "period": "During the past hour"
+    },
     "wind": {
       "station": "King's Park",
-      "obs_time": "2026-12-18T21:50:00+08:00",
-      "direction": "Northeast",
-      "mean_kmh": 6,
-      "gust_kmh": 16,
+      "obs_time": "2026-12-19T12:50:00+08:00",
+      "direction": "North",
+      "mean_kmh": 8,
+      "gust_kmh": 15,
       "source": "HKO latest 10-minute mean wind (https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv)"
     },
-    "hko_message": null,
+    "hko_message": [
+      "The Cold Weather Warning is now in force. Cold weather might cause adverse health effects. Members of the public should take care to keep warm."
+    ],
     "special_tips": null
   },
   "today": {
-    "date": "2026-12-18",
-    "high_c": 22,
-    "low_c": 20,
+    "date": "2026-12-19",
+    "high_c": 21,
+    "low_c": 13,
     "high_low_source": "HKO OCF daily (HKO)",
     "chance_of_rain": "80%",
     "chance_of_rain_source": "HKO OCF daily chance of rain (HKO)",
     "psr": null,
     "wind_forecast": null,
-    "local_forecast": "Cloudy with a few rain patches. Moderate northeasterly winds. Temperatures will be about 19 degrees at first tomorrow. Winds will strengthen from the north during the day and rain will become frequent. Temperatures will fall appreciably. The minimum temperature will be around 13 degrees in the urban areas tomorrow night. It will be cold in many places with temperatures a couple of degrees lower.",
-    "forecast_period": "Weather forecast for tonight and tomorrow",
-    "outlook": "Becoming fine and dry on Sunday and Monday. Cold in the morning and at night. The minimum temperatures will be around 10 to 11 degrees in the urban areas. It will be very cold on high ground and over parts of the New Territories. Still rather cool in the morning on the Winter Solstice. Temperatures will rise slightly during the day in the following couple of days. Cool in the morning and at night over Christmas holidays.",
-    "general_situation": "A band of rain and clouds is covering the coast of Guangdong. Besides, a cold front has formed over inland Guangdong and is moving southwards gradually. It is expected to move across the coastal areas tomorrow.",
+    "local_forecast": "Becoming cold. Cloudy with a few rain patches. Rain will be more frequent at times tonight. Fresh northerly winds, occasionally strong offshore and on high ground.",
+    "forecast_period": "Weather forecast for this afternoon and tonight",
+    "outlook": "Cold in the morning and at night tomorrow and on Monday. The minimum temperatures will be around 10 to 11 degrees in the urban areas. It will be very cold on high ground and over parts of the New Territories. Becoming fine and dry during the day tomorrow. Still rather cool in the morning on the Winter Solstice. Temperatures will rise slightly during the day in the following couple of days. Cool in the morning and at night over Christmas holidays.",
+    "general_situation": "A cold front is moving across the coast of Guangdong. Locally, temperatures over the territory around noon were generally four to six degrees lower than those of yesterday. Besides, a band of rain and clouds is covering southern China.",
     "tropical_cyclone_info": null
   },
   "warnings": {
-    "in_force": [],
+    "in_force": [
+      {
+        "code": "WCOLD",
+        "key": "WCOLD",
+        "title": "Cold Weather Warning",
+        "name": "Cold Weather Warning",
+        "type": null,
+        "issued": "2026-12-19T11:45:00+08:00",
+        "updated": "2026-12-19T11:45:00+08:00",
+        "action": "ISSUE",
+        "detail": "The Cold Weather Warning has been issued by the Hong Kong Observatory at 11:45 a.m. An intense winter monsoon will affect Hong Kong in the next couple of days. It will be cold in the morning and at night tomorrow and on Monday. The minimum temperatures will be around 10 to 11 degrees in the urban areas. It will be very cold over parts of the New Territories. Temperatures over the high ground may even be close to the freezing point. People are advised to put on warm clothes and ensure adequate indoor ventilation. As it is rather windy on high ground, wind chill effect will be significant. The temperature felt by body will be lower than the actual air temperature. Prolonged exposure to wintry winds may lead to hypothermia. If you know of elderly persons or persons with chronic medical conditions staying alone, please call or visit them occasionally to check if they need any assistance. Make sure heaters are safe before use, and place them away from any combustibles. Do not light fires indoors as a means to keep warm. Please ensure that there is plenty of fresh air in your room when you are using an old-type gas water heater. For employers and employees engaged in work during cold weather, please refer to the \"Health Guide for Working during the Cold Weather\" of the Labour Department and take necessary precautions.",
+        "severity": "cold"
+      }
+    ],
     "recently_cancelled": []
   },
   "mood": {
@@ -89,77 +109,64 @@
   },
   "forecast_9day": [
     {
-      "date": "2026-12-19",
-      "weekday": "Saturday",
-      "min_c": 13,
-      "max_c": 19,
-      "min_rh": 75,
-      "max_rh": 95,
-      "icon": 92,
-      "icon_label": "Cool",
-      "psr": "Medium",
-      "weather": "Cloudy with a few rain patches. Temperatures will fall appreciably and rain will become frequent during the day.",
-      "wind": "Northeast force 4, becoming north force 4 to 5 during the day, occasionally force 6 offshore and on high ground."
-    },
-    {
       "date": "2026-12-20",
       "weekday": "Sunday",
       "min_c": 11,
       "max_c": 15,
       "min_rh": 55,
-      "max_rh": 85,
+      "max_rh": 90,
       "icon": 93,
       "icon_label": "Cold",
       "psr": "Low",
-      "weather": "Cold in the morning and at night. Cloudy periods and one or two rain patches at first. Mainly fine and dry during the day.",
-      "wind": "North force 5, force 6 offshore, occasionally force 8 on high ground."
+      "weather": "Cold in the morning and at night. Cloudy periods and one or two rain patches at first. Becoming fine and dry during the day.",
+      "wind": "North force 5, force 6 offshore, occasionally force 8 on high ground at first."
     },
     {
       "date": "2026-12-21",
       "weekday": "Monday",
       "min_c": 10,
       "max_c": 15,
-      "min_rh": 50,
-      "max_rh": 80,
+      "min_rh": 45,
+      "max_rh": 75,
       "icon": 93,
       "icon_label": "Cold",
       "psr": "Low",
-      "weather": "Mainly fine. Cold in the morning. Dry during the day. Becoming cloudy at night.",
-      "wind": "North to northeast force 4 to 5."
+      "weather": "Cold in the morning. Mainly fine. Dry during the day. Cloudy periods at night.",
+      "wind": "North to northeast force 4, occasionally force 5."
     },
     {
       "date": "2026-12-22",
       "weekday": "Tuesday",
       "min_c": 13,
-      "max_c": 18,
+      "max_c": 19,
       "min_rh": 60,
-      "max_rh": 85,
+      "max_rh": 80,
       "icon": 52,
       "icon_label": "Sunny intervals",
       "psr": "Low",
-      "weather": "Mainly cloudy. Bright periods during the day. Rather cool in the morning.",
-      "wind": "Northeast force 4 to 5."
+      "weather": "Mainly cloudy. Rather cool in the morning. Sunny intervals during the day.",
+      "wind": "Northeast force 4 to 5, occasionally force 6 offshore and on high ground."
     },
     {
       "date": "2026-12-23",
       "weekday": "Wednesday",
       "min_c": 17,
-      "max_c": 21,
+      "max_c": 22,
       "min_rh": 65,
       "max_rh": 85,
-      "icon": 52,
-      "icon_label": "Sunny intervals",
+      "icon": 51,
+      "icon_label": "Sunny periods",
       "psr": "Low",
-      "weather": "Mainly cloudy. Sunny intervals during the day.",
+      "weather": "Mainly cloudy. Sunny periods during the day.",
       "wind": "East to northeast force 4 to 5."
     },
     {
       "date": "2026-12-24",
       "weekday": "Thursday",
       "min_c": 18,
-      "max_c": 22,
-      "min_rh": 60,
-      "max_rh": 80,
+      "max_c": 23,
+      "min_rh": 65,
+      "max_rh": 85,
       "icon": 51,
       "icon_label": "Sunny periods",
       "psr": "Low",
@@ -170,40 +177,53 @@
       "date": "2026-12-25",
       "weekday": "Friday",
       "min_c": 15,
-      "max_c": 19,
+      "max_c": 21,
       "min_rh": 60,
       "max_rh": 80,
-      "icon": 52,
-      "icon_label": "Sunny intervals",
+      "icon": 92,
+      "icon_label": "Cool",
       "psr": "Low",
-      "weather": "Mainly cloudy. Sunny intervals during the day. Cool at night.",
-      "wind": "North to northeast force 4 to 5."
+      "weather": "Mainly cloudy. Sunny intervals during the day. Temperatures will fall later. Cool at night.",
+      "wind": "North force 4 to 5, occasionally force 6 offshore and on high ground later."
     },
     {
       "date": "2026-12-26",
       "weekday": "Saturday",
-      "min_c": 14,
-      "max_c": 18,
-      "min_rh": 60,
-      "max_rh": 80,
+      "min_c": 13,
+      "max_c": 17,
+      "min_rh": 50,
+      "max_rh": 70,
       "icon": 52,
       "icon_label": "Sunny intervals",
       "psr": "Low",
-      "weather": "Mainly cloudy. Sunny intervals during the day. Rather cool in the morning.",
-      "wind": "North to northeast force 4 to 5, occasionally force 6 on high ground."
+      "weather": "Mainly cloudy and dry. Sunny intervals during the day. Rather cool in the morning.",
+      "wind": "North to northeast force 4 to 5, occasionally force 6 offshore and on high ground at first."
     },
     {
       "date": "2026-12-27",
       "weekday": "Sunday",
-      "min_c": 15,
-      "max_c": 19,
-      "min_rh": 60,
-      "max_rh": 80,
+      "min_c": 14,
+      "max_c": 18,
+      "min_rh": 45,
+      "max_rh": 70,
       "icon": 52,
       "icon_label": "Sunny intervals",
       "psr": "Low",
-      "weather": "Mainly cloudy. Sunny intervals during the day. Cool in the morning and at night.",
-      "wind": "Northeast force 4, occasionally force 5."
+      "weather": "Mainly cloudy and dry. Sunny intervals during the day. Rather cool in the morning.",
+      "wind": "North to northeast force 4 to 5."
+    },
+    {
+      "date": "2026-12-28",
+      "weekday": "Monday",
+      "min_c": 15,
+      "max_c": 20,
+      "min_rh": 45,
+      "max_rh": 75,
+      "icon": 50,
+      "icon_label": "Sunny",
+      "psr": "Low",
+      "weather": "Mainly fine. Cool in the morning. Dry during the day.",
+      "wind": "Northeast force 4 to 5, occasionally force 6 on high ground."
     }
   ],
   "links": {
