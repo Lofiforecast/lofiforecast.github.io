@@ -4,9 +4,9 @@
   "artist": "Temple Street",
   "city": "Hong Kong",
   "url": "https://lofiforecast.github.io/",
-  "generated_at": "2026-12-20T09:13:02+08:00",
+  "generated_at": "2026-12-20T11:07:09+08:00",
   "update_schedule": "hourly at about :07 HKT (HKO publishes the current reading at about :02 each hour)",
-  "stale_after": "2026-12-20T10:43:02+08:00",
+  "stale_after": "2026-12-20T12:37:09+08:00",
   "source": {
     "name": "Hong Kong Observatory",
     "attribution": "Data: Hong Kong Observatory",
@@ -20,30 +20,30 @@
       "ocf": "https://maps.weather.gov.hk/ocf/dat/HKO.xml"
     },
     "hko_update_times": {
-      "rhrread": "2026-12-20T09:02:00+08:00",
-      "fnd": "2026-12-20T08:50:00+08:00",
-      "flw": "2026-12-20T08:45:00+08:00",
-      "wind_10min": "2026-12-20T09:00:00+08:00"
+      "rhrread": "2026-12-20T11:02:00+08:00",
+      "fnd": "2026-12-20T09:50:00+08:00",
+      "flw": "2026-12-20T10:45:00+08:00",
+      "wind_10min": "2026-12-20T10:50:00+08:00"
     },
     "terms": "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf"
   },
-  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-20 | obs_time=09:02 HKT | temp_c=11 | high_c=14 | low_c=10 | rain_pct=20 | humidity_pct=71 | condition=Sunny periods | warnings=Cold, Strong Monsoon, Yellow Fire | mood=Cool & Dry | source=Hong Kong Observatory",
+  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-20 | obs_time=11:02 HKT | temp_c=13 | high_c=14 | low_c=10 | rain_pct=20 | humidity_pct=59 | condition=Sunny periods | warnings=Cold, Strong Monsoon, Yellow Fire | mood=Cool & Dry | source=Hong Kong Observatory",
   "current": {
-    "obs_time": "2026-12-20T09:02:00+08:00",
+    "obs_time": "2026-12-20T11:02:00+08:00",
     "station": "Hong Kong Observatory",
-    "temp_c": 11,
-    "humidity_pct": 71,
+    "temp_c": 13,
+    "humidity_pct": 59,
     "hko_icon": 51,
     "condition": "Sunny periods",
     "uv_index": {
-      "value": 0.4,
-      "desc": "low",
+      "value": 3,
+      "desc": "moderate",
       "place": "King's Park",
       "period": "During the past hour"
     },
     "wind": {
       "station": "King's Park",
-      "obs_time": "2026-12-20T09:00:00+08:00",
+      "obs_time": "2026-12-20T10:50:00+08:00",
       "direction": "North",
       "mean_kmh": 17,
       "gust_kmh": 33,
@@ -51,7 +51,7 @@
     },
     "hko_message": [
       "The Strong Monsoon Signal has been issued.",
-      "The Yellow Fire Danger Warning was issued at 9:00 a.m. and the fire risk is high.",
+      "The Fire Danger Warning is Yellow and the fire risk is high.",
       "The Cold Weather Warning is now in force. Cold weather might cause adverse health effects. Members of the public should take care to keep warm."
     ],
     "special_tips": [
@@ -67,10 +67,10 @@
     "chance_of_rain_source": "HKO OCF daily chance of rain (HKO)",
     "psr": "Low",
     "wind_forecast": "North force 5 to 6, occasionally force 8 offshore and on high ground at first.",
-    "local_forecast": "Cold in the morning and at night. It will be very cold on high ground and over parts of the New Territories. Becoming fine and dry with a maximum temperature of around 14 degrees during the day. Fresh to strong northerly winds, occasionally gale force offshore and on high ground at first.",
+    "local_forecast": "Cold in the morning and at night. It will be very cold on high ground and over parts of the New Territories. Mainly fine and dry. Fresh to strong northerly winds, occasionally gale force offshore and on high ground at first.",
     "forecast_period": "Weather forecast for today",
     "outlook": "Still cold tomorrow morning. It will be very cold on high ground and over parts of the New Territories. Rather cool in the morning on the Winter Solstice. Temperatures will rise slightly during the day in the following couple of days. Cool in the morning and at night over Christmas holidays.",
-    "general_situation": "An intense winter monsoon is bringing cold weather to the coast of Guangdong. Locally, temperatures this morning generally fell to around 10 degrees in the urban areas, and a couple of degrees lower in the New Territories. Up to 8:30 a.m., the minimum temperature recorded at the Observatory was 10.3 degrees, the lowest so far this winter. Besides, the band of clouds and rain covering southern China is departing gradually from the vicinity of the Pearl River Estuary.",
+    "general_situation": "An intense winter monsoon is bringing cold and dry weather to the coast of Guangdong.",
     "tropical_cyclone_info": null
   },
   "warnings": {
@@ -96,7 +96,7 @@
         "issued": "2026-12-19T16:30:00+08:00",
         "updated": "2026-12-19T16:30:00+08:00",
         "action": "ISSUE",
-        "detail": "The Strong Monsoon Signal is now in force. Strong winds with mean speed exceeding 40 kilometres per hour are expected from the north. Gusts will occasionally reach gale force. In the past hour ending 7:30 a.m., the maximum sustained winds recorded at Waglan Island and Cheung Chau were 57 and 52 kilometres per hour with maximum gusts 68 and 80 kilometres per hour respectively. 1. If you are not well sheltered from the north, you are advised to take precautions against strong gusty winds. Flower pots and other objects likely to be blown away should be taken indoors. 2. Small craft owners should make arrangements for the safety of their boats. Make sure that all deck fittings are firmly fastened. 3. Since sea state may be rough, you are advised to stay away from the shoreline and not to engage in water sports. Conditions are particularly rough over the offshore waters.",
+        "detail": "The Strong Monsoon Signal is now in force. Strong winds with mean speed exceeding 40 kilometres per hour are expected from the north. Gusts will occasionally reach gale force. In the past hour ending 9:30 a.m., the maximum sustained winds recorded at Waglan Island and Cheung Chau were 62 and 59 kilometres per hour with maximum gusts 72 and 83 kilometres per hour respectively. 1. If you are not well sheltered from the north, you are advised to take precautions against strong gusty winds. Flower pots and other objects likely to be blown away should be taken indoors. 2. Small craft owners should make arrangements for the safety of their boats. Make sure that all deck fittings are firmly fastened. 3. Since sea state may be rough, you are advised to stay away from the shoreline and not to engage in water sports. Conditions are particularly rough over the offshore waters.",
         "severity": "other"
       },
       {
@@ -146,7 +146,7 @@
       "icon": 93,
       "icon_label": "Cold",
       "psr": "Low",
-      "weather": "Cold in the morning and at night. Becoming fine and dry.",
+      "weather": "Cold in the morning and at night. Mainly fine and dry.",
       "wind": "North force 5 to 6, occasionally force 8 offshore and on high ground at first."
     },
     {
