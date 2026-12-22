@@ -5,9 +5,14 @@
 html, body { margin: 0; height: 100%; background: #0b1220; overflow: hidden; }
 #stage { position: relative; width: 100vw; height: 100vh; }
 #stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-#controls { position: absolute; left: 12px; bottom: 10px; display: flex; gap: 8px; align-items: center;
-  font: 14px Inter, sans-serif; color: #f6edd8; opacity: .25; transition: opacity .3s; }
+#controls { position: absolute; left: 12px; bottom: 42px; display: flex; gap: 8px; align-items: center;
+  font: 14px Inter, sans-serif; color: #f6edd8; opacity: .92; transition: opacity .3s; }
 #controls:hover { opacity: 1; }
 #controls button { font: 600 14px Inter, sans-serif; background: rgba(14,27,52,.85); color: #f6edd8;
-  border: 1px solid rgba(246,237,216,.5); border-radius: 16px; padding: 5px 12px; cursor: pointer; }
+  border: 1px solid rgba(246,237,216,.5); border-radius: 16px; padding: 5px 12px; cursor: pointer; white-space: nowrap; }
+#status { display: none; }
+@media (max-width: 700px) {
+  #controls { left: 8px; bottom: 36px; gap: 6px; }
+  #controls button { font-size: 12px; padding: 4px 9px; }
+}
 body.clean #controls { display: none; }
