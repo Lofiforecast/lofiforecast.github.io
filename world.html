@@ -16,7 +16,9 @@
 <meta name="twitter:site" content="@LofiForecastHK">
 <link rel="icon" href="assets/sun-logo.png">
 <link rel="stylesheet" href="css/style.css?v=20261019plan">
-<style>:root{--mood:#f2b33d}</style>
+<style>:root{--mood:#f2b33d}
+.video-panel iframe{width:100%;aspect-ratio:16/9;border:0;display:block;border-radius:14px;background:#0b1220}
+</style>
 </head>
 <body>
 <header class="site-header wrap">
@@ -48,13 +50,9 @@
   <p class="world-blurb">A looping week-ahead tour around the globe. For longer travel outlooks and what to pack, head to <a href="plan-trip.html">Plan a trip</a>.</p>
 
   <div class="video-panel">
-    <video id="ww-video"
-      src="https://lofiforecast.github.io/lofi-forecast-media/videos/world-weather/2026-12-07/world-weather-week-2026-12-07.mp4"
-      poster="https://lofiforecast.github.io/lofi-forecast-media/videos/world-weather/2026-12-07/thumb.jpg"
-      muted loop playsinline controls preload="metadata"
-      aria-label="World Weather week ahead video"></video>
+    <iframe id="ww-globe" src="globe/" title="Live World Weather globe, looping with Temple Street music" allow="autoplay" loading="eager"></iframe>
     <div class="video-meta">
-      <p class="eyebrow">Looping on mute &middot; unmute with controls</p>
+      <p class="eyebrow">Looping live &middot; tap Play Temple Street for music</p>
       <a id="ww-yt" href="https://youtu.be/9Eqjqzq7X8o" rel="noopener" target="_blank">Watch on YouTube</a>
       <a id="ww-live" href="globe/">Live World Weather</a>
     </div>
