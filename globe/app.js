@@ -755,7 +755,7 @@ function boardLabels(s, cam, cy, e, t) {
 
 let tracks = [];
 const audio = [new Audio(), new Audio()];
-audio.forEach(a => { a.preload = 'auto'; });
+audio.forEach(a => { a.preload = 'auto'; a.playsInline = true; a.setAttribute('playsinline', ''); });
 const XF = 3.0;
 let musicOn = false, curA = 0, curTrack = 0, fading = null, musicTitle = 'Temple Street';
 function loadPlaylist(pl) {
@@ -766,12 +766,65 @@ function loadPlaylist(pl) {
   if (tracks[1]) audio[1].src = tracks[1].src;
   window.__playlistCount = tracks.length;
 }
+const unlocking = [false, false];
+const unlockPrevMuted = [false, false];
+const unlockHeldMute = [false, false];
+function restoreUnlockMute(idx, el) {
+  if (!unlockHeldMute[idx]) return;
+  unlockHeldMute[idx] = false;
+  el.muted = unlockPrevMuted[idx];
+}
+function unlockPlayer(el) {
+  // iOS only allows later play() on an element that already played during a tap.
+  const idx = audio.indexOf(el);
+  unlockPrevMuted[idx] = el.muted;
+  unlocking[idx] = true;
+  unlockHeldMute[idx] = true;
+  el.muted = true;
+  const p = el.play();
+  const done = () => {
+    if (!unlocking[idx]) { restoreUnlockMute(idx, el); return; }
+    unlocking[idx] = false;
+    el.pause();
+    try { el.currentTime = 0; } catch (e) {}
+    restoreUnlockMute(idx, el);
+  };
+  if (p && p.then) p.then(done).catch(() => { unlocking[idx] = false; restoreUnlockMute(idx, el); });
+  else done();
+}
+function claimPlayer(el) {
+  const idx = audio.indexOf(el);
+  unlocking[idx] = false;
+  restoreUnlockMute(idx, el);
+}
 function startMusic() {
   if (!tracks.length) return;
   curA = 0; curTrack = 0; fading = null;
   audio[0].src = tracks[0].src; audio[0].currentTime = 0; audio[0].volume = 1; audio[1].volume = 0;
+  unlockPlayer(audio[1]);
   audio[0].play().then(() => { musicOn = true; musicTitle = tracks[0].title; document.getElementById('sound').textContent = '❚❚ Mute'; }).catch(() => {});
 }
+function continueOn(el, nextTrack) {
+  el.src = tracks[nextTrack].src;
+  el.currentTime = 0;
+  el.volume = 1;
+  curA = audio.indexOf(el);
+  curTrack = nextTrack;
+  fading = null;
+  musicTitle = tracks[curTrack].title;
+  claimPlayer(el);
+  el.play().catch(() => {});
+}
+audio.forEach((el, idx) => {
+  el.addEventListener('ended', () => {
+    if (!musicOn || !tracks.length) return;
+    const other = audio[1 - idx];
+    if (!other.paused && !other.ended) return;
+    if (idx !== curA && fading === null) return;
+    const nextTrack = fading !== null ? fading.nextTrack : (curTrack + 1) % tracks.length;
+    continueOn(el, nextTrack);
+  });
+});
 document.getElementById('sound').onclick = () => {
   if (!musicOn) { startMusic(); return; }
   const muted = !audio[0].muted; audio.forEach(a => a.muted = muted);
@@ -787,14 +840,28 @@ function tickMusic() {
     if (b.src !== location.origin + tracks[nextTrack].src && !b.src.endsWith(tracks[nextTrack].src)) {
       b.src = tracks[nextTrack].src;
     }
-    b.currentTime = 0; b.volume = 0; b.play().catch(() => {});
-    fading = { t0: performance.now(), nextTrack };
+    b.currentTime = 0; b.volume = 0;
+    claimPlayer(b);
+    const started = b.play();
+    if (started && started.catch) started.catch(() => {});
+    fading = { t0: performance.now(), nextTrack, nextStarted: false };
+    if (started && started.then) started.then(() => { if (fading) fading.nextStarted = true; }).catch(() => {});
+    else fading.nextStarted = !b.paused;
   }
   if (fading !== null) {
     const f = Math.min(1, (performance.now() - fading.t0) / (XF * 1000));
     a.volume = Math.cos(f * Math.PI / 2); b.volume = Math.sin(f * Math.PI / 2);
     if (f > 0.5) musicTitle = tracks[fading.nextTrack].title;
     if (f >= 1) {
+      if (b.paused || b.ended) {
+        const nextTrack = fading.nextTrack;
+        a.pause();
+        continueOn(a, nextTrack);
+        const idle = audio[1 - curA];
+        const fol = tracks[(curTrack + 1) % tracks.length];
+        if (fol) idle.src = fol.src;
+        return;
+      }
       a.pause(); curA = nx; curTrack = fading.nextTrack; fading = null; musicTitle = tracks[curTrack].title;
       // prefetch following track into the now-idle element
       const idle = audio[1 - curA];
