@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "style": "bbc-regional-boards",
+ "note": "Watched tour for the private live globe (BBC-style regional boards, continent-card style). 20 boards, v2 of 21 Dec 2026: repeated cities removed, Rio de Janeiro and Istanbul added. Optional per board: hold (seconds), drift (degrees), R (globe size), labels {city: 'left'|'right'|'above'|'below'|'aboveleft'|'aboveright'|'belowleft'|'belowright'} to pin a map label. Previous 15-board version: backup-regional-v1/tour-regional.json. The 216-place close-up tour is kept in places-216.json; open the page with ?tour=216 to watch it again.",
+ "boards": [
+  {
+   "continent": "asia",
+   "title": "East Asia",
+   "cities": [
+    "tokyo",
+    "seoul",
+    "beijing",
+    "hongkong"
+   ]
+  },
+  {
+   "continent": "asia",
+   "title": "East & Southeast Asia",
+   "cities": [
+    "shanghai",
+    "taipei",
+    "bangkok",
+    "singapore"
+   ]
+  },
+  {
+   "continent": "asia",
+   "title": "Southeast Asia",
+   "cities": [
+    "manila",
+    "kualalumpur",
+    "jakarta",
+    "bali"
+   ]
+  },
+  {
+   "continent": "asia",
+   "title": "South Asia",
+   "cities": [
+    "kolkata",
+    "delhi",
+    "mumbai",
+    "karachi"
+   ]
+  },
+  {
+   "continent": "asia",
+   "title": "The Gulf",
+   "cities": [
+    "dubai",
+    "abudhabi",
+    "doha",
+    "riyadh"
+   ]
+  },
+  {
+   "continent": "oceania",
+   "title": "Australia & New Zealand",
+   "cities": [
+    "auckland",
+    "sydney",
+    "melbourne",
+    "perth"
+   ]
+  },
+  {
+   "continent": "oceania",
+   "title": "Pacific Islands",
+   "cities": [
+    "honolulu",
+    "portmoresby",
+    "honiara",
+    "suva"
+   ]
+  },
+  {
+   "continent": "namerica",
+   "title": "North America · West",
+   "cities": [
+    "vancouver",
+    "losangeles",
+    "chicago",
+    "mexicocity"
+   ]
+  },
+  {
+   "continent": "namerica",
+   "title": "North America · East",
+   "cities": [
+    "toronto",
+    "washington",
+    "newyork",
+    "cancun"
+   ]
+  },
+  {
+   "continent": "namerica",
+   "title": "Caribbean",
+   "cities": [
+    "havana",
+    "nassau",
+    "kingston",
+    "santodomingo"
+   ]
+  },
+  {
+   "continent": "samerica",
+   "title": "South America · North",
+   "cities": [
+    "caracas",
+    "bogota",
+    "quito",
+    "lima"
+   ]
+  },
+  {
+   "continent": "samerica",
+   "title": "South America · East",
+   "cities": [
+    "brasilia",
+    "rio",
+    "saopaulo",
+    "asuncion"
+   ],
+   "labels": {
+    "saopaulo": "belowleft",
+    "rio": "right"
+   }
+  },
+  {
+   "continent": "samerica",
+   "title": "South America · South",
+   "cities": [
+    "lapaz",
+    "santiago",
+    "buenosaires",
+    "montevideo"
+   ],
+   "labels": {
+    "montevideo": "belowright",
+    "buenosaires": "above"
+   }
+  },
+  {
+   "continent": "africa",
+   "title": "Africa · North",
+   "cities": [
+    "rabat",
+    "algiers",
+    "tunis",
+    "cairo"
+   ]
+  },
+  {
+   "continent": "africa",
+   "title": "Africa · West",
+   "cities": [
+    "dakar",
+    "accra",
+    "lagos",
+    "kinshasa"
+   ]
+  },
+  {
+   "continent": "africa",
+   "title": "Africa · East & South",
+   "cities": [
+    "addisababa",
+    "nairobi",
+    "johannesburg",
+    "capetown"
+   ]
+  },
+  {
+   "continent": "europe",
+   "title": "Europe · West & South",
+   "cities": [
+    "london",
+    "paris",
+    "barcelona",
+    "madrid"
+   ],
+   "labels": {
+    "london": "aboveleft",
+    "paris": "belowright"
+   }
+  },
+  {
+   "continent": "europe",
+   "title": "Europe · Central",
+   "cities": [
+    "amsterdam",
+    "berlin",
+    "vienna",
+    "rome"
+   ]
+  },
+  {
+   "continent": "europe",
+   "title": "Europe · East & Southeast",
+   "cities": [
+    "warsaw",
+    "moscow",
+    "istanbul",
+    "athens"
+   ]
+  },
+  {
+   "continent": "europe",
+   "title": "Europe · North",
+   "cities": [
+    "reykjavik",
+    "dublin",
+    "oslo",
+    "stockholm"
+   ]
+  }
+ ]
+}

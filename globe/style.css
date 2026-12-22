@@ -1,0 +1,13 @@
+@font-face { font-family: 'Barlow Condensed'; src: url('fonts/BarlowCondensed-Bold.ttf'); font-weight: 700; }
+@font-face { font-family: 'Barlow Condensed'; src: url('fonts/BarlowCondensed-ExtraBold.ttf'); font-weight: 800; }
+@font-face { font-family: 'Barlow Condensed'; src: url('fonts/BarlowCondensed-SemiBold.ttf'); font-weight: 600; }
+@font-face { font-family: 'Inter'; src: url('fonts/Inter-Variable.ttf'); }
+html, body { margin: 0; height: 100%; background: #0b1220; overflow: hidden; }
+#stage { position: relative; width: 100vw; height: 100vh; }
+#stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+#controls { position: absolute; left: 12px; bottom: 10px; display: flex; gap: 8px; align-items: center;
+  font: 14px Inter, sans-serif; color: #f6edd8; opacity: .25; transition: opacity .3s; }
+#controls:hover { opacity: 1; }
+#controls button { font: 600 14px Inter, sans-serif; background: rgba(14,27,52,.85); color: #f6edd8;
+  border: 1px solid rgba(246,237,216,.5); border-radius: 16px; padding: 5px 12px; cursor: pointer; }
+body.clean #controls { display: none; }

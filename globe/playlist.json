@@ -1,0 +1,669 @@
+{
+ "version": 1,
+ "artist": "Temple Street",
+ "note": "Private live-globe radio bed. Audio served in place; no copies.",
+ "track_count": 101,
+ "tracks": [
+  {
+   "title": "Summer Snooze (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/01-summer-snooze-akistudy.mp3",
+   "file": "01-summer-snooze-akistudy.mp3"
+  },
+  {
+   "title": "Matcha Cafe",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/02-matcha-cafe.mp3",
+   "file": "02-matcha-cafe.mp3"
+  },
+  {
+   "title": "Suncakes (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/03-suncakes-akiband.mp3",
+   "file": "03-suncakes-akiband.mp3"
+  },
+  {
+   "title": "Kimchi Soda (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/04-kimchi-soda-akiband.mp3",
+   "file": "04-kimchi-soda-akiband.mp3"
+  },
+  {
+   "title": "Shore (Akistudy · Deep)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/05-deep-shore-akistudy.mp3",
+   "file": "05-deep-shore-akistudy.mp3"
+  },
+  {
+   "title": "Christmas Vlog (Akiband Remix)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/06-christmas-vlog-akiband.mp3",
+   "file": "06-christmas-vlog-akiband.mp3"
+  },
+  {
+   "title": "No7 (Akilofi)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/07-no7-akilofi.mp3",
+   "file": "07-no7-akilofi.mp3"
+  },
+  {
+   "title": "Bali Rain (Akilofi)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/08-bali-rain-akilofi.mp3",
+   "file": "08-bali-rain-akilofi.mp3"
+  },
+  {
+   "title": "Egg Tart",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/09-egg-tart.mp3",
+   "file": "09-egg-tart.mp3"
+  },
+  {
+   "title": "Lemon Tea",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/10-lemon-tea.mp3",
+   "file": "10-lemon-tea.mp3"
+  },
+  {
+   "title": "Blueberry Pancakes (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/11-blueberry-pancakes-akiband.mp3",
+   "file": "11-blueberry-pancakes-akiband.mp3"
+  },
+  {
+   "title": "Banana Milk (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/12-banana-milk-akiband.mp3",
+   "file": "12-banana-milk-akiband.mp3"
+  },
+  {
+   "title": "Salmon Roll (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/13-salmon-roll-akiband.mp3",
+   "file": "13-salmon-roll-akiband.mp3"
+  },
+  {
+   "title": "Peach Season",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/14-peach-season-deep.mp3",
+   "file": "14-peach-season-deep.mp3"
+  },
+  {
+   "title": "Suns Out",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/15-suns-out.mp3",
+   "file": "15-suns-out.mp3"
+  },
+  {
+   "title": "Summer Romance",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/16-summer-romance.mp3",
+   "file": "16-summer-romance.mp3"
+  },
+  {
+   "title": "Sun Burn",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/17-sun-burn.mp3",
+   "file": "17-sun-burn.mp3"
+  },
+  {
+   "title": "Campfire",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/18-campfire.mp3",
+   "file": "18-campfire.mp3"
+  },
+  {
+   "title": "Coconut Smooth",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/19-coconut-smooth.mp3",
+   "file": "19-coconut-smooth.mp3"
+  },
+  {
+   "title": "French Toast (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/20-french-toast-akistudy.mp3",
+   "file": "20-french-toast-akistudy.mp3"
+  },
+  {
+   "title": "Halo Halo (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/21-halo-halo-akistudy.mp3",
+   "file": "21-halo-halo-akistudy.mp3"
+  },
+  {
+   "title": "Milk Tea (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/22-milk-tea-akiband.mp3",
+   "file": "22-milk-tea-akiband.mp3"
+  },
+  {
+   "title": "Mango Rice (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/23-mango-rice-akistudy.mp3",
+   "file": "23-mango-rice-akistudy.mp3"
+  },
+  {
+   "title": "Aloha (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/24-aloha-akistudy.mp3",
+   "file": "24-aloha-akistudy.mp3"
+  },
+  {
+   "title": "Watermelon (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/25-watermelon-akistudy.mp3",
+   "file": "25-watermelon-akistudy.mp3"
+  },
+  {
+   "title": "Kakigori (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/26-kakigori-akistudy.mp3",
+   "file": "26-kakigori-akistudy.mp3"
+  },
+  {
+   "title": "Tokyo Soba (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/27-tokyo-soba-akistudy.mp3",
+   "file": "27-tokyo-soba-akistudy.mp3"
+  },
+  {
+   "title": "Siesta (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/28-siesta-akistudy.mp3",
+   "file": "28-siesta-akistudy.mp3"
+  },
+  {
+   "title": "Acai Bowl",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/29-acai-bowl.mp3",
+   "file": "29-acai-bowl.mp3"
+  },
+  {
+   "title": "Coast (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/30-coast-akiiband.mp3",
+   "file": "30-coast-akiiband.mp3"
+  },
+  {
+   "title": "Summer (Akilofi)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/31-summer-akilofi.mp3",
+   "file": "31-summer-akilofi.mp3"
+  },
+  {
+   "title": "Late Night Matcha Cafe (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/32-late-night-matcha-cafe-akistudy.mp3",
+   "file": "32-late-night-matcha-cafe-akistudy.mp3"
+  },
+  {
+   "title": "One More Before Dawn (Deep)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/33-deep-one-more-before-dawn.mp3",
+   "file": "33-deep-one-more-before-dawn.mp3"
+  },
+  {
+   "title": "Summer (Deep)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/34-deep-summer.mp3",
+   "file": "34-deep-summer.mp3"
+  },
+  {
+   "title": "Its Snowing (Akistudy)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/35-its-snowing-akistudy.mp3",
+   "file": "35-its-snowing-akistudy.mp3"
+  },
+  {
+   "title": "Walk Up (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/36-walk-up-akiband.mp3",
+   "file": "36-walk-up-akiband.mp3"
+  },
+  {
+   "title": "No7 (Deep)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/37-deep-no7.mp3",
+   "file": "37-deep-no7.mp3"
+  },
+  {
+   "title": "Daymoon (Akiband Remix)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/38-daymoon-akilofi.mp3",
+   "file": "38-daymoon-akilofi.mp3"
+  },
+  {
+   "title": "One Cup Full (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/39-one-cup-full-akiband.mp3",
+   "file": "39-one-cup-full-akiband.mp3"
+  },
+  {
+   "title": "Mint",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/40-mint.mp3",
+   "file": "40-mint.mp3"
+  },
+  {
+   "title": "Matcha Cafe (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/41-matcha-cafe-akiband.mp3",
+   "file": "41-matcha-cafe-akiband.mp3"
+  },
+  {
+   "title": "Coffee Piano (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/42-coffee-piano-akiband.mp3",
+   "file": "42-coffee-piano-akiband.mp3"
+  },
+  {
+   "title": "Sushi (Akiband)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/43-sushi-akiband.mp3",
+   "file": "43-sushi-akiband.mp3"
+  },
+  {
+   "title": "Shore (Akilofi)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/44-shore-akilofi.mp3",
+   "file": "44-shore-akilofi.mp3"
+  },
+  {
+   "title": "One More Before Dawn (Akilofi)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/45-one-more-before-dawn-akilofi.mp3",
+   "file": "45-one-more-before-dawn-akilofi.mp3"
+  },
+  {
+   "title": "Whiskey Sofa",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/46-whiskey-sofa-lofi.mp3",
+   "file": "46-whiskey-sofa-lofi.mp3"
+  },
+  {
+   "title": "Suncakes (Akistudy · Deep)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/47-deep-suncakes-akistudy.mp3",
+   "file": "47-deep-suncakes-akistudy.mp3"
+  },
+  {
+   "title": "Coast (Deep)",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/48-deep-coast.mp3",
+   "file": "48-deep-coast.mp3"
+  },
+  {
+   "title": "Its Snowing Master",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/50-its-snowing-master.mp3",
+   "file": "50-its-snowing-master.mp3"
+  },
+  {
+   "title": "Suncakes Master",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/51-suncakes-master.mp3",
+   "file": "51-suncakes-master.mp3"
+  },
+  {
+   "title": "Kimchi Soda Master",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/52-kimchi-soda-master.mp3",
+   "file": "52-kimchi-soda-master.mp3"
+  },
+  {
+   "title": "One Cup Full Master",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/53-one-cup-full-master.mp3",
+   "file": "53-one-cup-full-master.mp3"
+  },
+  {
+   "title": "Daymoon Master",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/54-daymoon-master.mp3",
+   "file": "54-daymoon-master.mp3"
+  },
+  {
+   "title": "Whiskey Sofa Master",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/55-whiskey-sofa-master.mp3",
+   "file": "55-whiskey-sofa-master.mp3"
+  },
+  {
+   "title": "Coast Master",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/56-coast-master.mp3",
+   "file": "56-coast-master.mp3"
+  },
+  {
+   "title": "Coffee Piano Master",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/58-coffee-piano-master.mp3",
+   "file": "58-coffee-piano-master.mp3"
+  },
+  {
+   "title": "Midnight Diner Mint",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/59-midnight-diner-mint.mp3",
+   "file": "59-midnight-diner-mint.mp3"
+  },
+  {
+   "title": "Peach Soju",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/62-peach-soju.mp3",
+   "file": "62-peach-soju.mp3"
+  },
+  {
+   "title": "Sushi Be Nice",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/63-sushi-be-nice.mp3",
+   "file": "63-sushi-be-nice.mp3"
+  },
+  {
+   "title": "Petrichor",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/64-petrichor.mp3",
+   "file": "64-petrichor.mp3"
+  },
+  {
+   "title": "Gold At The End",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/65-gold-at-the-end.mp3",
+   "file": "65-gold-at-the-end.mp3"
+  },
+  {
+   "title": "Kicking Leaves",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/66-kicking-leaves.mp3",
+   "file": "66-kicking-leaves.mp3"
+  },
+  {
+   "title": "Pumpkin Spice",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/67-pumpkin-spice.mp3",
+   "file": "67-pumpkin-spice.mp3"
+  },
+  {
+   "title": "Winds",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/68-winds.mp3",
+   "file": "68-winds.mp3"
+  },
+  {
+   "title": "Typhoon Days",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/69-typhoon-days.mp3",
+   "file": "69-typhoon-days.mp3"
+  },
+  {
+   "title": "Daylight",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/70-daylight.mp3",
+   "file": "70-daylight.mp3"
+  },
+  {
+   "title": "Slow Storm",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/71-slow-storm.mp3",
+   "file": "71-slow-storm.mp3"
+  },
+  {
+   "title": "Gingerbread",
+   "album": "Temple Street · weather-music set",
+   "url": "/music/weather/72-gingerbread.mp3",
+   "file": "72-gingerbread.mp3"
+  },
+  {
+   "title": "Soft Snowfall",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/01-Soft-snowfall.mp3",
+   "file": "01-Soft-snowfall.mp3"
+  },
+  {
+   "title": "First Frost",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/02-First-frost.mp3",
+   "file": "02-First-frost.mp3"
+  },
+  {
+   "title": "Midnight Espresso",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/03-Midnight-espresso.mp3",
+   "file": "03-Midnight-espresso.mp3"
+  },
+  {
+   "title": "Coat Check",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/04-Coat-check.mp3",
+   "file": "04-Coat-check.mp3"
+  },
+  {
+   "title": "Neon Snow",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/05-Neon-snow.mp3",
+   "file": "05-Neon-snow.mp3"
+  },
+  {
+   "title": "Quiet Pour",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/06-Quiet-pour.mp3",
+   "file": "06-Quiet-pour.mp3"
+  },
+  {
+   "title": "Wool And Brass",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/07-Wool-and-brass.mp3",
+   "file": "07-Wool-and-brass.mp3"
+  },
+  {
+   "title": "Matcha Place",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/08-Matcha-place.mp3",
+   "file": "08-Matcha-place.mp3"
+  },
+  {
+   "title": "Late Lobby",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/09-Late-lobby.mp3",
+   "file": "09-Late-lobby.mp3"
+  },
+  {
+   "title": "Frosted Glass",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/10-Frosted-glass.mp3",
+   "file": "10-Frosted-glass.mp3"
+  },
+  {
+   "title": "Steam Rises",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/11-Steam-rises.mp3",
+   "file": "11-Steam-rises.mp3"
+  },
+  {
+   "title": "Empty Winter Tram",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/12-Empty-winter-tram.mp3",
+   "file": "12-Empty-winter-tram.mp3"
+  },
+  {
+   "title": "Midnight Latte",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/13-Midnight-latte.mp3",
+   "file": "13-Midnight-latte.mp3"
+  },
+  {
+   "title": "Harbour In Frost",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/14-Harbour-in-frost.mp3",
+   "file": "14-Harbour-in-frost.mp3"
+  },
+  {
+   "title": "Coat Check Last Call",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/15-Coat-check-last-call.mp3",
+   "file": "15-Coat-check-last-call.mp3"
+  },
+  {
+   "title": "Long Pour",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/16-Long-pour.mp3",
+   "file": "16-Long-pour.mp3"
+  },
+  {
+   "title": "Neon Christmas Drive",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/17-Neon-Christmas-drive.mp3",
+   "file": "17-Neon-Christmas-drive.mp3"
+  },
+  {
+   "title": "Matcha Window Seat",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/18-Matcha-window-seat.mp3",
+   "file": "18-Matcha-window-seat.mp3"
+  },
+  {
+   "title": "Late Lobby After Hours",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/19-Late-lobby-after-hours.mp3",
+   "file": "19-Late-lobby-after-hours.mp3"
+  },
+  {
+   "title": "Steam Rises Again",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/20-Steam-rises-again.mp3",
+   "file": "20-Steam-rises-again.mp3"
+  },
+  {
+   "title": "Until Spring",
+   "album": "Temple Street · Winter vol.1",
+   "url": "/music/winter1/21-Until-spring.mp3",
+   "file": "21-Until-spring.mp3"
+  },
+  {
+   "title": "Soft Lights",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/01-Soft-lights.mp3",
+   "file": "01-Soft-lights.mp3"
+  },
+  {
+   "title": "Sugar Frost",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/02-Sugar-frost.mp3",
+   "file": "02-Sugar-frost.mp3"
+  },
+  {
+   "title": "Lemon Garland",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/03-Lemon-garland.mp3",
+   "file": "03-Lemon-garland.mp3"
+  },
+  {
+   "title": "Peach Snowfall",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/04-Peach-snowfall.mp3",
+   "file": "04-Peach-snowfall.mp3"
+  },
+  {
+   "title": "Coconut Evening",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/05-Coconut-evening.mp3",
+   "file": "05-Coconut-evening.mp3"
+  },
+  {
+   "title": "French Toast Fire",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/06-French-toast-fire.mp3",
+   "file": "06-French-toast-fire.mp3"
+  },
+  {
+   "title": "Halo Glow",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/07-Halo-glow.mp3",
+   "file": "07-Halo-glow.mp3"
+  },
+  {
+   "title": "Kakigori Quiet",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/08-Kakigori-quiet.mp3",
+   "file": "08-Kakigori-quiet.mp3"
+  },
+  {
+   "title": "Mistletoe Hush",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/09-Mistletoe-hush.mp3",
+   "file": "09-Mistletoe-hush.mp3"
+  },
+  {
+   "title": "Stay For Christmas",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/10-Stay-for-Christmas.mp3",
+   "file": "10-Stay-for-Christmas.mp3"
+  },
+  {
+   "title": "Siesta By The Tree",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/11-Siesta-by-the-tree.mp3",
+   "file": "11-Siesta-by-the-tree.mp3"
+  },
+  {
+   "title": "Christmas Vlog",
+   "album": "Temple Street · Winter vol.2",
+   "url": "/music/winter2/12-Christmas-Vlog.mp3",
+   "file": "12-Christmas-Vlog.mp3"
+  }
+ ],
+ "skips": [
+  {
+   "file": "01 Petrichor.mp3",
+   "reason": "duplicate of weather-music autumn track"
+  },
+  {
+   "file": "02 Gold at the end.mp3",
+   "reason": "duplicate of weather-music autumn track"
+  },
+  {
+   "file": "03 Kicking leaves.mp3",
+   "reason": "duplicate of weather-music autumn track"
+  },
+  {
+   "file": "04 Pumpkin spice.mp3",
+   "reason": "duplicate of weather-music autumn track"
+  },
+  {
+   "file": "05 Winds.mp3",
+   "reason": "duplicate of weather-music autumn track"
+  },
+  {
+   "file": "06 Typhoon days.mp3",
+   "reason": "duplicate of weather-music autumn track"
+  },
+  {
+   "file": "07 Daylight.mp3",
+   "reason": "duplicate of weather-music autumn track"
+  },
+  {
+   "file": "08 Slow storm.mp3",
+   "reason": "duplicate of weather-music autumn track"
+  },
+  {
+   "file": "/workspace/label-ops/winter-jazz/vol1/cull-audio",
+   "reason": "cull-audio (old titles) — not included"
+  },
+  {
+   "file": "/workspace/label-ops/winter-jazz/vol1/shorts",
+   "reason": "shorts snippets — not included"
+  },
+  {
+   "file": "/workspace/music/temple-street/removed",
+   "reason": "removed catalogue — not included"
+  },
+  {
+   "file": "/workspace/gingerbread-mix",
+   "reason": "mix beds / hooks, not full release — not included"
+  }
+ ],
+ "albums": [
+  "Temple Street · Winter vol.1",
+  "Temple Street · Winter vol.2",
+  "Temple Street · weather-music set"
+ ]
+}
