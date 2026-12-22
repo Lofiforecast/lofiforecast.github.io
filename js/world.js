@@ -11,7 +11,35 @@
     });
   }
 
+  var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function dayLabel(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    return m ? (+m[3]) + ' ' + MON[+m[2] - 1] : '';
+  }
+
+  function outlook(c) {
+    var parts = c.outlook || [];
+    if (!parts.length) return '';
+    var dl = dayLabel(c.local_date);
+    return (
+      '<div class="cc-outlook">' +
+        '<div class="cc-out-h">Day outlook' + (dl ? ' &middot; ' + esc(dl) + ' local' : '') + '</div>' +
+        '<div class="cc-parts">' +
+        parts.map(function (p) {
+          var name = p.part + (p.tomorrow ? ' (tomorrow)' : '');
+          return '<div class="cc-part' + (p.passed ? ' is-passed' : '') + '">' +
+            '<span class="cc-part-name">' + esc(name) + '</span>' +
+            '<span class="cc-part-cond">' + esc(p.condition || '–') + '</span>' +
+            '<span class="cc-part-temp">' + esc(p.temp_c != null ? p.temp_c : '–') + '°</span>' +
+          '</div>';
+        }).join('') +
+        '</div>' +
+      '</div>'
+    );
+  }
+
   function card(c) {
+
     var t = c.today || {};
     var hi = t.high_c != null ? t.high_c : '–';
     var lo = t.low_c != null ? t.low_c : '–';
@@ -23,6 +51,7 @@
         '<div class="cc-body"><div class="cc-temp">' + esc(now) + '<sup>°C</sup></div>' +
         '<div class="cc-hl"><b>' + esc(hi) + '°</b> / <span>' + esc(lo) + '°</span></div></div>' +
         '<div class="cc-cond">' + esc(c.condition || t.condition || '') + '</div>' +
+        outlook(c) +
       '</li>'
     );
   }
