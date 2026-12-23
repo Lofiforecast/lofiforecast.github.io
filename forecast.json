@@ -4,9 +4,9 @@
   "artist": "Temple Street",
   "city": "Hong Kong",
   "url": "https://lofiforecast.github.io/",
-  "generated_at": "2026-12-23T07:31:44+08:00",
+  "generated_at": "2026-12-23T08:21:03+08:00",
   "update_schedule": "hourly at about :07 HKT (HKO publishes the current reading at about :02 each hour)",
-  "stale_after": "2026-12-23T09:01:44+08:00",
+  "stale_after": "2026-12-23T09:51:03+08:00",
   "source": {
     "name": "Hong Kong Observatory",
     "attribution": "Data: Hong Kong Observatory",
@@ -20,28 +20,33 @@
       "ocf": "https://maps.weather.gov.hk/ocf/dat/HKO.xml"
     },
     "hko_update_times": {
-      "rhrread": "2026-12-23T07:02:00+08:00",
-      "fnd": "2026-12-23T00:00:00+08:00",
-      "flw": "2026-12-23T06:45:00+08:00",
-      "wind_10min": "2026-12-23T07:20:00+08:00"
+      "rhrread": "2026-12-23T08:02:00+08:00",
+      "fnd": "2026-12-23T07:50:00+08:00",
+      "flw": "2026-12-23T07:45:00+08:00",
+      "wind_10min": "2026-12-23T08:10:00+08:00"
     },
     "terms": "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf"
   },
-  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-23 | obs_time=07:02 HKT | temp_c=19 | high_c=23 | low_c=18 | rain_pct=20 | humidity_pct=74 | condition=Sunny periods | warnings=none | mood=Cool & Dry | source=Hong Kong Observatory",
+  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-23 | obs_time=08:02 HKT | temp_c=19 | high_c=24 | low_c=19 | rain_pct=20 | humidity_pct=79 | condition=Sunny | warnings=none | mood=Cool & Dry | source=Hong Kong Observatory",
   "current": {
-    "obs_time": "2026-12-23T07:02:00+08:00",
+    "obs_time": "2026-12-23T08:02:00+08:00",
     "station": "Hong Kong Observatory",
     "temp_c": 19,
-    "humidity_pct": 74,
-    "hko_icon": 51,
-    "condition": "Sunny periods",
-    "uv_index": null,
+    "humidity_pct": 79,
+    "hko_icon": 50,
+    "condition": "Sunny",
+    "uv_index": {
+      "value": 0.1,
+      "desc": "low",
+      "place": "King's Park",
+      "period": "During the past hour"
+    },
     "wind": {
       "station": "King's Park",
-      "obs_time": "2026-12-23T07:20:00+08:00",
+      "obs_time": "2026-12-23T08:10:00+08:00",
       "direction": "East",
-      "mean_kmh": 14,
-      "gust_kmh": 28,
+      "mean_kmh": 9,
+      "gust_kmh": 19,
       "source": "HKO latest 10-minute mean wind (https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv)"
     },
     "hko_message": null,
@@ -49,17 +54,17 @@
   },
   "today": {
     "date": "2026-12-23",
-    "high_c": 23,
-    "low_c": 18,
+    "high_c": 24,
+    "low_c": 19,
     "high_low_source": "HKO 9-day forecast (fnd)",
     "chance_of_rain": "20%",
     "chance_of_rain_source": "HKO OCF daily chance of rain (HKO)",
     "psr": "Low",
     "wind_forecast": "East to northeast force 4, force 5 at first, occasionally force 6 offshore and on high ground.",
-    "local_forecast": "Mainly cloudy. Sunny periods during the day with a maximum temperature of around 23 degrees. Moderate east to northeasterly winds, fresh at first, occasionally strong offshore and on high ground.",
+    "local_forecast": "Mainly fine. Warm during the day with a maximum temperature of around 24 degrees. Moderate east to northeasterly winds, fresh at first, occasionally strong offshore and on high ground.",
     "forecast_period": "Weather forecast for today",
     "outlook": "Warm with sunny periods during the day on Christmas Eve. Winds strengthening from the north on Christmas Day with temperatures falling appreciably later. Cold in the morning and at night over the weekend. The minimum temperature will be around 10 degrees in the urban areas. It will be very cold on high ground and over parts of the New Territories.",
-    "general_situation": "An easterly airstream is affecting the coast of Guangdong. Meanwhile, a band of clouds is covering the region and the northern part of the South China Sea.",
+    "general_situation": "An easterly airstream is affecting the coast of Guangdong. Meanwhile, the band of clouds covering the region is thinning out gradually.",
     "tropical_cyclone_info": null
   },
   "warnings": {
@@ -91,14 +96,14 @@
     {
       "date": "2026-12-23",
       "weekday": "Wednesday",
-      "min_c": 18,
-      "max_c": 23,
+      "min_c": 19,
+      "max_c": 24,
       "min_rh": 60,
       "max_rh": 85,
-      "icon": 51,
-      "icon_label": "Sunny periods",
+      "icon": 50,
+      "icon_label": "Sunny",
       "psr": "Low",
-      "weather": "Mainly cloudy. Sunny periods during the day.",
+      "weather": "Mainly fine.",
       "wind": "East to northeast force 4, force 5 at first, occasionally force 6 offshore and on high ground."
     },
     {
