@@ -4,9 +4,9 @@
   "artist": "Temple Street",
   "city": "Hong Kong",
   "url": "https://lofiforecast.github.io/",
-  "generated_at": "2026-12-29T14:41:21+08:00",
+  "generated_at": "2026-12-29T17:07:05+08:00",
   "update_schedule": "hourly at about :07 HKT (HKO publishes the current reading at about :02 each hour)",
-  "stale_after": "2026-12-29T16:11:21+08:00",
+  "stale_after": "2026-12-29T18:37:05+08:00",
   "source": {
     "name": "Hong Kong Observatory",
     "attribution": "Data: Hong Kong Observatory",
@@ -20,33 +20,33 @@
       "ocf": "https://maps.weather.gov.hk/ocf/dat/HKO.xml"
     },
     "hko_update_times": {
-      "rhrread": "2026-12-29T14:02:00+08:00",
-      "fnd": "2026-12-29T11:30:00+08:00",
-      "flw": "2026-12-29T13:45:00+08:00",
-      "wind_10min": "2026-12-29T14:30:00+08:00"
+      "rhrread": "2026-12-29T17:02:00+08:00",
+      "fnd": "2026-12-29T16:30:00+08:00",
+      "flw": "2026-12-29T16:45:00+08:00",
+      "wind_10min": "2026-12-29T16:50:00+08:00"
     },
     "terms": "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf"
   },
-  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-29 | obs_time=14:02 HKT | temp_c=20 | high_c=21 | low_c=15 | rain_pct=20 | humidity_pct=52 | condition=Sunny periods | warnings=Red Fire | mood=Cool & Dry | source=Hong Kong Observatory",
+  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-29 | obs_time=17:02 HKT | temp_c=19 | high_c=21 | low_c=15 | rain_pct=20 | humidity_pct=64 | condition=Sunny periods | warnings=Red Fire | mood=Cool & Dry | source=Hong Kong Observatory",
   "current": {
-    "obs_time": "2026-12-29T14:02:00+08:00",
+    "obs_time": "2026-12-29T17:02:00+08:00",
     "station": "Hong Kong Observatory",
-    "temp_c": 20,
-    "humidity_pct": 52,
+    "temp_c": 19,
+    "humidity_pct": 64,
     "hko_icon": 51,
     "condition": "Sunny periods",
     "uv_index": {
-      "value": 4,
-      "desc": "moderate",
+      "value": 0.5,
+      "desc": "low",
       "place": "King's Park",
       "period": "During the past hour"
     },
     "wind": {
       "station": "King's Park",
-      "obs_time": "2026-12-29T14:30:00+08:00",
-      "direction": "Variable",
-      "mean_kmh": 6,
-      "gust_kmh": 12,
+      "obs_time": "2026-12-29T16:50:00+08:00",
+      "direction": "West",
+      "mean_kmh": 10,
+      "gust_kmh": 18,
       "source": "HKO latest 10-minute mean wind (https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv)"
     },
     "hko_message": [
@@ -63,10 +63,10 @@
     "chance_of_rain_source": "HKO OCF daily chance of rain (HKO)",
     "psr": null,
     "wind_forecast": null,
-    "local_forecast": "Dry with sunny periods in the afternoon. Mainly cloudy tonight. Moderate east to northeasterly winds, occasionally fresh offshore tonight.",
-    "forecast_period": "Weather forecast for this afternoon and tonight",
-    "outlook": "Temperatures will rise further tomorrow. It will be warm during the day on New Year's Eve, winds will become northerly later, and there will be one or two light rain patches. Windy on New Year's Day and during the weekend, and temperatures will fall again. The minimum temperature on Sunday morning will be around 13 degrees in the urban areas, and it will be cold in the New Territories.",
-    "general_situation": "The winter monsoon affecting Guangdong is moderating gradually. Locally, temperatures over most parts of the territory were four to six degrees higher than those of yesterday around noon.",
+    "local_forecast": "Becoming cloudy. The minimum temperature tomorrow morning will be about 18 degrees in the urban areas, and a couple of degrees lower in the New Territories. Sunny periods during the day with a maximum temperature of around 22 degrees. Moderate easterly winds, occasionally fresh offshore overnight.",
+    "forecast_period": "Weather forecast for tonight and tomorrow",
+    "outlook": "It will be warm during the day on New Year's Eve, winds will become northerly later, and there will be one or two light rain patches. Windy on New Year's Day and during the weekend, and temperatures will fall again. The minimum temperature on Sunday morning will be around 13 degrees in the urban areas, and it will be cold in the New Territories.",
+    "general_situation": "Mainly fine and dry in the afternoon. The relative humidity over most parts of the territory once fell to 50 per cent or below. Besides, an easterly airstream is affecting the coast of eastern Guangdong gradually.",
     "tropical_cyclone_info": null
   },
   "warnings": {
@@ -131,7 +131,7 @@
       "icon": 51,
       "icon_label": "Sunny periods",
       "psr": "Low",
-      "weather": "Sunny periods. Visibility relatively low at first. One or two light rain patches in the morning and at night. Warm during the day.",
+      "weather": "Sunny periods. Visibility relatively low in some areas. One or two light rain patches in the morning and at night. Warm during the day.",
       "wind": "Light winds force 2, north force 4 later."
     },
     {
