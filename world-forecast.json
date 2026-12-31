@@ -1,7 +1,7 @@
 {
  "source": "MET Norway Locationforecast 2.0 (compact), api.met.no; CC BY 4.0 / NLOD; credit \"Weather data: MET Norway\"",
  "endpoint": "https://api.met.no/weatherapi/locationforecast/2.0/compact",
- "fetched_utc": "2026-12-30T23:23:09Z",
+ "fetched_utc": "2026-12-31T23:24:06Z",
  "week_label": "28 Dec–3 Jan",
  "youtube": "https://youtu.be/9Eqjqzq7X8o",
  "video": "https://lofiforecast.github.io/lofi-forecast-media/videos/world-weather/2026-12-07/world-weather-week-2026-12-07.mp4",
@@ -41,38 +41,30 @@
    "lon": 114.1742,
    "tz": "Asia/Hong_Kong",
    "ww": true,
-   "temp_c": 19,
+   "temp_c": 13,
    "condition": "Cloudy",
    "symbol": "cloudy",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 23,
-    "low_c": 15,
+    "date": "2027-01-01",
+    "high_c": 17,
+    "low_c": 13,
     "condition": "Cloudy",
     "symbol": "cloudy",
-    "precip_mm": 1.2
+    "precip_mm": 0.0
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 23,
-     "low_c": 15,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 1.2
-    },
-    {
      "date": "2027-01-01",
      "high_c": 17,
-     "low_c": 14,
+     "low_c": 13,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-02",
-     "high_c": 17,
-     "low_c": 12,
+     "high_c": 16,
+     "low_c": 11,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "precip_mm": 0.0
@@ -87,7 +79,7 @@
     },
     {
      "date": "2027-01-04",
-     "high_c": 20,
+     "high_c": 19,
      "low_c": 14,
      "condition": "Clear",
      "symbol": "clearsky_night",
@@ -95,71 +87,79 @@
     },
     {
      "date": "2027-01-05",
-     "high_c": 20,
-     "low_c": 13,
+     "high_c": 21,
+     "low_c": 14,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
+     "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-06",
+     "high_c": 18,
+     "low_c": 11,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
-     "date": "2027-01-06",
-     "high_c": 17,
-     "low_c": 10,
+     "date": "2027-01-07",
+     "high_c": 16,
+     "low_c": 9,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 07:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "02:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 07:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "06:00",
    "outlook": [
     {
-     "temp_c": 20,
-     "temp_raw": 19.8,
+     "temp_c": 13,
+     "temp_raw": 13.4,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "at_local": "09:00",
-     "hours_covered": 5,
-     "data_fetched_utc": "2026-12-30T23:22:53Z",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:23:50Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 23,
-     "temp_raw": 22.5,
-     "condition": "Light rain",
-     "symbol": "lightrain",
+     "temp_c": 16,
+     "temp_raw": 16.2,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:53Z",
+     "data_fetched_utc": "2026-12-31T23:23:50Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 20,
-     "temp_raw": 19.9,
+     "temp_c": 14,
+     "temp_raw": 14.4,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:53Z",
+     "data_fetched_utc": "2026-12-31T23:23:50Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:22:53Z"
+   "fetched_utc": "2026-12-31T23:23:50Z"
   },
   {
    "id": "taipei",
@@ -169,125 +169,125 @@
    "lon": 121.5654,
    "tz": "Asia/Taipei",
    "ww": true,
-   "temp_c": 16,
-   "condition": "Fog",
-   "symbol": "fog",
+   "temp_c": 13,
+   "condition": "Light rain",
+   "symbol": "lightrain",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 23,
-    "low_c": 16,
-    "condition": "Clear",
-    "symbol": "clearsky_day",
-    "precip_mm": 3.4
+    "date": "2027-01-01",
+    "high_c": 13,
+    "low_c": 11,
+    "condition": "Cloudy",
+    "symbol": "cloudy",
+    "precip_mm": 0.8
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 23,
-     "low_c": 16,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
-     "precip_mm": 3.4
-    },
-    {
      "date": "2027-01-01",
-     "high_c": 16,
+     "high_c": 13,
      "low_c": 11,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 2.8
+     "precip_mm": 0.8
     },
     {
      "date": "2027-01-02",
      "high_c": 14,
-     "low_c": 12,
+     "low_c": 11,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 0.0
+     "precip_mm": 1.8
     },
     {
      "date": "2027-01-03",
      "high_c": 18,
      "low_c": 10,
-     "condition": "Fair",
-     "symbol": "fair_night",
+     "condition": "Cloudy",
+     "symbol": "cloudy",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-04",
      "high_c": 20,
-     "low_c": 13,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
+     "low_c": 14,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
      "precip_mm": 0.6
     },
     {
      "date": "2027-01-05",
      "high_c": 17,
      "low_c": 16,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "precip_mm": 18.4
+     "condition": "Rain",
+     "symbol": "rain",
+     "precip_mm": 12.9
     },
     {
      "date": "2027-01-06",
-     "high_c": 15,
-     "low_c": 13,
+     "high_c": 16,
+     "low_c": 12,
      "condition": "Rain",
      "symbol": "rain",
-     "precip_mm": 8.3
+     "precip_mm": 10.5
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 13,
+     "low_c": 10,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 0.9
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 07:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "02:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 07:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "06:00",
    "outlook": [
     {
-     "temp_c": 18,
-     "temp_raw": 17.7,
-     "condition": "Fair",
-     "symbol": "fair_day",
-     "at_local": "09:00",
-     "hours_covered": 5,
-     "data_fetched_utc": "2026-12-30T23:22:54Z",
-     "data_cache": "daily",
-     "part": "Morning",
-     "date": "2026-12-31",
-     "tomorrow": false,
-     "passed": false
-    },
-    {
-     "temp_c": 22,
-     "temp_raw": 21.7,
-     "condition": "Fair",
-     "symbol": "fair_day",
-     "at_local": "15:00",
-     "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:54Z",
-     "data_cache": "daily",
-     "part": "Afternoon",
-     "date": "2026-12-31",
-     "tomorrow": false,
-     "passed": false
-    },
-    {
-     "temp_c": 17,
-     "temp_raw": 17.2,
+     "temp_c": 13,
+     "temp_raw": 12.6,
      "condition": "Light rain",
      "symbol": "lightrain",
+     "at_local": "09:00",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:23:50Z",
+     "data_cache": "daily",
+     "part": "Morning",
+     "date": "2027-01-01",
+     "tomorrow": false,
+     "passed": false
+    },
+    {
+     "temp_c": 12,
+     "temp_raw": 11.7,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "at_local": "15:00",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:23:50Z",
+     "data_cache": "daily",
+     "part": "Afternoon",
+     "date": "2027-01-01",
+     "tomorrow": false,
+     "passed": false
+    },
+    {
+     "temp_c": 12,
+     "temp_raw": 11.5,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:54Z",
+     "data_fetched_utc": "2026-12-31T23:23:50Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:22:54Z"
+   "fetched_utc": "2026-12-31T23:23:50Z"
   },
   {
    "id": "seoul",
@@ -297,125 +297,125 @@
    "lon": 126.978,
    "tz": "Asia/Seoul",
    "ww": true,
-   "temp_c": -3,
-   "condition": "Cloudy",
-   "symbol": "cloudy",
+   "temp_c": -13,
+   "condition": "Clear",
+   "symbol": "clearsky_day",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 3,
-    "low_c": -9,
-    "condition": "Cloudy",
-    "symbol": "cloudy",
-    "precip_mm": 1.3
+    "date": "2027-01-01",
+    "high_c": -7,
+    "low_c": -13,
+    "condition": "Clear",
+    "symbol": "clearsky_day",
+    "precip_mm": 0.0
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 3,
-     "low_c": -9,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 1.3
-    },
-    {
      "date": "2027-01-01",
-     "high_c": -8,
-     "low_c": -14,
+     "high_c": -7,
+     "low_c": -13,
      "condition": "Clear",
-     "symbol": "clearsky_night",
+     "symbol": "clearsky_day",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-02",
      "high_c": -4,
-     "low_c": -10,
+     "low_c": -11,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-03",
-     "high_c": -2,
+     "high_c": -1,
      "low_c": -11,
      "condition": "Clear",
      "symbol": "clearsky_night",
-     "precip_mm": 0.3
+     "precip_mm": 0.0
     },
     {
      "date": "2027-01-04",
      "high_c": -2,
-     "low_c": -8,
+     "low_c": -7,
      "condition": "Clear",
      "symbol": "clearsky_day",
      "precip_mm": 0.3
     },
     {
      "date": "2027-01-05",
-     "high_c": -2,
-     "low_c": -8,
+     "high_c": -3,
+     "low_c": -9,
      "condition": "Clear",
      "symbol": "clearsky_day",
-     "precip_mm": 0.1
+     "precip_mm": 0.0
     },
     {
      "date": "2027-01-06",
+     "high_c": -4,
+     "low_c": -8,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
+     "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-07",
      "high_c": -5,
-     "low_c": -9,
+     "low_c": -12,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 08:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "03:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 08:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "07:00",
    "outlook": [
     {
-     "temp_c": -1,
-     "temp_raw": -1.4,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
+     "temp_c": -13,
+     "temp_raw": -12.8,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
      "at_local": "09:00",
-     "hours_covered": 4,
-     "data_fetched_utc": "2026-12-30T23:22:54Z",
+     "hours_covered": 5,
+     "data_fetched_utc": "2026-12-31T23:23:51Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 1,
-     "temp_raw": 1.2,
-     "condition": "Light sleet",
-     "symbol": "lightsleet",
+     "temp_c": -7,
+     "temp_raw": -7.4,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:54Z",
+     "data_fetched_utc": "2026-12-31T23:23:51Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": -6,
-     "temp_raw": -6.3,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
+     "temp_c": -10,
+     "temp_raw": -10.0,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:54Z",
+     "data_fetched_utc": "2026-12-31T23:23:51Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:22:54Z"
+   "fetched_utc": "2026-12-31T23:23:51Z"
   },
   {
    "id": "tokyo",
@@ -425,45 +425,37 @@
    "lon": 139.6503,
    "tz": "Asia/Tokyo",
    "ww": true,
-   "temp_c": 3,
-   "condition": "Clear",
-   "symbol": "clearsky_day",
+   "temp_c": 5,
+   "condition": "Fair",
+   "symbol": "fair_day",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 8,
+    "date": "2027-01-01",
+    "high_c": 12,
     "low_c": 2,
-    "condition": "Cloudy",
-    "symbol": "cloudy",
-    "precip_mm": 0.0
+    "condition": "Clear",
+    "symbol": "clearsky_night",
+    "precip_mm": 0.5
    },
    "days": [
-    {
-     "date": "2026-12-31",
-     "high_c": 8,
-     "low_c": 2,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.0
-    },
     {
      "date": "2027-01-01",
      "high_c": 12,
      "low_c": 2,
      "condition": "Clear",
      "symbol": "clearsky_night",
-     "precip_mm": 1.3
+     "precip_mm": 0.5
     },
     {
      "date": "2027-01-02",
      "high_c": 7,
-     "low_c": -3,
+     "low_c": -2,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-03",
-     "high_c": 7,
+     "high_c": 6,
      "low_c": -2,
      "condition": "Clear",
      "symbol": "clearsky_night",
@@ -479,71 +471,79 @@
     },
     {
      "date": "2027-01-05",
-     "high_c": 8,
-     "low_c": 0,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.2
+     "high_c": 7,
+     "low_c": -1,
+     "condition": "Fair",
+     "symbol": "fair_night",
+     "precip_mm": 0.0
     },
     {
      "date": "2027-01-06",
-     "high_c": 8,
+     "high_c": 7,
+     "low_c": -1,
+     "condition": "Fair",
+     "symbol": "fair_night",
+     "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 6,
      "low_c": 0,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
      "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 08:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "03:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 08:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "07:00",
    "outlook": [
     {
-     "temp_c": 4,
-     "temp_raw": 3.9,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
+     "temp_c": 7,
+     "temp_raw": 7.1,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
      "at_local": "09:00",
      "hours_covered": 5,
-     "data_fetched_utc": "2026-12-30T23:22:55Z",
+     "data_fetched_utc": "2026-12-31T23:23:52Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 8,
-     "temp_raw": 8.0,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "temp_c": 11,
+     "temp_raw": 11.3,
+     "condition": "Fair",
+     "symbol": "fair_day",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:55Z",
+     "data_fetched_utc": "2026-12-31T23:23:52Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 6,
-     "temp_raw": 5.9,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "temp_c": 3,
+     "temp_raw": 3.3,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:55Z",
+     "data_fetched_utc": "2026-12-31T23:23:52Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:22:55Z"
+   "fetched_utc": "2026-12-31T23:23:52Z"
   },
   {
    "id": "sydney",
@@ -553,46 +553,38 @@
    "lon": 151.2093,
    "tz": "Australia/Sydney",
    "ww": true,
-   "temp_c": 21,
-   "condition": "Cloudy",
-   "symbol": "cloudy",
+   "temp_c": 19,
+   "condition": "Clear",
+   "symbol": "clearsky_day",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 22,
+    "date": "2027-01-01",
+    "high_c": 21,
     "low_c": 19,
-    "condition": "Light rain",
-    "symbol": "lightrain",
-    "precip_mm": 7.3
+    "condition": "Clear",
+    "symbol": "clearsky_day",
+    "precip_mm": 0.1
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 22,
-     "low_c": 19,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "precip_mm": 7.3
-    },
-    {
      "date": "2027-01-01",
      "high_c": 21,
-     "low_c": 17,
+     "low_c": 19,
      "condition": "Clear",
      "symbol": "clearsky_day",
-     "precip_mm": 2.6
+     "precip_mm": 0.1
     },
     {
      "date": "2027-01-02",
-     "high_c": 24,
+     "high_c": 23,
      "low_c": 18,
-     "condition": "Showers",
-     "symbol": "rainshowers_night",
-     "precip_mm": 4.6
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
+     "precip_mm": 0.0
     },
     {
      "date": "2027-01-03",
-     "high_c": 25,
-     "low_c": 18,
+     "high_c": 26,
+     "low_c": 19,
      "condition": "Clear",
      "symbol": "clearsky_day",
      "precip_mm": 0.0
@@ -601,77 +593,85 @@
      "date": "2027-01-04",
      "high_c": 25,
      "low_c": 21,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
-     "precip_mm": 0.4
+     "condition": "Clear",
+     "symbol": "clearsky_day",
+     "precip_mm": 0.2
     },
     {
      "date": "2027-01-05",
-     "high_c": 25,
-     "low_c": 21,
-     "condition": "Light showers",
-     "symbol": "lightrainshowers_day",
-     "precip_mm": 1.4
+     "high_c": 27,
+     "low_c": 22,
+     "condition": "Light rain",
+     "symbol": "lightrain",
+     "precip_mm": 0.5
     },
     {
      "date": "2027-01-06",
-     "high_c": 26,
+     "high_c": 29,
      "low_c": 21,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
+     "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 26,
+     "low_c": 22,
      "condition": "Clear",
      "symbol": "clearsky_day",
      "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 10:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "05:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 10:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "09:00",
    "outlook": [
     {
-     "temp_c": 21,
-     "temp_raw": 21.2,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "temp_c": 19,
+     "temp_raw": 19.2,
+     "condition": "Fair",
+     "symbol": "fair_day",
      "at_local": "09:00",
      "hours_covered": 3,
-     "data_fetched_utc": "2026-12-30T23:22:56Z",
-     "data_cache": "daily",
+     "data_fetched_utc": "2026-12-31T22:42:57Z",
+     "data_cache": "m1138",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 22,
-     "temp_raw": 22.2,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
+     "temp_c": 21,
+     "temp_raw": 20.7,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:56Z",
+     "data_fetched_utc": "2026-12-31T23:23:53Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
      "temp_c": 20,
-     "temp_raw": 20.2,
-     "condition": "Light rain",
-     "symbol": "lightrain",
+     "temp_raw": 20.1,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:56Z",
+     "data_fetched_utc": "2026-12-31T23:23:53Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:22:56Z"
+   "fetched_utc": "2026-12-31T23:23:53Z"
   },
   {
    "id": "losangeles",
@@ -682,124 +682,121 @@
    "tz": "America/Los_Angeles",
    "ww": true,
    "temp_c": 15,
-   "condition": "Rain",
-   "symbol": "rain",
+   "condition": "Light showers",
+   "symbol": "lightrainshowers_day",
    "today": {
-    "date": "2026-12-30",
-    "high_c": 15,
-    "low_c": 12,
+    "date": "2026-12-31",
+    "high_c": 16,
+    "low_c": 13,
     "condition": "Heavy rain",
     "symbol": "heavyrain",
-    "precip_mm": 15.6
+    "precip_mm": 29.9
    },
    "days": [
     {
-     "date": "2026-12-30",
-     "high_c": 15,
-     "low_c": 12,
-     "condition": "Heavy rain",
-     "symbol": "heavyrain",
-     "precip_mm": 15.6
-    },
-    {
      "date": "2026-12-31",
-     "high_c": 15,
+     "high_c": 16,
      "low_c": 13,
      "condition": "Heavy rain",
      "symbol": "heavyrain",
-     "precip_mm": 67.8
+     "precip_mm": 29.9
     },
     {
      "date": "2027-01-01",
      "high_c": 15,
-     "low_c": 10,
+     "low_c": 11,
      "condition": "Heavy rain",
      "symbol": "heavyrain",
-     "precip_mm": 90.0
+     "precip_mm": 77.8
     },
     {
      "date": "2027-01-02",
-     "high_c": 14,
+     "high_c": 15,
      "low_c": 8,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
-     "precip_mm": 0.0
+     "condition": "Clear",
+     "symbol": "clearsky_day",
+     "precip_mm": 0.3
     },
     {
      "date": "2027-01-03",
-     "high_c": 13,
-     "low_c": 6,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.0
+     "high_c": 14,
+     "low_c": 7,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
+     "precip_mm": 0.3
     },
     {
      "date": "2027-01-04",
-     "high_c": 15,
-     "low_c": 10,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.1
+     "high_c": 14,
+     "low_c": 12,
+     "condition": "Rain",
+     "symbol": "rain",
+     "precip_mm": 10.9
     },
     {
      "date": "2027-01-05",
      "high_c": 18,
-     "low_c": 12,
+     "low_c": 13,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-06",
+     "high_c": 18,
+     "low_c": 12,
+     "condition": "Fair",
+     "symbol": "fair_day",
+     "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-30",
-   "local_time_at_build": "Wed 15:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2026-12-31",
+   "local_time_at_build": "Thu 15:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "04:00",
    "outlook": [
     {
-     "temp_c": 14,
-     "temp_raw": 14.0,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "at_local": "10:00",
-     "hours_covered": 1,
-     "data_fetched_utc": "2026-12-22T04:21:16Z",
-     "data_cache": "fresh",
-     "part": "Morning",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": true
-    },
-    {
      "temp_c": 15,
      "temp_raw": 14.6,
-     "condition": "Rain",
-     "symbol": "rain",
+     "condition": "Light showers",
+     "symbol": "lightrainshowers_day",
      "at_local": "15:00",
      "hours_covered": 4,
-     "data_fetched_utc": "2026-12-30T23:22:56Z",
+     "data_fetched_utc": "2026-12-31T23:23:53Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": false
+     "date": "2026-12-31",
+     "tomorrow": false
     },
     {
      "temp_c": 13,
-     "temp_raw": 13.1,
+     "temp_raw": 12.6,
      "condition": "Heavy rain",
      "symbol": "heavyrain",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:56Z",
+     "data_fetched_utc": "2026-12-31T23:23:53Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": false
+     "date": "2026-12-31",
+     "tomorrow": false
+    },
+    {
+     "temp_c": 13,
+     "temp_raw": 13.2,
+     "condition": "Heavy rain",
+     "symbol": "heavyrain",
+     "at_local": "03:00",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:23:53Z",
+     "data_cache": "daily",
+     "part": "Night",
+     "date": "2027-01-01",
+     "tomorrow": true
     }
    ],
-   "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:22:56Z"
+   "outlook_mode": "fallback-next-available",
+   "fetched_utc": "2026-12-31T23:23:53Z"
   },
   {
    "id": "chicago",
@@ -809,30 +806,22 @@
    "lon": -87.6298,
    "tz": "America/Chicago",
    "ww": true,
-   "temp_c": 1,
-   "condition": "Clear",
-   "symbol": "clearsky_night",
+   "temp_c": 3,
+   "condition": "Partly cloudy",
+   "symbol": "partlycloudy_night",
    "today": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "high_c": 3,
-    "low_c": -5,
-    "condition": "Clear",
-    "symbol": "clearsky_night",
+    "low_c": -8,
+    "condition": "Partly cloudy",
+    "symbol": "partlycloudy_night",
     "precip_mm": 0.0
    },
    "days": [
     {
-     "date": "2026-12-30",
-     "high_c": 3,
-     "low_c": -5,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.0
-    },
-    {
      "date": "2026-12-31",
-     "high_c": 6,
-     "low_c": -1,
+     "high_c": 3,
+     "low_c": -8,
      "condition": "Partly cloudy",
      "symbol": "partlycloudy_night",
      "precip_mm": 0.0
@@ -848,86 +837,94 @@
     {
      "date": "2027-01-02",
      "high_c": 3,
-     "low_c": 2,
+     "low_c": 1,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-03",
-     "high_c": 3,
+     "high_c": 5,
      "low_c": 0,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-04",
-     "high_c": 8,
-     "low_c": 3,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 2.9
+     "high_c": 9,
+     "low_c": 5,
+     "condition": "Light rain",
+     "symbol": "lightrain",
+     "precip_mm": 6.4
     },
     {
      "date": "2027-01-05",
-     "high_c": 9,
-     "low_c": 7,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 1.0
+     "high_c": 6,
+     "low_c": 1,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
+     "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-06",
+     "high_c": 8,
+     "low_c": 4,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
+     "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-30",
-   "local_time_at_build": "Wed 17:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2026-12-31",
+   "local_time_at_build": "Thu 17:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "00:00",
    "outlook": [
     {
-     "temp_c": -5,
-     "temp_raw": -5.1,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
+     "temp_c": -8,
+     "temp_raw": -8.1,
+     "condition": null,
+     "symbol": null,
      "at_local": "06:00",
      "hours_covered": 1,
      "data_fetched_utc": "2026-12-22T04:21:36Z",
      "data_cache": "fresh",
      "part": "Morning",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": true
     },
     {
      "temp_c": 3,
-     "temp_raw": 2.8,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "at_local": "16:00",
-     "hours_covered": 3,
-     "data_fetched_utc": "2026-12-30T23:22:57Z",
+     "temp_raw": 3.0,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
+     "at_local": "17:00",
+     "hours_covered": 1,
+     "data_fetched_utc": "2026-12-31T23:23:54Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": -1,
-     "temp_raw": -1.0,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
+     "temp_c": 2,
+     "temp_raw": 1.8,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:57Z",
+     "data_fetched_utc": "2026-12-31T23:23:54Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:22:57Z"
+   "fetched_utc": "2026-12-31T23:23:54Z"
   },
   {
    "id": "newyork",
@@ -937,30 +934,22 @@
    "lon": -74.006,
    "tz": "America/New_York",
    "ww": true,
-   "temp_c": 2,
+   "temp_c": 3,
    "condition": "Clear",
    "symbol": "clearsky_night",
    "today": {
-    "date": "2026-12-30",
-    "high_c": 3,
-    "low_c": -1,
+    "date": "2026-12-31",
+    "high_c": 4,
+    "low_c": -3,
     "condition": "Clear",
     "symbol": "clearsky_night",
     "precip_mm": 0.0
    },
    "days": [
     {
-     "date": "2026-12-30",
-     "high_c": 3,
-     "low_c": -1,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.0
-    },
-    {
      "date": "2026-12-31",
-     "high_c": 5,
-     "low_c": -2,
+     "high_c": 4,
+     "low_c": -3,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
@@ -975,87 +964,95 @@
     },
     {
      "date": "2027-01-02",
-     "high_c": 3,
-     "low_c": 1,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.8
+     "high_c": 5,
+     "low_c": -2,
+     "condition": "Light sleet",
+     "symbol": "lightsleet",
+     "precip_mm": 1.9
     },
     {
      "date": "2027-01-03",
-     "high_c": 2,
+     "high_c": 3,
      "low_c": -4,
      "condition": "Clear",
-     "symbol": "clearsky_day",
+     "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-04",
      "high_c": 2,
-     "low_c": -3,
+     "low_c": -4,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-05",
-     "high_c": 1,
-     "low_c": -4,
+     "high_c": 3,
+     "low_c": -3,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-06",
+     "high_c": 6,
+     "low_c": 0,
      "condition": "Partly cloudy",
      "symbol": "partlycloudy_night",
      "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-30",
-   "local_time_at_build": "Wed 18:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2026-12-31",
+   "local_time_at_build": "Thu 18:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "01:00",
    "outlook": [
     {
-     "temp_c": -1,
-     "temp_raw": -1.4,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
+     "temp_c": -3,
+     "temp_raw": -2.5,
+     "condition": null,
+     "symbol": null,
      "at_local": "07:00",
      "hours_covered": 1,
      "data_fetched_utc": "2026-12-22T04:39:06Z",
      "data_cache": "fresh",
      "part": "Morning",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": true
     },
     {
-     "temp_c": 3,
-     "temp_raw": 2.9,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "at_local": "13:00",
+     "temp_c": 4,
+     "temp_raw": 4.0,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "at_local": "17:00",
      "hours_covered": 1,
-     "data_fetched_utc": "2026-12-22T04:39:06Z",
-     "data_cache": "fresh",
+     "data_fetched_utc": "2026-12-31T23:23:55Z",
+     "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": true
     },
     {
-     "temp_c": 0,
-     "temp_raw": 0.0,
+     "temp_c": 1,
+     "temp_raw": 0.9,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:58Z",
+     "data_fetched_utc": "2026-12-31T23:23:55Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:22:58Z"
+   "fetched_utc": "2026-12-31T23:23:55Z"
   },
   {
    "id": "mexicocity",
@@ -1065,26 +1062,18 @@
    "lon": -99.1332,
    "tz": "America/Mexico_City",
    "ww": true,
-   "temp_c": 22,
+   "temp_c": 23,
    "condition": "Clear",
    "symbol": "clearsky_day",
    "today": {
-    "date": "2026-12-30",
-    "high_c": 22,
+    "date": "2026-12-31",
+    "high_c": 23,
     "low_c": 9,
     "condition": "Clear",
     "symbol": "clearsky_night",
     "precip_mm": 0.0
    },
    "days": [
-    {
-     "date": "2026-12-30",
-     "high_c": 22,
-     "low_c": 9,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.0
-    },
     {
      "date": "2026-12-31",
      "high_c": 23,
@@ -1103,7 +1092,7 @@
     },
     {
      "date": "2027-01-02",
-     "high_c": 21,
+     "high_c": 26,
      "low_c": 8,
      "condition": "Clear",
      "symbol": "clearsky_night",
@@ -1119,71 +1108,79 @@
     },
     {
      "date": "2027-01-04",
-     "high_c": 20,
-     "low_c": 9,
+     "high_c": 21,
+     "low_c": 10,
      "condition": "Clear",
-     "symbol": "clearsky_day",
+     "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-05",
      "high_c": 21,
      "low_c": 8,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
+     "condition": "Fair",
+     "symbol": "fair_night",
+     "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-06",
+     "high_c": 20,
+     "low_c": 11,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
      "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-30",
-   "local_time_at_build": "Wed 17:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2026-12-31",
+   "local_time_at_build": "Thu 17:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "00:00",
    "outlook": [
     {
      "temp_c": 9,
-     "temp_raw": 8.7,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
+     "temp_raw": 9.0,
+     "condition": null,
+     "symbol": null,
      "at_local": "06:00",
      "hours_covered": 1,
      "data_fetched_utc": "2026-12-22T04:39:07Z",
      "data_cache": "fresh",
      "part": "Morning",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": true
     },
     {
-     "temp_c": 22,
-     "temp_raw": 22.4,
+     "temp_c": 23,
+     "temp_raw": 23.1,
      "condition": "Clear",
      "symbol": "clearsky_day",
-     "at_local": "17:00",
+     "at_local": "16:00",
      "hours_covered": 2,
-     "data_fetched_utc": "2026-12-30T23:22:58Z",
+     "data_fetched_utc": "2026-12-31T23:23:55Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": false
     },
     {
      "temp_c": 17,
-     "temp_raw": 16.7,
+     "temp_raw": 17.3,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:22:58Z",
+     "data_fetched_utc": "2026-12-31T23:23:55Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:22:58Z"
+   "fetched_utc": "2026-12-31T23:23:55Z"
   },
   {
    "id": "saopaulo",
@@ -1193,125 +1190,122 @@
    "lon": -46.6333,
    "tz": "America/Sao_Paulo",
    "ww": true,
-   "temp_c": 32,
-   "condition": "Clear",
-   "symbol": "clearsky_night",
+   "temp_c": 26,
+   "condition": "Fair",
+   "symbol": "fair_night",
    "today": {
-    "date": "2026-12-30",
-    "high_c": 33,
-    "low_c": 23,
-    "condition": "Clear",
-    "symbol": "clearsky_night",
-    "precip_mm": 15.5
+    "date": "2026-12-31",
+    "high_c": 29,
+    "low_c": 24,
+    "condition": "Cloudy",
+    "symbol": "cloudy",
+    "precip_mm": 0.7
    },
    "days": [
     {
-     "date": "2026-12-30",
-     "high_c": 33,
-     "low_c": 23,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 15.5
-    },
-    {
      "date": "2026-12-31",
-     "high_c": 38,
+     "high_c": 29,
      "low_c": 24,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
-     "precip_mm": 0.9
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 0.7
     },
     {
      "date": "2027-01-01",
-     "high_c": 32,
+     "high_c": 31,
      "low_c": 23,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 5.0
+     "precip_mm": 6.3
     },
     {
      "date": "2027-01-02",
-     "high_c": 29,
-     "low_c": 22,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 3.4
-    },
-    {
-     "date": "2027-01-03",
-     "high_c": 27,
-     "low_c": 20,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 4.9
-    },
-    {
-     "date": "2027-01-04",
-     "high_c": 28,
+     "high_c": 30,
      "low_c": 21,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 7.1
+     "precip_mm": 2.7
+    },
+    {
+     "date": "2027-01-03",
+     "high_c": 26,
+     "low_c": 20,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 4.2
+    },
+    {
+     "date": "2027-01-04",
+     "high_c": 26,
+     "low_c": 21,
+     "condition": "Light rain",
+     "symbol": "lightrain",
+     "precip_mm": 4.3
     },
     {
      "date": "2027-01-05",
      "high_c": 25,
-     "low_c": 22,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 10.7
+     "low_c": 21,
+     "condition": "Rain",
+     "symbol": "rain",
+     "precip_mm": 22.0
+    },
+    {
+     "date": "2027-01-06",
+     "high_c": 25,
+     "low_c": 21,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
+     "precip_mm": 5.8
     }
    ],
-   "local_date": "2026-12-30",
-   "local_time_at_build": "Wed 20:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2026-12-31",
+   "local_time_at_build": "Thu 20:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "03:00",
    "outlook": [
     {
-     "temp_c": 29,
-     "temp_raw": 28.9,
-     "condition": "Heavy showers",
-     "symbol": "heavyrainshowers_day",
-     "at_local": "09:00",
-     "hours_covered": 1,
-     "data_fetched_utc": "2026-12-22T04:39:07Z",
-     "data_cache": "fresh",
-     "part": "Morning",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": true
+     "temp_c": 25,
+     "temp_raw": 25.3,
+     "condition": "Light showers",
+     "symbol": "lightrainshowers_night",
+     "at_local": "21:00",
+     "hours_covered": 5,
+     "data_fetched_utc": "2026-12-31T23:23:56Z",
+     "data_cache": "daily",
+     "part": "Evening",
+     "date": "2026-12-31",
+     "tomorrow": false
+    },
+    {
+     "temp_c": 23,
+     "temp_raw": 23.2,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "at_local": "03:00",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:23:56Z",
+     "data_cache": "daily",
+     "part": "Night",
+     "date": "2027-01-01",
+     "tomorrow": true
     },
     {
      "temp_c": 27,
-     "temp_raw": 26.7,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "at_local": "15:00",
-     "hours_covered": 1,
-     "data_fetched_utc": "2026-12-22T04:39:07Z",
-     "data_cache": "fresh",
-     "part": "Afternoon",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": true
-    },
-    {
-     "temp_c": 31,
-     "temp_raw": 31.1,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "at_local": "21:00",
-     "hours_covered": 5,
-     "data_fetched_utc": "2026-12-30T23:22:59Z",
+     "temp_raw": 27.1,
+     "condition": "Light showers",
+     "symbol": "lightrainshowers_day",
+     "at_local": "09:00",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:23:56Z",
      "data_cache": "daily",
-     "part": "Evening",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": false
+     "part": "Morning",
+     "date": "2027-01-01",
+     "tomorrow": true
     }
    ],
-   "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:22:59Z"
+   "outlook_mode": "fallback-next-available",
+   "fetched_utc": "2026-12-31T23:23:56Z"
   },
   {
    "id": "london",
@@ -1321,125 +1315,125 @@
    "lon": -0.1276,
    "tz": "Europe/London",
    "ww": true,
-   "temp_c": 5,
-   "condition": "Cloudy",
-   "symbol": "cloudy",
+   "temp_c": 3,
+   "condition": "Clear",
+   "symbol": "clearsky_night",
    "today": {
-    "date": "2026-12-30",
-    "high_c": 8,
-    "low_c": 5,
-    "condition": "Rain",
-    "symbol": "rain",
-    "precip_mm": 7.7
+    "date": "2026-12-31",
+    "high_c": 3,
+    "low_c": 1,
+    "condition": "Cloudy",
+    "symbol": "cloudy",
+    "precip_mm": 0.0
    },
    "days": [
     {
-     "date": "2026-12-30",
-     "high_c": 8,
-     "low_c": 5,
-     "condition": "Rain",
-     "symbol": "rain",
-     "precip_mm": 7.7
-    },
-    {
      "date": "2026-12-31",
-     "high_c": 6,
-     "low_c": 3,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
-     "precip_mm": 0.9
+     "high_c": 3,
+     "low_c": 1,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 0.0
     },
     {
      "date": "2027-01-01",
      "high_c": 3,
      "low_c": 0,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
-     "precip_mm": 12.7
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 18.4
     },
     {
      "date": "2027-01-02",
      "high_c": 3,
-     "low_c": -1,
+     "low_c": -2,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-03",
-     "high_c": 3,
-     "low_c": 1,
+     "high_c": 2,
+     "low_c": -2,
      "condition": "Clear",
-     "symbol": "clearsky_day",
-     "precip_mm": 0.0
+     "symbol": "clearsky_night",
+     "precip_mm": 2.0
     },
     {
      "date": "2027-01-04",
-     "high_c": 7,
-     "low_c": -2,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.5
+     "high_c": 1,
+     "low_c": -1,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
+     "precip_mm": 0.3
     },
     {
      "date": "2027-01-05",
      "high_c": 9,
-     "low_c": 6,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
+     "low_c": 5,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 1.3
+    },
+    {
+     "date": "2027-01-06",
+     "high_c": 8,
+     "low_c": 7,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
      "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-30",
-   "local_time_at_build": "Wed 23:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2026-12-31",
+   "local_time_at_build": "Thu 23:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "00:00",
    "outlook": [
     {
-     "temp_c": 8,
-     "temp_raw": 8.1,
-     "condition": "Rain",
-     "symbol": "rain",
+     "temp_c": 1,
+     "temp_raw": 0.5,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
      "at_local": "06:00",
      "hours_covered": 1,
      "data_fetched_utc": "2026-12-22T04:11:04Z",
      "data_cache": "fresh",
      "part": "Morning",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": true
     },
     {
-     "temp_c": 8,
-     "temp_raw": 7.5,
-     "condition": "Light rain",
-     "symbol": "lightrain",
+     "temp_c": 2,
+     "temp_raw": 1.7,
+     "condition": null,
+     "symbol": null,
      "at_local": "12:00",
      "hours_covered": 1,
      "data_fetched_utc": "2026-12-22T04:11:04Z",
      "data_cache": "fresh",
      "part": "Afternoon",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": true
     },
     {
-     "temp_c": 5,
-     "temp_raw": 5.3,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "at_local": "22:00",
-     "hours_covered": 3,
-     "data_fetched_utc": "2026-12-30T23:23:00Z",
+     "temp_c": 3,
+     "temp_raw": 3.1,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "at_local": "23:00",
+     "hours_covered": 1,
+     "data_fetched_utc": "2026-12-31T23:23:57Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:00Z"
+   "fetched_utc": "2026-12-31T23:23:57Z"
   },
   {
    "id": "paris",
@@ -1449,125 +1443,125 @@
    "lon": 2.3522,
    "tz": "Europe/Paris",
    "ww": true,
-   "temp_c": 7,
-   "condition": "Clear",
-   "symbol": "clearsky_night",
+   "temp_c": 4,
+   "condition": "Partly cloudy",
+   "symbol": "partlycloudy_night",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 7,
+    "date": "2027-01-01",
+    "high_c": 9,
     "low_c": 4,
-    "condition": "Partly cloudy",
-    "symbol": "partlycloudy_night",
-    "precip_mm": 0.5
+    "condition": "Cloudy",
+    "symbol": "cloudy",
+    "precip_mm": 7.9
    },
    "days": [
-    {
-     "date": "2026-12-31",
-     "high_c": 7,
-     "low_c": 4,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
-     "precip_mm": 0.5
-    },
     {
      "date": "2027-01-01",
      "high_c": 9,
      "low_c": 4,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 6.1
+     "precip_mm": 7.9
     },
     {
      "date": "2027-01-02",
-     "high_c": 5,
+     "high_c": 7,
      "low_c": 1,
      "condition": "Clear",
      "symbol": "clearsky_night",
-     "precip_mm": 0.0
+     "precip_mm": 0.3
     },
     {
      "date": "2027-01-03",
      "high_c": 5,
-     "low_c": 0,
-     "condition": "Fair",
-     "symbol": "fair_night",
-     "precip_mm": 0.1
+     "low_c": -1,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "precip_mm": 3.2
     },
     {
      "date": "2027-01-04",
-     "high_c": 5,
+     "high_c": 4,
      "low_c": 1,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 0.8
+     "precip_mm": 0.2
     },
     {
      "date": "2027-01-05",
-     "high_c": 10,
-     "low_c": 4,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "precip_mm": 4.0
+     "high_c": 8,
+     "low_c": 2,
+     "condition": "Light sleet showers",
+     "symbol": "lightsleetshowers_night",
+     "precip_mm": 7.5
     },
     {
      "date": "2027-01-06",
      "high_c": 9,
      "low_c": 6,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "precip_mm": 15.1
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 3.4
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 13,
+     "low_c": 11,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 4.3
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 00:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 00:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "00:00",
    "outlook": [
     {
      "temp_c": 5,
      "temp_raw": 4.8,
-     "condition": "Fair",
-     "symbol": "fair_day",
+     "condition": "Heavy rain",
+     "symbol": "heavyrain",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:01Z",
+     "data_fetched_utc": "2026-12-31T23:23:57Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 7,
-     "temp_raw": 7.1,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
+     "temp_c": 9,
+     "temp_raw": 8.6,
+     "condition": "Light showers",
+     "symbol": "lightrainshowers_day",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:01Z",
+     "data_fetched_utc": "2026-12-31T23:23:57Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
      "temp_c": 5,
-     "temp_raw": 4.9,
-     "condition": "Fair",
-     "symbol": "fair_night",
+     "temp_raw": 4.7,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:01Z",
+     "data_fetched_utc": "2026-12-31T23:23:57Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:01Z"
+   "fetched_utc": "2026-12-31T23:23:57Z"
   },
   {
    "id": "berlin",
@@ -1577,60 +1571,44 @@
    "lon": 13.405,
    "tz": "Europe/Berlin",
    "ww": true,
-   "temp_c": 7,
-   "condition": "Light rain",
-   "symbol": "lightrain",
+   "temp_c": 3,
+   "condition": "Fair",
+   "symbol": "fair_night",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 8,
-    "low_c": 3,
-    "condition": "Light rain",
-    "symbol": "lightrain",
-    "precip_mm": 5.2
+    "date": "2027-01-01",
+    "high_c": 5,
+    "low_c": 1,
+    "condition": "Cloudy",
+    "symbol": "cloudy",
+    "precip_mm": 4.8
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 8,
-     "low_c": 3,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "precip_mm": 5.2
-    },
-    {
      "date": "2027-01-01",
-     "high_c": 6,
+     "high_c": 5,
      "low_c": 1,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
-     "precip_mm": 4.2
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 4.8
     },
     {
      "date": "2027-01-02",
-     "high_c": 2,
+     "high_c": 3,
      "low_c": 1,
-     "condition": "Light sleet",
-     "symbol": "lightsleet",
-     "precip_mm": 3.6
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 3.8
     },
     {
      "date": "2027-01-03",
-     "high_c": 4,
-     "low_c": 2,
+     "high_c": 3,
+     "low_c": 1,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 0.3
+     "precip_mm": 0.1
     },
     {
      "date": "2027-01-04",
-     "high_c": 2,
-     "low_c": 0,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.6
-    },
-    {
-     "date": "2027-01-05",
      "high_c": 1,
      "low_c": -1,
      "condition": "Cloudy",
@@ -1638,64 +1616,80 @@
      "precip_mm": 0.2
     },
     {
+     "date": "2027-01-05",
+     "high_c": 0,
+     "low_c": -1,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 0.0
+    },
+    {
      "date": "2027-01-06",
      "high_c": 1,
-     "low_c": -3,
-     "condition": "Fair",
-     "symbol": "fair_night",
-     "precip_mm": 0.0
+     "low_c": -2,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
+     "precip_mm": 0.2
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 3,
+     "low_c": -2,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 1.8
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 00:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 00:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "00:00",
    "outlook": [
     {
-     "temp_c": 6,
-     "temp_raw": 6.0,
-     "condition": "Light rain",
-     "symbol": "lightrain",
+     "temp_c": 4,
+     "temp_raw": 3.5,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:01Z",
+     "data_fetched_utc": "2026-12-31T23:23:58Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 7,
-     "temp_raw": 6.8,
-     "condition": "Heavy rain",
-     "symbol": "heavyrain",
+     "temp_c": 5,
+     "temp_raw": 5.0,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:01Z",
+     "data_fetched_utc": "2026-12-31T23:23:58Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 3,
-     "temp_raw": 3.3,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
+     "temp_c": 2,
+     "temp_raw": 2.2,
+     "condition": "Heavy sleet",
+     "symbol": "heavysleet",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:01Z",
+     "data_fetched_utc": "2026-12-31T23:23:58Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:01Z"
+   "fetched_utc": "2026-12-31T23:23:58Z"
   },
   {
    "id": "rome",
@@ -1706,124 +1700,124 @@
    "tz": "Europe/Rome",
    "ww": true,
    "temp_c": 11,
-   "condition": "Light rain",
-   "symbol": "lightrain",
+   "condition": "Fair",
+   "symbol": "fair_night",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 16,
-    "low_c": 10,
-    "condition": "Light rain",
-    "symbol": "lightrain",
-    "precip_mm": 4.7
+    "date": "2027-01-01",
+    "high_c": 14,
+    "low_c": 6,
+    "condition": "Fog",
+    "symbol": "fog",
+    "precip_mm": 0.6
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 16,
-     "low_c": 10,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "precip_mm": 4.7
-    },
-    {
      "date": "2027-01-01",
      "high_c": 14,
-     "low_c": 7,
-     "condition": "Fair",
-     "symbol": "fair_night",
-     "precip_mm": 1.3
+     "low_c": 6,
+     "condition": "Fog",
+     "symbol": "fog",
+     "precip_mm": 0.6
     },
     {
      "date": "2027-01-02",
-     "high_c": 15,
-     "low_c": 11,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "precip_mm": 23.2
+     "high_c": 14,
+     "low_c": 12,
+     "condition": "Heavy rain",
+     "symbol": "heavyrain",
+     "precip_mm": 36.7
     },
     {
      "date": "2027-01-03",
-     "high_c": 13,
-     "low_c": 7,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.1
+     "high_c": 12,
+     "low_c": 5,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
+     "precip_mm": 2.3
     },
     {
      "date": "2027-01-04",
-     "high_c": 8,
+     "high_c": 7,
      "low_c": 3,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
-     "precip_mm": 0.0
+     "condition": "Fair",
+     "symbol": "fair_day",
+     "precip_mm": 0.4
     },
     {
      "date": "2027-01-05",
-     "high_c": 9,
-     "low_c": 4,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
+     "high_c": 8,
+     "low_c": 3,
+     "condition": "Fair",
+     "symbol": "fair_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-06",
-     "high_c": 11,
-     "low_c": 3,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
+     "high_c": 9,
+     "low_c": 0,
+     "condition": "Fair",
+     "symbol": "fair_night",
      "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 14,
+     "low_c": 6,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 1.9
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 00:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 00:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "00:00",
    "outlook": [
     {
-     "temp_c": 12,
-     "temp_raw": 12.3,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "temp_c": 7,
+     "temp_raw": 7.1,
+     "condition": "Fog",
+     "symbol": "fog",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:02Z",
+     "data_fetched_utc": "2026-12-31T23:23:59Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 15,
-     "temp_raw": 15.4,
-     "condition": "Light showers",
-     "symbol": "lightrainshowers_day",
+     "temp_c": 13,
+     "temp_raw": 13.4,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:02Z",
+     "data_fetched_utc": "2026-12-31T23:23:59Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 12,
-     "temp_raw": 12.1,
-     "condition": "Fair",
-     "symbol": "fair_night",
+     "temp_c": 10,
+     "temp_raw": 9.9,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:02Z",
+     "data_fetched_utc": "2026-12-31T23:23:59Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:02Z"
+   "fetched_utc": "2026-12-31T23:23:59Z"
   },
   {
    "id": "istanbul",
@@ -1833,26 +1827,18 @@
    "lon": 28.9784,
    "tz": "Europe/Istanbul",
    "ww": true,
-   "temp_c": 7,
-   "condition": "Clear",
-   "symbol": "clearsky_night",
+   "temp_c": 8,
+   "condition": "Partly cloudy",
+   "symbol": "partlycloudy_night",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 12,
-    "low_c": 5,
-    "condition": "Clear",
-    "symbol": "clearsky_night",
+    "date": "2027-01-01",
+    "high_c": 14,
+    "low_c": 8,
+    "condition": "Partly cloudy",
+    "symbol": "partlycloudy_night",
     "precip_mm": 0.0
    },
    "days": [
-    {
-     "date": "2026-12-31",
-     "high_c": 12,
-     "low_c": 5,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.0
-    },
     {
      "date": "2027-01-01",
      "high_c": 14,
@@ -1873,85 +1859,93 @@
      "date": "2027-01-03",
      "high_c": 15,
      "low_c": 11,
-     "condition": "Fair",
-     "symbol": "fair_day",
+     "condition": "Clear",
+     "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-04",
-     "high_c": 14,
-     "low_c": 10,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
-     "precip_mm": 0.0
+     "high_c": 15,
+     "low_c": 11,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 2.8
     },
     {
      "date": "2027-01-05",
-     "high_c": 15,
-     "low_c": 10,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.0
+     "high_c": 10,
+     "low_c": 9,
+     "condition": "Heavy rain",
+     "symbol": "heavyrain",
+     "precip_mm": 19.6
     },
     {
      "date": "2027-01-06",
-     "high_c": 10,
+     "high_c": 8,
      "low_c": 7,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 4.1
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
+     "precip_mm": 7.2
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 6,
+     "low_c": 5,
+     "condition": "Rain",
+     "symbol": "rain",
+     "precip_mm": 9.1
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 02:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 02:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "02:00",
    "outlook": [
     {
-     "temp_c": 5,
-     "temp_raw": 5.3,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
+     "temp_c": 8,
+     "temp_raw": 8.0,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:03Z",
+     "data_fetched_utc": "2026-12-31T23:24:00Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 12,
-     "temp_raw": 11.8,
+     "temp_c": 14,
+     "temp_raw": 13.7,
      "condition": "Partly cloudy",
      "symbol": "partlycloudy_day",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:03Z",
+     "data_fetched_utc": "2026-12-31T23:24:00Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 9,
-     "temp_raw": 8.5,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
+     "temp_c": 13,
+     "temp_raw": 12.5,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:03Z",
+     "data_fetched_utc": "2026-12-31T23:24:00Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:03Z"
+   "fetched_utc": "2026-12-31T23:24:00Z"
   },
   {
    "id": "moscow",
@@ -1965,61 +1959,53 @@
    "condition": "Cloudy",
    "symbol": "cloudy",
    "today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "high_c": 1,
-    "low_c": 0,
+    "low_c": -1,
     "condition": "Cloudy",
     "symbol": "cloudy",
-    "precip_mm": 0.0
+    "precip_mm": 0.1
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 1,
-     "low_c": 0,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.0
-    },
-    {
      "date": "2027-01-01",
      "high_c": 1,
-     "low_c": 0,
+     "low_c": -1,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 0.4
+     "precip_mm": 0.1
     },
     {
      "date": "2027-01-02",
-     "high_c": 0,
+     "high_c": -1,
      "low_c": -2,
-     "condition": "Light snow",
-     "symbol": "lightsnow",
-     "precip_mm": 6.2
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 4.8
     },
     {
      "date": "2027-01-03",
      "high_c": 2,
-     "low_c": 0,
+     "low_c": -2,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 1.8
+     "precip_mm": 1.7
     },
     {
      "date": "2027-01-04",
-     "high_c": 4,
+     "high_c": 5,
      "low_c": 2,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 0.4
+     "precip_mm": 0.6
     },
     {
      "date": "2027-01-05",
      "high_c": 1,
-     "low_c": 0,
+     "low_c": -1,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 0.1
+     "precip_mm": 0.3
     },
     {
      "date": "2027-01-06",
@@ -2027,59 +2013,67 @@
      "low_c": -4,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 0.2
+     "precip_mm": 0.5
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": -4,
+     "low_c": -5,
+     "condition": "Light snow",
+     "symbol": "lightsnow",
+     "precip_mm": 5.7
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 02:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "01:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 02:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "02:00",
    "outlook": [
     {
      "temp_c": 1,
-     "temp_raw": 0.8,
+     "temp_raw": 0.5,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:03Z",
+     "data_fetched_utc": "2026-12-31T23:24:00Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 1,
-     "temp_raw": 1.1,
+     "temp_c": 0,
+     "temp_raw": 0.4,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:03Z",
+     "data_fetched_utc": "2026-12-31T23:24:00Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 1,
-     "temp_raw": 1.0,
+     "temp_c": -1,
+     "temp_raw": -0.6,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:03Z",
+     "data_fetched_utc": "2026-12-31T23:24:00Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:03Z"
+   "fetched_utc": "2026-12-31T23:24:00Z"
   },
   {
    "id": "cairo",
@@ -2089,11 +2083,11 @@
    "lon": 31.2357,
    "tz": "Africa/Cairo",
    "ww": true,
-   "temp_c": 12,
+   "temp_c": 11,
    "condition": "Clear",
    "symbol": "clearsky_night",
    "today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "high_c": 19,
     "low_c": 9,
     "condition": "Clear",
@@ -2102,19 +2096,11 @@
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 19,
-     "low_c": 9,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.0
-    },
-    {
      "date": "2027-01-01",
      "high_c": 19,
      "low_c": 9,
      "condition": "Clear",
-     "symbol": "clearsky_day",
+     "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
@@ -2128,7 +2114,7 @@
     {
      "date": "2027-01-03",
      "high_c": 21,
-     "low_c": 10,
+     "low_c": 9,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
@@ -2136,14 +2122,14 @@
     {
      "date": "2027-01-04",
      "high_c": 20,
-     "low_c": 9,
+     "low_c": 10,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-05",
-     "high_c": 21,
+     "high_c": 20,
      "low_c": 9,
      "condition": "Clear",
      "symbol": "clearsky_night",
@@ -2151,63 +2137,71 @@
     },
     {
      "date": "2027-01-06",
-     "high_c": 17,
-     "low_c": 11,
+     "high_c": 18,
+     "low_c": 12,
      "condition": "Clear",
      "symbol": "clearsky_day",
-     "precip_mm": 0.6
+     "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 17,
+     "low_c": 8,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 01:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "01:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 01:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "00:00",
    "outlook": [
     {
      "temp_c": 13,
-     "temp_raw": 13.2,
+     "temp_raw": 12.7,
      "condition": "Clear",
      "symbol": "clearsky_day",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:04Z",
+     "data_fetched_utc": "2026-12-31T23:24:01Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
      "temp_c": 19,
-     "temp_raw": 19.0,
-     "condition": "Fair",
-     "symbol": "fair_day",
+     "temp_raw": 19.4,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:04Z",
+     "data_fetched_utc": "2026-12-31T23:24:01Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
      "temp_c": 15,
-     "temp_raw": 15.4,
-     "condition": "Fair",
-     "symbol": "fair_night",
+     "temp_raw": 14.7,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:04Z",
+     "data_fetched_utc": "2026-12-31T23:24:01Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:04Z"
+   "fetched_utc": "2026-12-31T23:24:01Z"
   },
   {
    "id": "johannesburg",
@@ -2217,125 +2211,125 @@
    "lon": 28.0473,
    "tz": "Africa/Johannesburg",
    "ww": true,
-   "temp_c": 21,
-   "condition": "Partly cloudy",
-   "symbol": "partlycloudy_night",
+   "temp_c": 20,
+   "condition": "Clear",
+   "symbol": "clearsky_night",
    "today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "high_c": 30,
-    "low_c": 20,
-    "condition": "Partly cloudy",
-    "symbol": "partlycloudy_night",
-    "precip_mm": 0.6
+    "low_c": 19,
+    "condition": "Clear",
+    "symbol": "clearsky_night",
+    "precip_mm": 6.2
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 30,
-     "low_c": 20,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
-     "precip_mm": 0.6
-    },
-    {
      "date": "2027-01-01",
-     "high_c": 28,
-     "low_c": 18,
-     "condition": "Light showers",
-     "symbol": "lightrainshowers_day",
-     "precip_mm": 13.8
+     "high_c": 30,
+     "low_c": 19,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "precip_mm": 6.2
     },
     {
      "date": "2027-01-02",
-     "high_c": 23,
+     "high_c": 22,
      "low_c": 18,
-     "condition": "Rain",
-     "symbol": "rain",
-     "precip_mm": 11.4
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 11.8
     },
     {
      "date": "2027-01-03",
-     "high_c": 23,
-     "low_c": 17,
+     "high_c": 24,
+     "low_c": 16,
      "condition": "Light rain",
      "symbol": "lightrain",
-     "precip_mm": 2.9
+     "precip_mm": 2.7
     },
     {
      "date": "2027-01-04",
-     "high_c": 19,
+     "high_c": 23,
      "low_c": 17,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "precip_mm": 16.3
+     "condition": "Rain",
+     "symbol": "rain",
+     "precip_mm": 11.2
     },
     {
      "date": "2027-01-05",
      "high_c": 26,
-     "low_c": 15,
+     "low_c": 17,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 0.4
+     "precip_mm": 1.7
     },
     {
      "date": "2027-01-06",
      "high_c": 25,
-     "low_c": 18,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
-     "precip_mm": 5.2
+     "low_c": 17,
+     "condition": "Light showers",
+     "symbol": "lightrainshowers_day",
+     "precip_mm": 3.5
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 23,
+     "low_c": 17,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 6.7
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 01:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "01:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 01:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "00:00",
    "outlook": [
     {
-     "temp_c": 25,
-     "temp_raw": 25.1,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
+     "temp_c": 26,
+     "temp_raw": 25.9,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:05Z",
+     "data_fetched_utc": "2026-12-31T23:24:02Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 30,
-     "temp_raw": 29.9,
-     "condition": "Fair",
-     "symbol": "fair_day",
+     "temp_c": 27,
+     "temp_raw": 26.5,
+     "condition": "Light rain",
+     "symbol": "lightrain",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:05Z",
+     "data_fetched_utc": "2026-12-31T23:24:02Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 24,
-     "temp_raw": 24.4,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
+     "temp_c": 19,
+     "temp_raw": 19.1,
+     "condition": "Light rain",
+     "symbol": "lightrain",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:05Z",
+     "data_fetched_utc": "2026-12-31T23:24:02Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:05Z"
+   "fetched_utc": "2026-12-31T23:24:02Z"
   },
   {
    "id": "dubai",
@@ -2345,46 +2339,38 @@
    "lon": 55.2708,
    "tz": "Asia/Dubai",
    "ww": true,
-   "temp_c": 18,
-   "condition": "Partly cloudy",
-   "symbol": "partlycloudy_night",
+   "temp_c": 20,
+   "condition": "Cloudy",
+   "symbol": "cloudy",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 25,
-    "low_c": 18,
-    "condition": "Partly cloudy",
-    "symbol": "partlycloudy_day",
-    "precip_mm": 0.2
+    "date": "2027-01-01",
+    "high_c": 23,
+    "low_c": 19,
+    "condition": "Cloudy",
+    "symbol": "cloudy",
+    "precip_mm": 5.7
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 25,
-     "low_c": 18,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
-     "precip_mm": 0.2
-    },
-    {
      "date": "2027-01-01",
-     "high_c": 22,
+     "high_c": 23,
      "low_c": 19,
      "condition": "Cloudy",
      "symbol": "cloudy",
-     "precip_mm": 5.6
+     "precip_mm": 5.7
     },
     {
      "date": "2027-01-02",
      "high_c": 21,
-     "low_c": 19,
+     "low_c": 18,
      "condition": "Fair",
-     "symbol": "fair_day",
+     "symbol": "fair_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-03",
-     "high_c": 22,
-     "low_c": 14,
+     "high_c": 23,
+     "low_c": 12,
      "condition": "Clear",
      "symbol": "clearsky_day",
      "precip_mm": 0.0
@@ -2392,78 +2378,86 @@
     {
      "date": "2027-01-04",
      "high_c": 23,
-     "low_c": 15,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "low_c": 14,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-05",
-     "high_c": 22,
-     "low_c": 17,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.8
+     "high_c": 23,
+     "low_c": 16,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 0.4
     },
     {
      "date": "2027-01-06",
-     "high_c": 23,
-     "low_c": 17,
+     "high_c": 22,
+     "low_c": 16,
      "condition": "Clear",
      "symbol": "clearsky_day",
      "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 22,
+     "low_c": 14,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 03:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 03:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "02:00",
    "outlook": [
     {
-     "temp_c": 20,
-     "temp_raw": 19.7,
+     "temp_c": 21,
+     "temp_raw": 21.4,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:06Z",
+     "data_fetched_utc": "2026-12-31T23:24:03Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 24,
-     "temp_raw": 23.9,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "temp_c": 21,
+     "temp_raw": 20.8,
+     "condition": "Heavy rain",
+     "symbol": "heavyrain",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:06Z",
+     "data_fetched_utc": "2026-12-31T23:24:03Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 22,
-     "temp_raw": 21.9,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "temp_c": 21,
+     "temp_raw": 21.1,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:06Z",
+     "data_fetched_utc": "2026-12-31T23:24:03Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:06Z"
+   "fetched_utc": "2026-12-31T23:24:03Z"
   },
   {
    "id": "delhi",
@@ -2477,121 +2471,121 @@
    "condition": "Clear",
    "symbol": "clearsky_night",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 17,
+    "date": "2027-01-01",
+    "high_c": 19,
     "low_c": 8,
-    "condition": "Clear",
-    "symbol": "clearsky_night",
+    "condition": "Fair",
+    "symbol": "fair_day",
     "precip_mm": 0.0
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 17,
-     "low_c": 8,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.0
-    },
-    {
      "date": "2027-01-01",
-     "high_c": 18,
-     "low_c": 7,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
+     "high_c": 19,
+     "low_c": 8,
+     "condition": "Fair",
+     "symbol": "fair_day",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-02",
      "high_c": 18,
-     "low_c": 8,
+     "low_c": 9,
      "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
+     "symbol": "partlycloudy_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-03",
-     "high_c": 18,
-     "low_c": 11,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.0
+     "high_c": 21,
+     "low_c": 12,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 0.2
     },
     {
      "date": "2027-01-04",
      "high_c": 19,
-     "low_c": 11,
+     "low_c": 12,
      "condition": "Fair",
-     "symbol": "fair_day",
-     "precip_mm": 0.3
+     "symbol": "fair_night",
+     "precip_mm": 0.0
     },
     {
      "date": "2027-01-05",
      "high_c": 19,
-     "low_c": 12,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
+     "low_c": 11,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-06",
      "high_c": 19,
-     "low_c": 12,
+     "low_c": 13,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "precip_mm": 0.5
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 19,
+     "low_c": 14,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
+     "precip_mm": 6.9
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 04:52",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "04:30",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 04:53",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "03:30",
    "outlook": [
     {
      "temp_c": 9,
-     "temp_raw": 8.8,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
+     "temp_raw": 9.2,
+     "condition": "Fair",
+     "symbol": "fair_day",
      "at_local": "08:30",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:06Z",
+     "data_fetched_utc": "2026-12-31T23:24:03Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 17,
-     "temp_raw": 17.0,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "temp_c": 19,
+     "temp_raw": 18.7,
+     "condition": "Fair",
+     "symbol": "fair_day",
      "at_local": "14:30",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:06Z",
+     "data_fetched_utc": "2026-12-31T23:24:03Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
      "temp_c": 13,
-     "temp_raw": 12.6,
+     "temp_raw": 13.3,
      "condition": "Partly cloudy",
      "symbol": "partlycloudy_night",
      "at_local": "20:30",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:06Z",
+     "data_fetched_utc": "2026-12-31T23:24:03Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:06Z"
+   "fetched_utc": "2026-12-31T23:24:03Z"
   },
   {
    "id": "bangkok",
@@ -2601,40 +2595,32 @@
    "lon": 100.5018,
    "tz": "Asia/Bangkok",
    "ww": true,
-   "temp_c": 23,
+   "temp_c": 24,
    "condition": "Clear",
    "symbol": "clearsky_night",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 33,
-    "low_c": 23,
-    "condition": "Partly cloudy",
-    "symbol": "partlycloudy_day",
+    "date": "2027-01-01",
+    "high_c": 35,
+    "low_c": 24,
+    "condition": "Clear",
+    "symbol": "clearsky_day",
     "precip_mm": 0.0
    },
    "days": [
-    {
-     "date": "2026-12-31",
-     "high_c": 33,
-     "low_c": 23,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
-     "precip_mm": 0.0
-    },
     {
      "date": "2027-01-01",
      "high_c": 35,
      "low_c": 24,
      "condition": "Clear",
-     "symbol": "clearsky_night",
+     "symbol": "clearsky_day",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-02",
-     "high_c": 34,
+     "high_c": 33,
      "low_c": 24,
      "condition": "Clear",
-     "symbol": "clearsky_day",
+     "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
@@ -2648,7 +2634,7 @@
     {
      "date": "2027-01-04",
      "high_c": 33,
-     "low_c": 23,
+     "low_c": 22,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
@@ -2668,58 +2654,66 @@
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 30,
+     "low_c": 22,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 06:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "01:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 06:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "05:00",
    "outlook": [
     {
-     "temp_c": 27,
-     "temp_raw": 27.2,
+     "temp_c": 28,
+     "temp_raw": 28.2,
      "condition": "Clear",
      "symbol": "clearsky_day",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:07Z",
+     "data_fetched_utc": "2026-12-31T23:24:04Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 33,
-     "temp_raw": 33.3,
+     "temp_c": 35,
+     "temp_raw": 35.1,
      "condition": "Partly cloudy",
      "symbol": "partlycloudy_day",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:07Z",
+     "data_fetched_utc": "2026-12-31T23:24:04Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 29,
-     "temp_raw": 29.0,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
+     "temp_c": 30,
+     "temp_raw": 30.4,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:07Z",
+     "data_fetched_utc": "2026-12-31T23:24:04Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:07Z"
+   "fetched_utc": "2026-12-31T23:24:04Z"
   },
   {
    "id": "singapore",
@@ -2730,124 +2724,124 @@
    "tz": "Asia/Singapore",
    "ww": true,
    "temp_c": 24,
-   "condition": "Heavy rain",
-   "symbol": "heavyrain",
+   "condition": "Fog",
+   "symbol": "fog",
    "today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "high_c": 29,
     "low_c": 24,
-    "condition": "Heavy rain",
-    "symbol": "heavyrain",
-    "precip_mm": 17.5
+    "condition": "Cloudy",
+    "symbol": "cloudy",
+    "precip_mm": 10.5
    },
    "days": [
-    {
-     "date": "2026-12-31",
-     "high_c": 29,
-     "low_c": 24,
-     "condition": "Heavy rain",
-     "symbol": "heavyrain",
-     "precip_mm": 17.5
-    },
     {
      "date": "2027-01-01",
      "high_c": 29,
      "low_c": 24,
-     "condition": "Fog",
-     "symbol": "fog",
-     "precip_mm": 13.2
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 10.5
     },
     {
      "date": "2027-01-02",
      "high_c": 30,
-     "low_c": 23,
-     "condition": "Heavy rain",
-     "symbol": "heavyrain",
-     "precip_mm": 8.0
-    },
-    {
-     "date": "2027-01-03",
-     "high_c": 27,
-     "low_c": 24,
-     "condition": "Showers",
-     "symbol": "rainshowers_day",
-     "precip_mm": 11.8
-    },
-    {
-     "date": "2027-01-04",
-     "high_c": 33,
-     "low_c": 24,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.2
-    },
-    {
-     "date": "2027-01-05",
-     "high_c": 29,
-     "low_c": 24,
-     "condition": "Showers",
-     "symbol": "rainshowers_day",
-     "precip_mm": 7.7
-    },
-    {
-     "date": "2027-01-06",
-     "high_c": 28,
      "low_c": 24,
      "condition": "Partly cloudy",
      "symbol": "partlycloudy_night",
-     "precip_mm": 8.2
+     "precip_mm": 11.3
+    },
+    {
+     "date": "2027-01-03",
+     "high_c": 31,
+     "low_c": 24,
+     "condition": "Light showers",
+     "symbol": "lightrainshowers_day",
+     "precip_mm": 3.2
+    },
+    {
+     "date": "2027-01-04",
+     "high_c": 29,
+     "low_c": 25,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 7.6
+    },
+    {
+     "date": "2027-01-05",
+     "high_c": 28,
+     "low_c": 24,
+     "condition": "Light rain",
+     "symbol": "lightrain",
+     "precip_mm": 13.1
+    },
+    {
+     "date": "2027-01-06",
+     "high_c": 30,
+     "low_c": 23,
+     "condition": "Rain",
+     "symbol": "rain",
+     "precip_mm": 15.6
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 28,
+     "low_c": 24,
+     "condition": "Rain",
+     "symbol": "rain",
+     "precip_mm": 18.0
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 07:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "02:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 07:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "06:00",
    "outlook": [
     {
      "temp_c": 25,
-     "temp_raw": 24.6,
+     "temp_raw": 25.3,
      "condition": "Light rain",
      "symbol": "lightrain",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:08Z",
+     "data_fetched_utc": "2026-12-31T23:24:05Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 26,
-     "temp_raw": 26.4,
-     "condition": "Showers",
-     "symbol": "rainshowers_day",
+     "temp_c": 28,
+     "temp_raw": 27.8,
+     "condition": "Rain",
+     "symbol": "rain",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:08Z",
+     "data_fetched_utc": "2026-12-31T23:24:05Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
      "temp_c": 25,
-     "temp_raw": 25.4,
+     "temp_raw": 24.9,
      "condition": "Cloudy",
      "symbol": "cloudy",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:08Z",
+     "data_fetched_utc": "2026-12-31T23:24:05Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:08Z"
+   "fetched_utc": "2026-12-31T23:24:05Z"
   },
   {
    "id": "beijing",
@@ -2857,125 +2851,125 @@
    "lon": 116.4074,
    "tz": "Asia/Shanghai",
    "ww": true,
-   "temp_c": -5,
-   "condition": "Partly cloudy",
-   "symbol": "partlycloudy_night",
+   "temp_c": -12,
+   "condition": "Clear",
+   "symbol": "clearsky_night",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 0,
-    "low_c": -10,
+    "date": "2027-01-01",
+    "high_c": -2,
+    "low_c": -12,
     "condition": "Clear",
     "symbol": "clearsky_night",
     "precip_mm": 0.0
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 0,
-     "low_c": -10,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 0.0
-    },
-    {
      "date": "2027-01-01",
      "high_c": -2,
-     "low_c": -13,
+     "low_c": -12,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-02",
-     "high_c": 3,
-     "low_c": -7,
+     "high_c": 2,
+     "low_c": -8,
      "condition": "Fair",
      "symbol": "fair_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-03",
-     "high_c": 4,
-     "low_c": -5,
-     "condition": "Fair",
-     "symbol": "fair_day",
+     "high_c": 5,
+     "low_c": -6,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-04",
      "high_c": 2,
-     "low_c": -5,
+     "low_c": -4,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-05",
-     "high_c": 1,
-     "low_c": -8,
+     "high_c": 0,
+     "low_c": -7,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-06",
+     "high_c": -2,
+     "low_c": -8,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-07",
      "high_c": -1,
-     "low_c": -9,
+     "low_c": -10,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 07:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "02:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 07:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "06:00",
    "outlook": [
     {
-     "temp_c": -7,
-     "temp_raw": -6.6,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
+     "temp_c": -11,
+     "temp_raw": -11.2,
+     "condition": "Clear",
+     "symbol": "clearsky_day",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:08Z",
+     "data_fetched_utc": "2026-12-31T23:24:05Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": -6,
-     "temp_raw": -5.5,
+     "temp_c": -3,
+     "temp_raw": -2.5,
      "condition": "Clear",
      "symbol": "clearsky_day",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:08Z",
+     "data_fetched_utc": "2026-12-31T23:24:05Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": -10,
-     "temp_raw": -9.5,
+     "temp_c": -2,
+     "temp_raw": -2.3,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:08Z",
+     "data_fetched_utc": "2026-12-31T23:24:05Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:08Z"
+   "fetched_utc": "2026-12-31T23:24:05Z"
   },
   {
    "id": "shanghai",
@@ -2985,29 +2979,21 @@
    "lon": 121.4737,
    "tz": "Asia/Shanghai",
    "ww": true,
-   "temp_c": 8,
-   "condition": "Cloudy",
-   "symbol": "cloudy",
+   "temp_c": -2,
+   "condition": "Partly cloudy",
+   "symbol": "partlycloudy_day",
    "today": {
-    "date": "2026-12-31",
-    "high_c": 12,
-    "low_c": 2,
-    "condition": "Cloudy",
-    "symbol": "cloudy",
-    "precip_mm": 0.6
+    "date": "2027-01-01",
+    "high_c": 2,
+    "low_c": -2,
+    "condition": "Partly cloudy",
+    "symbol": "partlycloudy_day",
+    "precip_mm": 0.0
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "high_c": 12,
-     "low_c": 2,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.6
-    },
-    {
      "date": "2027-01-01",
-     "high_c": 3,
+     "high_c": 2,
      "low_c": -2,
      "condition": "Partly cloudy",
      "symbol": "partlycloudy_day",
@@ -3017,28 +3003,20 @@
      "date": "2027-01-02",
      "high_c": 5,
      "low_c": -3,
-     "condition": "Fair",
-     "symbol": "fair_night",
+     "condition": "Clear",
+     "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-03",
      "high_c": 7,
-     "low_c": -1,
+     "low_c": -2,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-04",
-     "high_c": 8,
-     "low_c": 1,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.0
-    },
-    {
-     "date": "2027-01-05",
      "high_c": 9,
      "low_c": 1,
      "condition": "Partly cloudy",
@@ -3046,64 +3024,80 @@
      "precip_mm": 0.0
     },
     {
+     "date": "2027-01-05",
+     "high_c": 9,
+     "low_c": 2,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 0.0
+    },
+    {
      "date": "2027-01-06",
-     "high_c": 7,
+     "high_c": 9,
      "low_c": 1,
      "condition": "Fair",
      "symbol": "fair_night",
      "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "high_c": 2,
+     "low_c": -2,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-31",
-   "local_time_at_build": "Thu 07:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "02:00",
+   "local_date": "2027-01-01",
+   "local_time_at_build": "Fri 07:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "06:00",
    "outlook": [
     {
-     "temp_c": 8,
-     "temp_raw": 8.3,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "temp_c": -2,
+     "temp_raw": -1.7,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
      "at_local": "09:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:09Z",
+     "data_fetched_utc": "2026-12-31T23:24:06Z",
      "data_cache": "daily",
      "part": "Morning",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 11,
-     "temp_raw": 11.4,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "temp_c": 1,
+     "temp_raw": 1.4,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
      "at_local": "15:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:09Z",
+     "data_fetched_utc": "2026-12-31T23:24:06Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     },
     {
-     "temp_c": 5,
-     "temp_raw": 5.3,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
+     "temp_c": -2,
+     "temp_raw": -1.8,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:09Z",
+     "data_fetched_utc": "2026-12-31T23:24:06Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "tomorrow": false,
      "passed": false
     }
    ],
    "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:09Z"
+   "fetched_utc": "2026-12-31T23:24:06Z"
   },
   {
    "id": "vancouver",
@@ -3113,57 +3107,49 @@
    "lon": -123.1207,
    "tz": "America/Vancouver",
    "ww": false,
-   "temp_c": 9,
-   "condition": "Light rain",
-   "symbol": "lightrain",
+   "temp_c": 6,
+   "condition": "Partly cloudy",
+   "symbol": "partlycloudy_day",
    "today": {
-    "date": "2026-12-30",
-    "high_c": 10,
-    "low_c": 5,
-    "condition": "Heavy rain",
-    "symbol": "heavyrain",
-    "precip_mm": 18.1
+    "date": "2026-12-31",
+    "high_c": 6,
+    "low_c": 4,
+    "condition": "Cloudy",
+    "symbol": "cloudy",
+    "precip_mm": 2.8
    },
    "days": [
     {
-     "date": "2026-12-30",
-     "high_c": 10,
-     "low_c": 5,
-     "condition": "Heavy rain",
-     "symbol": "heavyrain",
-     "precip_mm": 18.1
-    },
-    {
      "date": "2026-12-31",
-     "high_c": 5,
+     "high_c": 6,
      "low_c": 4,
-     "condition": "Rain",
-     "symbol": "rain",
-     "precip_mm": 9.3
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 2.8
     },
     {
      "date": "2027-01-01",
-     "high_c": 6,
-     "low_c": 2,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_night",
-     "precip_mm": 9.8
+     "high_c": 8,
+     "low_c": 3,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 2.7
     },
     {
      "date": "2027-01-02",
      "high_c": 5,
-     "low_c": 1,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 3.5
+     "low_c": 2,
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 1.6
     },
     {
      "date": "2027-01-03",
-     "high_c": 4,
+     "high_c": 5,
      "low_c": 3,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "precip_mm": 15.8
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 10.9
     },
     {
      "date": "2027-01-04",
@@ -3171,67 +3157,72 @@
      "low_c": 4,
      "condition": "Rain",
      "symbol": "rain",
-     "precip_mm": 20.7
+     "precip_mm": 17.0
     },
     {
      "date": "2027-01-05",
      "high_c": 8,
-     "low_c": 3,
+     "low_c": 5,
      "condition": "Heavy rain",
      "symbol": "heavyrain",
-     "precip_mm": 20.3
+     "precip_mm": 33.3
+    },
+    {
+     "date": "2027-01-06",
+     "high_c": 9,
+     "low_c": 7,
+     "condition": "Heavy rain",
+     "symbol": "heavyrain",
+     "precip_mm": 31.5
     }
    ],
-   "local_date": "2026-12-30",
-   "local_time_at_build": "Wed 16:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "05:00",
+   "local_date": "2026-12-31",
+   "local_time_at_build": "Thu 16:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "16:00",
    "outlook": [
     {
      "temp_c": 6,
-     "temp_raw": 5.5,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "at_local": "11:00",
-     "hours_covered": 1,
-     "data_fetched_utc": "2026-12-21T14:05:37Z",
-     "data_cache": "old",
-     "part": "Morning",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": true
-    },
-    {
-     "temp_c": 10,
-     "temp_raw": 9.7,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "at_local": "15:00",
-     "hours_covered": 3,
-     "data_fetched_utc": "2026-12-30T23:23:10Z",
+     "temp_raw": 5.6,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_day",
+     "at_local": "16:00",
+     "hours_covered": 2,
+     "data_fetched_utc": "2026-12-31T23:24:07Z",
      "data_cache": "daily",
      "part": "Afternoon",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": false
+     "date": "2026-12-31",
+     "tomorrow": false
     },
     {
-     "temp_c": 5,
-     "temp_raw": 5.3,
-     "condition": "Heavy rain",
-     "symbol": "heavyrain",
+     "temp_c": 4,
+     "temp_raw": 3.8,
+     "condition": "Rain",
+     "symbol": "rain",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:10Z",
+     "data_fetched_utc": "2026-12-31T23:24:07Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": false
+     "date": "2026-12-31",
+     "tomorrow": false
+    },
+    {
+     "temp_c": 3,
+     "temp_raw": 3.1,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
+     "at_local": "03:00",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:24:07Z",
+     "data_cache": "daily",
+     "part": "Night",
+     "date": "2027-01-01",
+     "tomorrow": true
     }
    ],
-   "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:10Z"
+   "outlook_mode": "fallback-next-available",
+   "fetched_utc": "2026-12-31T23:24:07Z"
   },
   {
    "id": "miami",
@@ -3241,38 +3232,30 @@
    "lon": -80.1918,
    "tz": "America/New_York",
    "ww": false,
-   "temp_c": 18,
-   "condition": "Light rain",
-   "symbol": "lightrain",
+   "temp_c": 20,
+   "condition": "Clear",
+   "symbol": "clearsky_night",
    "today": {
-    "date": "2026-12-30",
-    "high_c": 21,
-    "low_c": 13,
-    "condition": "Light rain",
-    "symbol": "lightrain",
-    "precip_mm": 1.7
+    "date": "2026-12-31",
+    "high_c": 20,
+    "low_c": 14,
+    "condition": "Clear",
+    "symbol": "clearsky_night",
+    "precip_mm": 0.1
    },
    "days": [
     {
-     "date": "2026-12-30",
-     "high_c": 21,
-     "low_c": 13,
-     "condition": "Light rain",
-     "symbol": "lightrain",
-     "precip_mm": 1.7
-    },
-    {
      "date": "2026-12-31",
-     "high_c": 22,
-     "low_c": 15,
-     "condition": "Fair",
-     "symbol": "fair_day",
-     "precip_mm": 0.5
+     "high_c": 20,
+     "low_c": 14,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "precip_mm": 0.1
     },
     {
      "date": "2027-01-01",
      "high_c": 23,
-     "low_c": 15,
+     "low_c": 14,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.3
@@ -3280,7 +3263,7 @@
     {
      "date": "2027-01-02",
      "high_c": 23,
-     "low_c": 13,
+     "low_c": 14,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "precip_mm": 0.0
@@ -3288,78 +3271,83 @@
     {
      "date": "2027-01-03",
      "high_c": 23,
-     "low_c": 14,
+     "low_c": 12,
      "condition": "Clear",
      "symbol": "clearsky_night",
-     "precip_mm": 0.1
+     "precip_mm": 0.0
     },
     {
      "date": "2027-01-04",
-     "high_c": 22,
+     "high_c": 24,
      "low_c": 18,
-     "condition": "Light showers",
-     "symbol": "lightrainshowers_night",
-     "precip_mm": 5.5
+     "condition": "Cloudy",
+     "symbol": "cloudy",
+     "precip_mm": 0.5
     },
     {
      "date": "2027-01-05",
+     "high_c": 23,
+     "low_c": 20,
+     "condition": "Rain",
+     "symbol": "rain",
+     "precip_mm": 17.1
+    },
+    {
+     "date": "2027-01-06",
      "high_c": 24,
-     "low_c": 21,
-     "condition": "Cloudy",
-     "symbol": "cloudy",
-     "precip_mm": 0.7
+     "low_c": 18,
+     "condition": "Rain",
+     "symbol": "rain",
+     "precip_mm": 6.3
     }
    ],
-   "local_date": "2026-12-30",
-   "local_time_at_build": "Wed 18:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
+   "local_date": "2026-12-31",
+   "local_time_at_build": "Thu 18:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
    "day_hours_from_local": "01:00",
    "outlook": [
     {
-     "temp_c": 13,
-     "temp_raw": 12.7,
+     "temp_c": 18,
+     "temp_raw": 17.9,
      "condition": "Clear",
-     "symbol": "clearsky_day",
-     "at_local": "07:00",
-     "hours_covered": 1,
-     "data_fetched_utc": "2026-12-22T04:40:26Z",
-     "data_cache": "fresh",
-     "part": "Morning",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": true
-    },
-    {
-     "temp_c": 21,
-     "temp_raw": 20.9,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
-     "at_local": "13:00",
-     "hours_covered": 2,
-     "data_fetched_utc": "2026-12-22T04:40:26Z",
-     "data_cache": "fresh",
-     "part": "Afternoon",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": true
-    },
-    {
-     "temp_c": 20,
-     "temp_raw": 19.8,
-     "condition": "Light rain",
-     "symbol": "lightrain",
+     "symbol": "clearsky_night",
      "at_local": "21:00",
      "hours_covered": 6,
-     "data_fetched_utc": "2026-12-30T23:23:10Z",
+     "data_fetched_utc": "2026-12-31T23:24:07Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": false
+     "date": "2026-12-31",
+     "tomorrow": false
+    },
+    {
+     "temp_c": 16,
+     "temp_raw": 15.5,
+     "condition": "Fair",
+     "symbol": "fair_night",
+     "at_local": "03:00",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:24:07Z",
+     "data_cache": "daily",
+     "part": "Night",
+     "date": "2027-01-01",
+     "tomorrow": true
+    },
+    {
+     "temp_c": 17,
+     "temp_raw": 17.0,
+     "condition": "Fair",
+     "symbol": "fair_day",
+     "at_local": "09:00",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:24:07Z",
+     "data_cache": "daily",
+     "part": "Morning",
+     "date": "2027-01-01",
+     "tomorrow": true
     }
    ],
-   "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:10Z"
+   "outlook_mode": "fallback-next-available",
+   "fetched_utc": "2026-12-31T23:24:07Z"
   },
   {
    "id": "buenosaires",
@@ -3369,133 +3357,130 @@
    "lon": -58.3816,
    "tz": "America/Argentina/Buenos_Aires",
    "ww": false,
-   "temp_c": 18,
+   "temp_c": 24,
    "condition": "Clear",
    "symbol": "clearsky_night",
    "today": {
-    "date": "2026-12-30",
-    "high_c": 30,
-    "low_c": 17,
+    "date": "2026-12-31",
+    "high_c": 24,
+    "low_c": 23,
     "condition": "Clear",
     "symbol": "clearsky_night",
-    "precip_mm": 2.2
+    "precip_mm": 0.0
    },
    "days": [
     {
-     "date": "2026-12-30",
-     "high_c": 30,
-     "low_c": 17,
-     "condition": "Clear",
-     "symbol": "clearsky_night",
-     "precip_mm": 2.2
-    },
-    {
      "date": "2026-12-31",
      "high_c": 24,
-     "low_c": 14,
+     "low_c": 23,
      "condition": "Clear",
-     "symbol": "clearsky_day",
+     "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-01",
-     "high_c": 26,
+     "high_c": 28,
      "low_c": 18,
-     "condition": "Partly cloudy",
-     "symbol": "partlycloudy_day",
+     "condition": "Clear",
+     "symbol": "clearsky_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-02",
-     "high_c": 28,
+     "high_c": 27,
      "low_c": 21,
-     "condition": "Fair",
-     "symbol": "fair_night",
+     "condition": "Clear",
+     "symbol": "clearsky_day",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-03",
-     "high_c": 29,
-     "low_c": 24,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
+     "high_c": 28,
+     "low_c": 21,
+     "condition": "Partly cloudy",
+     "symbol": "partlycloudy_night",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-04",
      "high_c": 29,
-     "low_c": 24,
-     "condition": "Clear",
-     "symbol": "clearsky_day",
+     "low_c": 25,
+     "condition": "Fair",
+     "symbol": "fair_day",
      "precip_mm": 0.0
     },
     {
      "date": "2027-01-05",
-     "high_c": 29,
+     "high_c": 28,
      "low_c": 24,
      "condition": "Clear",
      "symbol": "clearsky_day",
      "precip_mm": 0.0
+    },
+    {
+     "date": "2027-01-06",
+     "high_c": 29,
+     "low_c": 24,
+     "condition": "Fair",
+     "symbol": "fair_day",
+     "precip_mm": 0.0
     }
    ],
-   "local_date": "2026-12-30",
-   "local_time_at_build": "Wed 20:22",
-   "current_time_utc": "2026-12-30T23:00:00Z",
-   "day_hours_from_local": "03:00",
+   "local_date": "2026-12-31",
+   "local_time_at_build": "Thu 20:23",
+   "current_time_utc": "2026-12-31T23:00:00Z",
+   "day_hours_from_local": "20:00",
    "outlook": [
     {
-     "temp_c": 28,
-     "temp_raw": 28.4,
-     "condition": "Light showers",
-     "symbol": "lightrainshowers_day",
-     "at_local": "09:00",
-     "hours_covered": 1,
-     "data_fetched_utc": "2026-12-21T13:55:07Z",
-     "data_cache": "old",
-     "part": "Morning",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": true
-    },
-    {
-     "temp_c": 30,
-     "temp_raw": 30.0,
-     "condition": "Light showers",
-     "symbol": "lightrainshowers_day",
-     "at_local": "15:00",
-     "hours_covered": 1,
-     "data_fetched_utc": "2026-12-21T13:55:07Z",
-     "data_cache": "old",
-     "part": "Afternoon",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": true
-    },
-    {
-     "temp_c": 18,
-     "temp_raw": 17.8,
+     "temp_c": 24,
+     "temp_raw": 23.6,
      "condition": "Clear",
      "symbol": "clearsky_night",
      "at_local": "21:00",
      "hours_covered": 4,
-     "data_fetched_utc": "2026-12-30T23:23:11Z",
+     "data_fetched_utc": "2026-12-31T23:24:08Z",
      "data_cache": "daily",
      "part": "Evening",
-     "date": "2026-12-30",
-     "tomorrow": false,
-     "passed": false
+     "date": "2026-12-31",
+     "tomorrow": false
+    },
+    {
+     "temp_c": 19,
+     "temp_raw": 19.3,
+     "condition": "Clear",
+     "symbol": "clearsky_night",
+     "at_local": "03:00",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:24:08Z",
+     "data_cache": "daily",
+     "part": "Night",
+     "date": "2027-01-01",
+     "tomorrow": true
+    },
+    {
+     "temp_c": 22,
+     "temp_raw": 22.4,
+     "condition": "Fair",
+     "symbol": "fair_day",
+     "at_local": "09:00",
+     "hours_covered": 6,
+     "data_fetched_utc": "2026-12-31T23:24:08Z",
+     "data_cache": "daily",
+     "part": "Morning",
+     "date": "2027-01-01",
+     "tomorrow": true
     }
    ],
-   "outlook_mode": "morning-afternoon-evening",
-   "fetched_utc": "2026-12-30T23:23:11Z"
+   "outlook_mode": "fallback-next-available",
+   "fetched_utc": "2026-12-31T23:24:08Z"
   }
  ],
  "week_start": "2026-12-28",
  "fetched_utc_range": [
-  "2026-12-30T23:22:53Z",
-  "2026-12-30T23:23:09Z"
+  "2026-12-31T23:23:50Z",
+  "2026-12-31T23:24:06Z"
  ],
  "outlook_note": "Day outlook per city in its own local time: Morning 06:00-11:59, Afternoon 12:00-17:59, Evening 18:00-23:59. Each part shows the MET Norway hourly temperature and symbol at the hour nearest the middle of that part (Morning 09:00, Afternoon 15:00, Evening 21:00; earlier hour on a tie). Parts that had already passed use the latest earlier MET Norway reply that still contained those hours (fetched 21 Dec 2026 ~13:53-14:05Z or 22 Dec ~03:38Z).",
- "built_utc": "2026-12-30T23:22:53Z",
+ "built_utc": "2026-12-31T23:23:50Z",
  "built_by": "web/daily-world-refresh/build_city_cards.py"
 }
