@@ -4,9 +4,9 @@
   "artist": "Temple Street",
   "city": "Hong Kong",
   "url": "https://lofiforecast.github.io/",
-  "generated_at": "2026-12-31T08:44:42+08:00",
+  "generated_at": "2026-12-31T18:07:06+08:00",
   "update_schedule": "hourly at about :07 HKT (HKO publishes the current reading at about :02 each hour)",
-  "stale_after": "2026-12-31T10:14:42+08:00",
+  "stale_after": "2026-12-31T19:37:06+08:00",
   "source": {
     "name": "Hong Kong Observatory",
     "attribution": "Data: Hong Kong Observatory",
@@ -20,33 +20,33 @@
       "ocf": "https://maps.weather.gov.hk/ocf/dat/HKO.xml"
     },
     "hko_update_times": {
-      "rhrread": "2026-12-31T08:02:00+08:00",
-      "fnd": "2026-12-31T07:50:00+08:00",
-      "flw": "2026-12-31T07:45:00+08:00",
-      "wind_10min": "2026-12-31T08:30:00+08:00"
+      "rhrread": "2026-12-31T18:02:00+08:00",
+      "fnd": "2026-12-31T16:30:00+08:00",
+      "flw": "2026-12-31T17:45:00+08:00",
+      "wind_10min": "2026-12-31T17:50:00+08:00"
     },
     "terms": "https://data.weather.gov.hk/weatherAPI/doc/HKO_Open_Data_API_Documentation.pdf"
   },
-  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-31 | obs_time=08:02 HKT | temp_c=20 | high_c=23 | low_c=19 | rain_pct=40 | humidity_pct=89 | condition=Sunny intervals, showers | warnings=none | mood=Rainy Window | source=Hong Kong Observatory",
+  "data_line": "LOFI_FORECAST v1 | city=Hong Kong | date=2026-12-31 | obs_time=18:02 HKT | temp_c=21 | high_c=23 | low_c=20 | rain_pct=60 | humidity_pct=86 | condition=Mainly cloudy | warnings=none | mood=Rainy Window | source=Hong Kong Observatory",
   "current": {
-    "obs_time": "2026-12-31T08:02:00+08:00",
+    "obs_time": "2026-12-31T18:02:00+08:00",
     "station": "Hong Kong Observatory",
-    "temp_c": 20,
-    "humidity_pct": 89,
-    "hko_icon": 54,
-    "condition": "Sunny intervals, showers",
+    "temp_c": 21,
+    "humidity_pct": 86,
+    "hko_icon": 76,
+    "condition": "Mainly cloudy",
     "uv_index": {
-      "value": 0,
+      "value": 0.1,
       "desc": "low",
       "place": "King's Park",
       "period": "During the past hour"
     },
     "wind": {
       "station": "King's Park",
-      "obs_time": "2026-12-31T08:30:00+08:00",
+      "obs_time": "2026-12-31T17:50:00+08:00",
       "direction": "East",
-      "mean_kmh": 9,
-      "gust_kmh": 13,
+      "mean_kmh": 3,
+      "gust_kmh": 6,
       "source": "HKO latest 10-minute mean wind (https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv)"
     },
     "hko_message": null,
@@ -55,16 +55,16 @@
   "today": {
     "date": "2026-12-31",
     "high_c": 23,
-    "low_c": 19,
-    "high_low_source": "HKO 9-day forecast (fnd)",
-    "chance_of_rain": "40%",
+    "low_c": 20,
+    "high_low_source": "HKO OCF daily (HKO)",
+    "chance_of_rain": "60%",
     "chance_of_rain_source": "HKO OCF daily chance of rain (HKO)",
-    "psr": "Low",
-    "wind_forecast": "Northeast force 3. North force 4 and occasionally force 5 at night.",
-    "local_forecast": "Mainly cloudy with one or two rain patches. Visibility relatively low in some areas. Warm with sunny intervals during the day. The maximum temperature will be around 23 degrees. Moderate northeasterly winds, becoming northerlies and occasionally fresh at night.",
-    "forecast_period": "Weather forecast for today",
-    "outlook": "Windy tomorrow and over the weekend, and temperatures will fall appreciably. The minimum temperature on Sunday morning will be around 13 degrees in the urban areas, and it will be cold in the New Territories. Still cool in the morning and at night in the following couple of days.",
-    "general_situation": "A broad band of clouds is covering southern China. Besides, pressure is rising over central China. A cold front is expected to form and move across the coast of southern China overnight tonight, temperatures will fall appreciably over the region.",
+    "psr": null,
+    "wind_forecast": null,
+    "local_forecast": "Mainly cloudy. One or two light rain patches at first, visibility rather low in some areas. Becoming cool appreciably. Temperatures will fall progressively from a maximum of about 20 degrees at midnight to a minimum of around 16 degrees tomorrow in the urban areas, and a couple of degrees lower in the New Territories. Dry with bright periods during the day tomorrow. Light winds, strengthening from the north gradually overnight.",
+    "forecast_period": "Weather forecast for tonight and tomorrow",
+    "outlook": "Cool, mainly cloudy and windier on Saturday. The minimum temperature on Sunday morning will be around 13 degrees in the urban areas, and it will be cold generally in the New Territories. It will be brighter during the day. Rather cool in the morning and at night in the following couple of days.",
+    "general_situation": "The cold front now over inland Guangdong is moving southwards gradually. It is expected to move across the coastal areas tonight to at first tomorrow, temperatures will begin to fall appreciably over the region.",
     "tropical_cyclone_info": null
   },
   "warnings": {
@@ -75,7 +75,7 @@
     "name": "Rainy Window",
     "vibe": "light_rain",
     "why": [
-      "rain/showers (icons [54], chance of rain 40%)"
+      "rain/showers (icons [76], chance of rain 60%)"
     ],
     "playlist_id": "3t8rjvgrSouvE1B4KSPLJe",
     "playlist_url": "https://open.spotify.com/playlist/3t8rjvgrSouvE1B4KSPLJe"
@@ -94,121 +94,121 @@
   },
   "forecast_9day": [
     {
-      "date": "2026-12-31",
-      "weekday": "Thursday",
-      "min_c": 19,
-      "max_c": 23,
-      "min_rh": 70,
-      "max_rh": 95,
-      "icon": 54,
-      "icon_label": "Sunny intervals, showers",
-      "psr": "Low",
-      "weather": "Sunny intervals and one or two rain patches. Visibility relatively low in some areas. Warm during the day.",
-      "wind": "Northeast force 3. North force 4 and occasionally force 5 at night."
-    },
-    {
       "date": "2027-01-01",
       "weekday": "Friday",
       "min_c": 16,
-      "max_c": 21,
+      "max_c": 20,
       "min_rh": 50,
       "max_rh": 85,
       "icon": 92,
       "icon_label": "Cool",
       "psr": "Low",
-      "weather": "Becoming appreciably cooler. Mainly cloudy. One or two light rain patches at first. Dry with sunny intervals during the day.",
-      "wind": "North to northeast force 4 to 5, occasionally force 6 offshore and on high ground."
+      "weather": "Becoming cool appreciably. Mainly cloudy. One or two light rain patches at first, visibility rather low in some areas. Dry with bright periods during the day.",
+      "wind": "North force 4 to 5, occasionally force 6 offshore and on high ground."
     },
     {
       "date": "2027-01-02",
       "weekday": "Saturday",
       "min_c": 14,
-      "max_c": 19,
+      "max_c": 17,
       "min_rh": 50,
       "max_rh": 85,
       "icon": 92,
       "icon_label": "Cool",
       "psr": "Low",
-      "weather": "Sunny intervals. Cool in the morning and at night. Dry during the day.",
-      "wind": "North to northeast force 4 to 5, occasionally force 6 offshore at first."
+      "weather": "Cool and mainly cloudy. Dry with sunny intervals during the day.",
+      "wind": "North to northeast force 4, occasionally force 5 offshore at first."
     },
     {
       "date": "2027-01-03",
       "weekday": "Sunday",
       "min_c": 13,
       "max_c": 17,
-      "min_rh": 45,
+      "min_rh": 40,
       "max_rh": 75,
       "icon": 52,
       "icon_label": "Sunny intervals",
       "psr": "Low",
       "weather": "Sunny intervals. Rather cool in the morning. Dry during the day.",
-      "wind": "North to northeast force 4, occasionally force 5."
+      "wind": "Northeast force 4, occasionally force 5 offshore later."
     },
     {
       "date": "2027-01-04",
       "weekday": "Monday",
-      "min_c": 15,
+      "min_c": 14,
       "max_c": 20,
-      "min_rh": 60,
+      "min_rh": 50,
       "max_rh": 80,
       "icon": 51,
       "icon_label": "Sunny periods",
       "psr": "Low",
-      "weather": "Sunny periods. Cool in the morning and at night.",
-      "wind": "Northeast force 4."
+      "weather": "Sunny periods. Rather cool in the morning and at night. Dry during the day.",
+      "wind": "Northeast force 3 to 4, occasionally force 5 offshore at first."
     },
     {
       "date": "2027-01-05",
       "weekday": "Tuesday",
-      "min_c": 15,
-      "max_c": 20,
-      "min_rh": 60,
+      "min_c": 14,
+      "max_c": 19,
+      "min_rh": 55,
       "max_rh": 85,
       "icon": 52,
       "icon_label": "Sunny intervals",
       "psr": "Low",
-      "weather": "Mainly cloudy. Sunny intervals during the day. One or two light rain patches with temperatures falling at night.",
-      "wind": "North to northeast force 4 to 5."
+      "weather": "Mainly cloudy. Rather cool in the morning and at night. Dry with sunny intervals during the day. One or two light rain patches at night.",
+      "wind": "North to northeast force 3 to 4, occasionally force 5 offshore later."
     },
     {
       "date": "2027-01-06",
       "weekday": "Wednesday",
-      "min_c": 13,
+      "min_c": 12,
       "max_c": 17,
-      "min_rh": 55,
+      "min_rh": 45,
       "max_rh": 85,
       "icon": 92,
       "icon_label": "Cool",
       "psr": "Low",
-      "weather": "Mainly cloudy. One or two light rain patches at first. Sunny intervals during the day. Rather cool in the morning and at night.",
-      "wind": "North force 4 to 5."
+      "weather": "Mainly cloudy. One or two light rain patches at first. Bright periods during the day. Becoming cold.",
+      "wind": "North force 4 to 5, occasionally force 6 on high ground."
     },
     {
       "date": "2027-01-07",
       "weekday": "Thursday",
       "min_c": 11,
-      "max_c": 17,
-      "min_rh": 35,
-      "max_rh": 60,
+      "max_c": 16,
+      "min_rh": 30,
+      "max_rh": 55,
       "icon": 93,
       "icon_label": "Cold",
       "psr": "Low",
-      "weather": "Mainly fine. Cold in the morning and at night. Very dry during the day.",
-      "wind": "North to northeast force 4, force 5 at first."
+      "weather": "Cold in the morning and at night. Fine. Very dry during the day.",
+      "wind": "North to northeast force 4, force 5 at first, occasionally force 6 on high ground."
     },
     {
       "date": "2027-01-08",
       "weekday": "Friday",
       "min_c": 12,
-      "max_c": 18,
+      "max_c": 17,
       "min_rh": 45,
       "max_rh": 65,
       "icon": 93,
       "icon_label": "Cold",
       "psr": "Low",
-      "weather": "Mainly fine and dry. Cold in the morning.",
+      "weather": "Fine and dry. Cold in the morning.",
       "wind": "Northeast force 4."
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "Saturday",
+      "min_c": 14,
+      "max_c": 19,
+      "min_rh": 55,
+      "max_rh": 75,
+      "icon": 52,
+      "icon_label": "Sunny intervals",
+      "psr": "Low",
+      "weather": "Sunny intervals. Rather cool in the morning. Dry during the day.",
+      "wind": "East to northeast force 4."
     }
   ],
   "links": {
